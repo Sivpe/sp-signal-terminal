@@ -680,5 +680,27 @@
       "មាសឥឡូវនឹងប្រហែល $3,676 កកំពុងសាកល្លង $3,700 បន្ទាប់ពីលើងលើន $3,600។",
       "មិនច្បាស់អនកម្ឈាស់ [NO TRADE] — នាទីដំបូងបន្ទាប់ពីពីត្រមានចេញ តំលៃខ្លាំងខ្លាង — កុំ scalp ដោយដៃ។"
     ]
+  },
+  {
+    "ts": "2026-11-30T21:52:26+07:00",
+    "kind": "post",
+    "event": "Chicago PMI",
+    "impact": "medium",
+    "time_label": "Mon 30 Nov · 21:45 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "Dollar good",
+    "headline": "Chicago PMI beats: 57.4 vs forecast 54.2 — dollar good, gold near $3,610 above $3,600 support",
+    "body": [
+      "Actual 57.4 vs forecast 54.2 vs previous 55.3 — a clear beat.",
+      "Stronger US manufacturing usually lifts the dollar and pressures gold.",
+      "Gold near $3,610, down from today's $3,697 high, just above key support $3,600.",
+      "Watch $3,600 — holding it keeps the rebound alive; losing it opens the way down."
+    ],
+    "khmer": [
+      "ជាក់ស្តែង 57.4 ទល់នឹងព្យាករ 54.2 និងមុន 55.3 — ខ្ពស់ជាងការរំពឹងច្រើន។",
+      "សេដ្ឋកិច្ចអាមេរិកខ្លាំងជាងការរំពឹង ធ្វើឲ្យដុល្លារខ្លាំង និងដាក់សម្ពាធលើមាស។",
+      "មាសនៅប្រហែល $3,610 នៅជិតកម្រិតគាំទ្រ $3,600។",
+      "បើធ្លាក់ក្រោម $3,600 មាសអាចធ្លាក់បន្ថែម។"
+    ]
   }
 ]

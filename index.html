@@ -1702,7 +1702,7 @@ function updateAgreement(){
 /* ================= Pre-flight check =================
    One-tap readiness test of the whole chain before trading:
    feed → MT5 link → panel age → EA server → shield → market clock → VPS bill. */
-var PF_VPS_DUE="2026-12-02"; /* Steven's MassiveGRID VPS renewal date — move it when he renews */
+var PF_VPS_DUE="2027-01-02"; /* Steven's MassiveGRID VPS renewal date — move it when he renews */
 var PF_EA_URL="https://win-54huck5cs86.tail0db2c5.ts.net:8443/";
 function pfWorst(checks){ var w="ok"; checks.forEach(function(c){ if(c.st==="bad") w="bad"; else if(c.st==="warn" && w==="ok") w="warn"; }); return w; }
 function pfAgeTxt(age){ if(age<60) return age+" min"; if(age<1440) return Math.floor(age/60)+"h "+(age%60)+"m"; return Math.floor(age/1440)+"d "+Math.floor((age%1440)/60)+"h"; }

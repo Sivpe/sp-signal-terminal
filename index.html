@@ -2943,10 +2943,11 @@ function updateShield(){
   var st=shieldState(Date.now());
   box.className="shield "+st.mode;
   if(st.mode==="hot"){
+    var nowH=Date.now();
     $("shieldIcon").textContent="🛑";
     $("shieldTitle").textContent="NEWS BLACKOUT — NO TRADE · "+impSym(st.ev.impact)+" "+st.ev.name;
-    $("shieldSub").textContent="Released "+evWhen(st.ev.t)+" · your rule: no scalps inside the shield · Phnom Penh time";
-    $("shieldCount").textContent="lifts in "+fmtDur(st.end-Date.now());
+    $("shieldSub").textContent="Released "+evWhen(st.ev.t)+" · shield lifts "+new Date(st.end).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})+" · your rule: no scalps inside the shield · Phnom Penh time";
+    $("shieldCount").textContent= nowH<st.ev.t ? "news in "+fmtDur(st.ev.t-nowH) : "lifts in "+fmtDur(st.end-nowH);
   } else if(st.mode==="soon" || st.mode==="ok"){
     $("shieldIcon").textContent= st.mode==="soon" ? "⚠️" : "🛡️";
     $("shieldTitle").textContent="Next gold event: "+impSym(st.ev.impact)+" "+st.ev.name+" · "+evWhen(st.ev.t);

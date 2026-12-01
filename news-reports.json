@@ -786,5 +786,47 @@
       "កម្រិតសំខាន់៖ ទ្រទ្រង់ $3,636 និងតស៊ូ $3,685។",
       "នាទីដំបូងបន្ទាប់ពីព័ត៌មានចេញ តម្លៃឡើងចុះខ្លាំង — កុំ scalps ដោយដៃចូលទៅក្នុងពេលនោះ។"
     ]
+  },
+  {
+    "ts": "2026-12-01T22:10:07+07:00",
+    "kind": "post",
+    "event": "ISM Manufacturing PMI",
+    "impact": "medium",
+    "time_label": "Tue 1 Dec · 22:00 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "ISM Manufacturing PMI 55.4 vs 55.0 forecast — slight beat, almost in line",
+    "body": [
+      "Actual 55.4 vs forecast 55.0 vs previous 55.5 — slight beat, almost in line.",
+      "Factories kept growing for the 11th month in a row, and new orders rose to 56.9.",
+      "Gold is near $3,650, with $3,700 resistance above and $3,600 support below."
+    ],
+    "khmer": [
+      "ជាក់ស្តែង 55.4 ទល់នឹងព្យាករណ៍ 55.0 និង 55.5 លើកមុន — ខ្ពស់ជាងព្យាករណ៍បន្តិច ស្ទើរតែដូចគ្នា។",
+      "រោងចក្របន្តរីកចម្រើន 11 ខែជាប់គ្នា ហើយការបញ្ជាទិញថ្មីឡើងដល់ 56.9។",
+      "មាសនៅប្រហែល $3,650 មានតស៊ូ $3,700 ខាងលើ និងគាំទ្រ $3,600 ខាងក្រោម។",
+      "មិនច្បាស់អ្នកឈ្នះ — NO TRADE"
+    ]
+  },
+  {
+    "ts": "2026-12-01T22:10:07+07:00",
+    "kind": "post",
+    "event": "JOLTS Job Openings",
+    "impact": "medium",
+    "time_label": "Tue 1 Dec · 22:00 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "Dollar good",
+    "headline": "JOLTS Job Openings 7.74M vs 7.46M forecast — a clear beat, dollar-friendly",
+    "body": [
+      "Actual 7.74M vs forecast 7.46M vs previous 7.52M — a clear beat.",
+      "More job openings than expected means the labour market is still strong, which supports the dollar and leans against gold.",
+      "Gold is near $3,650, holding between $3,600 support and $3,700 resistance."
+    ],
+    "khmer": [
+      "ជាក់ស្តែង 7.74លាន ទល់នឹងព្យាករណ៍ 7.46លាន និង 7.52លាន លើកមុន — ខ្ពស់ជាងព្យាករណ៍ច្បាស់។",
+      "ការបើកការងារច្រើនជាងការរំពឹង មានន័យថាទីផ្សារការងារនៅតែខ្លាំង ដែលជួយដុល្លារ និងសង្កត់មាស។",
+      "មាសនៅប្រហែល $3,650 នៅចន្លោះគាំទ្រ $3,600 និងតស៊ូ $3,700។",
+      "ដុល្លារល្អ — NO TRADE"
+    ]
   }
 ]

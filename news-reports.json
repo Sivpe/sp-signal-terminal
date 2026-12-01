@@ -742,5 +742,49 @@
       "សកម្មភាពរោងចក្រនៅ Texas ចុះខ្សោយខ្លាំង ហើយការបញ្ជាទិញថ្មីធ្លាក់ចុះដល់ -1.0។ លទ្ធផលខ្សោយបែបនេះ ជាទូទៅជួយមាស។",
       "ប៉ុន្តែនេះជាការស្ទង់មតិក្នុងតំបន់តូច ហើយទីផ្សារកំពុងផ្តោតលើការឡើងអត្រាការប្រាក់របស់ Fed។ មាសនៅប្រហែល $3,638។ កម្រិតសំខាន់៖ ទ្រទ្រង់ $3,621 និងតស៊ូ $3,690។"
     ]
+  },
+  {
+    "ts": "2026-12-01T21:48:51+07:00",
+    "kind": "pre",
+    "event": "ISM Manufacturing PMI",
+    "impact": "medium",
+    "time_label": "Tue 1 Dec · 22:00 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "ISM Manufacturing PMI due 22:00 — forecast 55 vs 55.5 previous; gold near $3,660",
+    "body": [
+      "Forecast 55 vs previous 55.5.",
+      "A beat above 55 usually lifts the dollar and pressures gold; a miss below 55 does the opposite and favours gold. Gold is near $3,660 after bouncing off today's $3,602 low.",
+      "Watch $3,636 support below and $3,685 resistance above.",
+      "First minutes after the release are spike territory — no manual scalps into the print."
+    ],
+    "khmer": [
+      "ព្យាករណ៍ 55 ទល់នឹង 55.5 លើកមុន។",
+      "លទ្ធផលខ្ពស់ជាង 55 ជាធម្មតាធ្វើឲ្យដុល្លារឡើង ហើយសង្កត់មាសចុះ។ លទ្ធផលទាបជាង 55 ធ្វើឲ្យមាសឡើង។ មាសឥឡូវនៅប្រហែល $3,660 បន្ទាប់ពីធ្លាក់ដល់ $3,602 នៅថ្ងៃនេះ។",
+      "កម្រិតសំខាន់៖ ទ្រទ្រង់ $3,636 និងតស៊ូ $3,685។",
+      "នាទីដំបូងបន្ទាប់ពីព័ត៌មានចេញ តម្លៃឡើងចុះខ្លាំង — កុំ scalps ដោយដៃចូលទៅក្នុងពេលនោះ។"
+    ]
+  },
+  {
+    "ts": "2026-12-01T21:48:51+07:00",
+    "kind": "pre",
+    "event": "JOLTS Job Openings",
+    "impact": "medium",
+    "time_label": "Tue 1 Dec · 22:00 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "JOLTS Job Openings due 22:00 — forecast 7.46M vs 7.52M previous; gold near $3,660",
+    "body": [
+      "Forecast 7.46M vs previous 7.52M.",
+      "More openings than 7.46M would point to a still-tight jobs market and support the dollar; fewer openings would favour gold. Gold is near $3,660, with the market already pricing a 92% chance of a Fed hike next week.",
+      "Only a big surprise moves gold much — watch $3,636 support and $3,685 resistance.",
+      "First minutes after the release are spike territory — no manual scalps into the print."
+    ],
+    "khmer": [
+      "ព្យាករណ៍ 7.46M ទល់នឹង 7.52M លើកមុន។",
+      "បើការបើកការងារច្រើនជាង 7.46M បង្ហាញថាទីផ្សារការងារនៅតឹង ហើយជួយដុល្លារ។ បើទាបជាង វាជួយមាស។ មាសឥឡូវនៅប្រហែល $3,660។",
+      "កម្រិតសំខាន់៖ ទ្រទ្រង់ $3,636 និងតស៊ូ $3,685។",
+      "នាទីដំបូងបន្ទាប់ពីព័ត៌មានចេញ តម្លៃឡើងចុះខ្លាំង — កុំ scalps ដោយដៃចូលទៅក្នុងពេលនោះ។"
+    ]
   }
 ]

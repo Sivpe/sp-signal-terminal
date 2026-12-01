@@ -241,7 +241,7 @@ button.dragging{opacity:.5}
 .eafull-head h3{margin:0}
 .eafsbtn{background:linear-gradient(180deg,#f6e27a,#caa437);color:#241a04;border:0;border-radius:10px;padding:9px 14px;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
 .eawrap{position:relative;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel2)}
-.eawrap iframe{display:block;width:100%;height:calc(100dvh - 215px);min-height:480px;border:0;background:var(--panel2)}
+.eawrap iframe{display:block;width:100%;height:calc(100dvh - 200px);min-height:480px;border:0;background:var(--panel2)}
 .eawrap.fs{position:fixed;inset:0;z-index:120;border:0;background:#000}
 .eawrap.fs iframe{height:100%;min-height:0}
 .eaclose{display:none;position:absolute;top:10px;right:10px;z-index:5;background:rgba(16,13,8,.92);color:var(--gold);border:1px solid var(--gold);border-radius:10px;padding:9px 14px;font-weight:700;font-size:14px;cursor:pointer}
@@ -665,11 +665,12 @@ input,select,textarea{background:#0d0b07!important;border-color:#3d2f16!importan
         <p class="small mt eafallback">Frame stays empty or blocked? <a href="https://win-54huck5cs86.tail0db2c5.ts.net:8443/" target="_blank" rel="noopener" style="color:var(--gold)">Open the dashboard directly ↗</a></p>
       </div>
       <div class="card">
-        <h3>If the dashboard won't show</h3>
-        <p class="note">1) Tailscale must be ON and signed in on this device. 2) The Smart Grid Hunter server must be running on the VPS, as usual. 3) The one-time Tailscale Serve setup on the VPS must be done — Muse has the command in chat. Once set, Serve survives reboots; the server itself still needs its window open on the VPS.</p>
+        <div class="infohead"><span style="font-size:15.5px"><b>🔧 If the dashboard won't show</b></span><button class="infotoggle" aria-expanded="false">Show more ▾</button></div>
+        <div class="infobody"><p class="note" style="margin:0">1) Tailscale must be ON and signed in on this device. 2) The Smart Grid Hunter server must be running on the VPS, as usual. 3) The one-time Tailscale Serve setup on the VPS must be done — Muse has the command in chat. Once set, Serve survives reboots; the server itself still needs its window open on the VPS.</p></div>
       </div>
       <div class="card">
-        <h3>📥 EA Journal Report — what Smart Grid Hunter really did</h3>
+        <div class="infohead"><span style="font-size:15.5px"><b>📥 EA Journal Report — what Smart Grid Hunter really did</b></span><button class="infotoggle" aria-expanded="false">Show more ▾</button></div>
+        <div class="infobody">
         <p class="note">Your EA quietly writes every basket it opens and closes into <b>SGH_journal.csv</b> on the VPS. Load that file here and this page turns it into a plain report: how many baskets, what they made or lost, how deep they went underwater, and *why* they closed. The file is read on this device only — nothing is uploaded anywhere.</p>
         <p class="small" style="line-height:1.7">Get the file: on the VPS open MT5 → <b>File → Open Data Folder → MQL5 → Files → SGH_journal.csv</b>, copy it to this device, then load it here. Money figures are in <b>account cents (¢)</b>, exactly as the EA recorded them.</p>
         <div class="pillrow mt">
@@ -678,6 +679,7 @@ input,select,textarea{background:#0d0b07!important;border-color:#3d2f16!importan
           <span class="small" id="sghMsg"></span>
         </div>
         <div id="sghOut" class="mt"><p class="note">No journal loaded yet on this device.</p></div>
+        </div>
       </div>
     </section>
 

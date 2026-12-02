@@ -1,1 +1,12 @@
-[{"event":"ISM Manufacturing PMI","impact":"medium","time":"2026-12-01T22:00:00+07:00"},{"event":"JOLTS Job Openings","impact":"medium","time":"2026-12-01T22:00:00+07:00"},{"event":"FOMC Rate Decision (Dec 8-9 meeting)","impact":"high","time":"2026-12-10T02:00:00+07:00"}]
+[
+  {
+    "event": "ADP Employment Change",
+    "time": "2026-12-02T20:15:00+07:00",
+    "impact": "high"
+  },
+  {
+    "event": "FOMC Rate Decision (Dec 8-9 meeting)",
+    "time": "2026-12-10T02:00:00+07:00",
+    "impact": "high"
+  }
+]

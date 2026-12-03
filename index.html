@@ -2938,12 +2938,18 @@ function evWhen(t){
   return (sameDay?"today":(tom?"tomorrow":d.toLocaleDateString("en-GB",{day:"2-digit",month:"short"})))+" "+d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"});
 }
 function impSym(impact){ return impact==="high" ? "🔴" : "🟠"; }
+var shieldPaste="", eaCopiedUntil=0;
 function eaServerLine(ev){
   function p2(n){ return (n<10?"0":"")+n; }
   function hm(d){ return p2(d.getUTCHours())+":"+p2(d.getUTCMinutes()); }
   var d=new Date(ev.t);
   var paste=d.getUTCFullYear()+"."+p2(d.getUTCMonth()+1)+"."+p2(d.getUTCDate())+" "+hm(d);
-  return "🛡️ EA blackout (server): paste "+paste+" · blackout "+hm(new Date(ev.t-1800000))+"–"+hm(new Date(ev.t+1800000))+" server";
+  shieldPaste=paste;
+  return "🛡️ EA blackout (server): paste "+paste+" · blackout "+hm(new Date(ev.t-1800000))+"–"+hm(new Date(ev.t+1800000))+" server · tap the line to copy";
+}
+function eaLineText(ev){
+  if(Date.now()<eaCopiedUntil && shieldPaste) return "✓ Copied: "+shieldPaste+" — now paste it into the EA news list";
+  return eaServerLine(ev);
 }
 function updateShield(){
   var box=$("shield"); if(!box) return;
@@ -2955,19 +2961,20 @@ function updateShield(){
     $("shieldTitle").textContent="NEWS BLACKOUT — NO TRADE · "+impSym(st.ev.impact)+" "+st.ev.name;
     $("shieldSub").textContent="Released "+evWhen(st.ev.t)+" · shield lifts "+new Date(st.end).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})+" · your rule: no scalps inside the shield · Phnom Penh time";
     $("shieldCount").textContent= nowH<st.ev.t ? "news in "+fmtDur(st.ev.t-nowH) : "lifts in "+fmtDur(st.end-nowH);
-    $("shieldEA").textContent=eaServerLine(st.ev);
+    $("shieldEA").textContent=eaLineText(st.ev);
   } else if(st.mode==="soon" || st.mode==="ok"){
     $("shieldIcon").textContent= st.mode==="soon" ? "⚠️" : "🛡️";
     $("shieldTitle").textContent="Next gold event: "+impSym(st.ev.impact)+" "+st.ev.name+" · "+evWhen(st.ev.t);
     $("shieldSub").textContent="Shield window: 30 min before → 60 min after the release · Phnom Penh time · 🔴 high & 🟠 medium impact only — 🟡 low is skipped · calendar refreshes each morning";
     $("shieldCount").textContent="in "+fmtDur(st.ev.t-Date.now());
-    $("shieldEA").textContent=eaServerLine(st.ev);
+    $("shieldEA").textContent=eaLineText(st.ev);
   } else {
     $("shieldIcon").textContent="🛡️";
     $("shieldTitle").textContent="News shield: no events in the loaded calendar";
     $("shieldSub").textContent="The calendar refreshes each morning. Check the Gold News section for today's reports — and still be careful around 20:30 (US data time).";
     $("shieldCount").textContent="—";
     $("shieldEA").textContent="";
+    shieldPaste="";
   }
   if(typeof updateAgreement==="function") updateAgreement();
 }
@@ -2982,6 +2989,24 @@ function renderBlackout(st){
 loadEvents();
 setInterval(loadEvents, 300000);
 setInterval(updateShield, 1000);
+(function(){
+  var eaEl=$("shieldEA"); if(!eaEl) return;
+  eaEl.style.cursor="pointer";
+  eaEl.addEventListener("click", function(){
+    if(!shieldPaste) return;
+    function done(){ eaCopiedUntil=Date.now()+3000; updateShield(); }
+    function fallback(){
+      var ta=document.createElement("textarea");
+      ta.value=shieldPaste; ta.style.position="fixed"; ta.style.opacity="0";
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); }catch(e){}
+      document.body.removeChild(ta); done();
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(shieldPaste).then(done).catch(fallback);
+    } else fallback();
+  });
+})();
 
 /* ================= gold news reports ================= */
 function esc(s){ return String(s===null||s===undefined?"":s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }

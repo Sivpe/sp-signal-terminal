@@ -850,5 +850,25 @@
       "មាសនៅប្រហែល $3,750 ឡើងខ្លាំងថ្ងៃនេះ បន្ទាប់ពីធ្លាក់ដល់ $3,571 កាលពីថ្ងៃពុធ។ កម្រិតសំខាន់៖ $3,720។",
       "បើលទ្ធផលតាមការព្យាករណ៍ មាសប្រហែលមិនប្រែប្រួលច្រើនទេ។"
     ]
+  },
+  {
+    "ts": "2026-12-03T22:13:00+07:00",
+    "kind": "post",
+    "event": "ISM Services PMI",
+    "impact": "medium",
+    "time_label": "Thu 3 Dec · 22:00 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "Dollar good",
+    "headline": "ISM Services PMI beat — 55.8 vs 54.6 forecast; dollar good, no trade into the spike",
+    "body": [
+      "Actual 55.8 vs forecast 54.6 vs previous 54.5 — a clear beat; US services grew faster than expected.",
+      "A stronger services sector supports the dollar and pressures gold, and keeps the December Fed hike case intact.",
+      "Gold is near $3,735 after a strong day (up about 2% on soft jobs data). The level to watch is $3,754 above, $3,679 below."
+    ],
+    "khmer": [
+      "ISM Services PMI 55.8 ខ្ពស់ជាងការរំពឹង 54.6 (មុន 54.5) — វិស័យសេវាកម្មអាមេរិករីកចម្រើនលឿនជាងការគិត។",
+      "លទ្ធផលនេះជួយដុល្លារ និងដាក់សម្ពាធលើមាស។ មាសនៅប្រហែល $3,735 កម្រិតសំខាន់ $3,754 ខាងលើ និង $3,679 ខាងក្រោម។",
+      "ដុល្លារល្អ [មិនទិញ មិនលក់]។"
+    ]
   }
 ]

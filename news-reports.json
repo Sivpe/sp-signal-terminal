@@ -828,5 +828,27 @@
       "មាសនៅប្រហែល $3,650 នៅចន្លោះគាំទ្រ $3,600 និងតស៊ូ $3,700។",
       "ដុល្លារល្អ — NO TRADE"
     ]
+  },
+  {
+    "ts": "2026-12-03T14:53:56+00:00",
+    "kind": "pre",
+    "event": "ISM Services PMI",
+    "impact": "medium",
+    "time_label": "Thu 3 Dec · 22:00 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "ISM Services PMI due 22:00 Phnom Penh — forecast 54.6 vs previous 54.5; in-line print expected to leave gold little changed.",
+    "body": [
+      "Forecast 54.6 vs previous 54.5.",
+      "A beat above 54.6 usually firms the dollar and presses gold; a miss below it supports gold.",
+      "Gold is around $3,750, up strongly today after Wednesday's dip to $3,571. Key level: $3,720 — holding above it keeps the recovery alive.",
+      "An in-line print near 54.6 should leave gold little changed."
+    ],
+    "khmer": [
+      "ការព្យាករណ៍ 54.6 ទល់នឹង 54.5 មុន។",
+      "បើលទ្ធផលខ្ពស់ជាងការព្យាករណ៍ ដុល្លារអាមេរិកជាធម្មតាឡើង ហើយមាសអាចធ្លាក់។ បើទាបជាង មាសអាចឡើង។",
+      "មាសនៅប្រហែល $3,750 ឡើងខ្លាំងថ្ងៃនេះ បន្ទាប់ពីធ្លាក់ដល់ $3,571 កាលពីថ្ងៃពុធ។ កម្រិតសំខាន់៖ $3,720។",
+      "បើលទ្ធផលតាមការព្យាករណ៍ មាសប្រហែលមិនប្រែប្រួលច្រើនទេ។"
+    ]
   }
 ]

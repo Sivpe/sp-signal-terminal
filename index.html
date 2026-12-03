@@ -353,7 +353,7 @@ input,select,textarea{background:#0d0b07!important;border-color:#3d2f16!importan
 
     <div class="warn" id="wkndBar" style="display:none"><div class="infohead"><span>🏖️ <b>Weekend — the real gold market is closed</b></span><button class="infotoggle" aria-expanded="false">Show more ▾</button></div><div class="infobody">This feed is OKX's 24/7 gold contract, so thin candles keep printing on Saturday and Sunday, drifting a few dollars with no spot market underneath. Your Exness MT5 is closed, weekend moves are not tradable, and Monday's open can gap away from Friday's close. The real market reopens Monday ~05:00 Phnom Penh — treat any weekend signal as a preview, never a trade.</div></div>
       <div class="shield ok" id="shield">
-        <div class="smain"><div class="sicon" id="shieldIcon">🛡️</div><div><div class="stitle" id="shieldTitle">News shield: checking the calendar…</div><div class="small" id="shieldSub">Shield window: 30 min before → 60 min after each gold release · Phnom Penh time · 🔴 high & 🟠 medium impact only</div></div></div>
+        <div class="smain"><div class="sicon" id="shieldIcon">🛡️</div><div><div class="stitle" id="shieldTitle">News shield: checking the calendar…</div><div class="small" id="shieldSub">Shield window: 30 min before → 60 min after each gold release · Phnom Penh time · 🔴 high & 🟠 medium impact only</div><div class="small" id="shieldEA" style="margin-top:3px;font-weight:700"></div></div></div>
         <div class="scount" id="shieldCount">—</div>
       </div>
       <div class="card" id="pfCard" style="margin-bottom:14px">
@@ -2938,6 +2938,13 @@ function evWhen(t){
   return (sameDay?"today":(tom?"tomorrow":d.toLocaleDateString("en-GB",{day:"2-digit",month:"short"})))+" "+d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"});
 }
 function impSym(impact){ return impact==="high" ? "🔴" : "🟠"; }
+function eaServerLine(ev){
+  function p2(n){ return (n<10?"0":"")+n; }
+  function hm(d){ return p2(d.getUTCHours())+":"+p2(d.getUTCMinutes()); }
+  var d=new Date(ev.t);
+  var paste=d.getUTCFullYear()+"."+p2(d.getUTCMonth()+1)+"."+p2(d.getUTCDate())+" "+hm(d);
+  return "🛡️ EA blackout (server): paste "+paste+" · blackout "+hm(new Date(ev.t-1800000))+"–"+hm(new Date(ev.t+1800000))+" server";
+}
 function updateShield(){
   var box=$("shield"); if(!box) return;
   var st=shieldState(Date.now());
@@ -2948,16 +2955,19 @@ function updateShield(){
     $("shieldTitle").textContent="NEWS BLACKOUT — NO TRADE · "+impSym(st.ev.impact)+" "+st.ev.name;
     $("shieldSub").textContent="Released "+evWhen(st.ev.t)+" · shield lifts "+new Date(st.end).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})+" · your rule: no scalps inside the shield · Phnom Penh time";
     $("shieldCount").textContent= nowH<st.ev.t ? "news in "+fmtDur(st.ev.t-nowH) : "lifts in "+fmtDur(st.end-nowH);
+    $("shieldEA").textContent=eaServerLine(st.ev);
   } else if(st.mode==="soon" || st.mode==="ok"){
     $("shieldIcon").textContent= st.mode==="soon" ? "⚠️" : "🛡️";
     $("shieldTitle").textContent="Next gold event: "+impSym(st.ev.impact)+" "+st.ev.name+" · "+evWhen(st.ev.t);
     $("shieldSub").textContent="Shield window: 30 min before → 60 min after the release · Phnom Penh time · 🔴 high & 🟠 medium impact only — 🟡 low is skipped · calendar refreshes each morning";
     $("shieldCount").textContent="in "+fmtDur(st.ev.t-Date.now());
+    $("shieldEA").textContent=eaServerLine(st.ev);
   } else {
     $("shieldIcon").textContent="🛡️";
     $("shieldTitle").textContent="News shield: no events in the loaded calendar";
     $("shieldSub").textContent="The calendar refreshes each morning. Check the Gold News section for today's reports — and still be careful around 20:30 (US data time).";
     $("shieldCount").textContent="—";
+    $("shieldEA").textContent="";
   }
   if(typeof updateAgreement==="function") updateAgreement();
 }

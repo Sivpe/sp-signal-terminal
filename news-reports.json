@@ -1032,5 +1032,45 @@
       "ការព្យាករណ៍ 3.7% ដូចលើកមុន។ បើការរំពឹងអតិផរណាឡើង មាសឡើង។ បើចុះ មាសចុះ។",
       "មាសឥឡូវ ~$3,729 កម្រិតសំខាន់ $3,706។ គ្មានអ្នកឈ្នះច្បាស់ [NO TRADE]។"
     ]
+  },
+  {
+    "ts": "2026-12-04T22:19:00+07:00",
+    "kind": "post",
+    "event": "Michigan Consumer Sentiment (Prelim)",
+    "impact": "medium",
+    "time_label": "Fri 4 Dec · 22:00 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "Michigan sentiment beats at 55.7 vs 53.4 forecast, up from 51.5",
+    "body": [
+      "Actual 55.7 vs forecast 53.4 vs previous 51.5 — a clear beat.",
+      "Stronger consumer mood usually supports the dollar and leans against gold, but the same release showed cooler inflation expectations, which pulls the other way.",
+      "Gold near $3,730; watch $3,706 just below."
+    ],
+    "khmer": [
+      "អារម្មណ៍អ្នកប្រើប្រាស់ឡើងដល់ 55.7 ខ្ពស់ជាងការព្យាករណ៍ 53.4។",
+      "នេះល្អសម្រាប់ដុល្លារ តែការរំពឹងអតិផរណាធ្លាក់ចុះវិញ។",
+      "មាសនៅជិត $3,730។ គ្មានអ្នកឈ្នះច្បាស់លាស់ — កុំជួញដូរ។"
+    ]
+  },
+  {
+    "ts": "2026-12-04T22:19:00+07:00",
+    "kind": "post",
+    "event": "Michigan 1-Year Inflation Expectations",
+    "impact": "medium",
+    "time_label": "Fri 4 Dec · 22:00 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "Michigan 1-yr inflation expectations cool to 3.5% vs 3.7% forecast",
+    "body": [
+      "Actual 3.5% vs forecast 3.7% vs previous 3.7% — below forecast.",
+      "Households expect less inflation ahead, which eases the case for more Fed hikes and is mildly gold-friendly.",
+      "But sentiment beat strongly in the same release, so the package is mixed. Gold near $3,730; watch $3,706 just below."
+    ],
+    "khmer": [
+      "ការរំពឹងអតិផរណា 1 ឆ្នាំធ្លាក់ដល់ 3.5% ទាបជាង 3.7% ដែលល្អសម្រាប់មាសបន្តិច។",
+      "តែអារម្មណ៍អ្នកប្រើប្រាស់ឡើងខ្លាំងក្នុងពេលតែមួយ។",
+      "មាសនៅជិត $3,730។ គ្មានអ្នកឈ្នះច្បាស់លាស់ — កុំជួញដូរ។"
+    ]
   }
 ]

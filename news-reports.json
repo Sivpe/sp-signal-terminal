@@ -870,5 +870,125 @@
       "លទ្ធផលនេះជួយដុល្លារ និងដាក់សម្ពាធលើមាស។ មាសនៅប្រហែល $3,735 កម្រិតសំខាន់ $3,754 ខាងលើ និង $3,679 ខាងក្រោម។",
       "ដុល្លារល្អ [មិនទិញ មិនលក់]។"
     ]
+  },
+  {
+    "ts": "2026-12-04T13:54:22+07:00",
+    "kind": "post",
+    "event": "Non-Farm Employment Change",
+    "impact": "high",
+    "time_label": "Fri 4 Dec · 20:30 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "Gold good",
+    "headline": "NFP −6,000 vs 92K forecast — a big miss; Sept–Oct revised down 78K",
+    "body": [
+      "Actual −6,000 vs forecast 92K vs previous 165K — a big miss; hiring was flat and Sept–Oct were revised down 78K combined.",
+      "A much weaker jobs picture than expected, which takes pressure off the Fed to hike and supports gold.",
+      "Gold near $3,710, up from about $3,650 before the print; watch $3,706 above, $3,639 below."
+    ],
+    "khmer": [
+      "ការងារថ្មី −6,000 ធៀបនឹងការរំពឹង 92K (មុន 165K) — ខ្សោយជាងការគិតច្រើន ហើយខែ Sep–Oct ត្រូវបានកែចុះ 78K។",
+      "លទ្ធផលនេះជួយមាស ព្រោះ Fed មិនសូវមានសម្ពាធដំឡើងអត្រាការប្រាក់។",
+      "មាសនៅប្រហែល $3,710 កម្រិតសំខាន់ $3,706 ខាងលើ និង $3,639 ខាងក្រោម។"
+    ]
+  },
+  {
+    "ts": "2026-12-04T13:54:22+07:00",
+    "kind": "post",
+    "event": "Unemployment Rate",
+    "impact": "high",
+    "time_label": "Fri 4 Dec · 20:30 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "Dollar good",
+    "headline": "Unemployment 4.0% vs 4.1% forecast — a small dip",
+    "body": [
+      "Actual 4.0% vs forecast 4.1% vs previous 4.1% — a small dip; BLS says it changed little.",
+      "Slightly fewer unemployed helps the dollar a touch, but it is a small move and the jobs miss pulls the other way.",
+      "Gold near $3,710, up from about $3,650 before the print; watch $3,706 above, $3,639 below."
+    ],
+    "khmer": [
+      "អត្រាគ្មានការងារ 4.0% ធៀបនឹងការរំពឹង 4.1% (មុន 4.1%) — ធ្លាក់ចុះបន្តិច ប៉ុន្តែ BLS ថាមិនសូវផ្លាស់ប្តូរ។",
+      "លទ្ធផលនេះជួយដុល្លារបន្តិច ប៉ុន្តែជាការផ្លាស់ប្តូរតូច ហើយលទ្ធផលការងារ NFP ខ្សោយទាញផ្ទុយគ្នា។",
+      "មាសនៅប្រហែល $3,710 កម្រិតសំខាន់ $3,706 ខាងលើ និង $3,639 ខាងក្រោម។"
+    ]
+  },
+  {
+    "ts": "2026-12-04T13:54:22+07:00",
+    "kind": "post",
+    "event": "Average Hourly Earnings m/m",
+    "impact": "high",
+    "time_label": "Fri 4 Dec · 20:30 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "Gold good",
+    "headline": "Wages +0.2% m/m vs 0.3% forecast — cooler than expected",
+    "body": [
+      "Actual +0.2% vs forecast +0.3% vs previous +0.4% — wages cooled more than expected.",
+      "Softer wage growth eases inflation pressure and the case for more hikes, which supports gold.",
+      "Gold near $3,710, up from about $3,650 before the print; watch $3,706 above, $3,639 below."
+    ],
+    "khmer": [
+      "ប្រាក់ឈ្នួល +0.2% ធៀបនឹងការរំពឹង +0.3% (មុន +0.4%) — កើនយឺតជាងការគិត។",
+      "ប្រាក់ឈ្នួលយឺតជួយមាស ព្រោះសម្ពាធអតិផរណាថយចុះ។",
+      "មាសនៅប្រហែល $3,710 កម្រិតសំខាន់ $3,706 ខាងលើ និង $3,639 ខាងក្រោម។"
+    ]
+  },
+  {
+    "ts": "2026-12-04T13:54:22+07:00",
+    "kind": "post",
+    "event": "Average Hourly Earnings y/y",
+    "impact": "high",
+    "time_label": "Fri 4 Dec · 20:30 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "Wages +3.0% y/y, exactly in line with forecast",
+    "body": [
+      "Actual +3.0% vs forecast +3.0% vs previous +3.1% — exactly in line.",
+      "No surprise in yearly wages, so this one moves nothing on its own; the NFP miss is the story for gold.",
+      "Gold near $3,710, up from about $3,650 before the print; watch $3,706 above, $3,639 below."
+    ],
+    "khmer": [
+      "ប្រាក់ឈ្នួលប្រចាំឆ្នាំ +3.0% ត្រូវនឹងការរំពឹង (មុន +3.1%) — មិនមានអ្វីភ្ញាក់ផ្អើល។",
+      "លទ្ធផលនេះមិនផ្លាស់ប្តូរអ្វីទេ។",
+      "មាសនៅប្រហែល $3,710 កម្រិតសំខាន់ $3,706 ខាងលើ និង $3,639 ខាងក្រោម។"
+    ]
+  },
+  {
+    "ts": "2026-12-04T13:54:22+07:00",
+    "kind": "post",
+    "event": "Labor Force Participation Rate",
+    "impact": "medium",
+    "time_label": "Fri 4 Dec · 20:30 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "Participation 61.8% vs 61.9% previous — little changed",
+    "body": [
+      "Actual 61.8% vs previous 61.9% — down a touch; BLS says it changed little.",
+      "Barely moved, so it adds nothing to the jobs story.",
+      "Gold near $3,710, up from about $3,650 before the print; watch $3,706 above, $3,639 below."
+    ],
+    "khmer": [
+      "អត្រាចូលរួមក្នុងកម្លាំងពលកម្ម 61.8% ធៀបនឹងមុន 61.9% — ធ្លាក់បន្តិច មិនសូវផ្លាស់ប្តូរ។",
+      "លទ្ធផលនេះមិនផ្លាស់ប្តូរអ្វីទេ។",
+      "មាសនៅប្រហែល $3,710 កម្រិតសំខាន់ $3,706 ខាងលើ និង $3,639 ខាងក្រោម។"
+    ]
+  },
+  {
+    "ts": "2026-12-04T13:54:22+07:00",
+    "kind": "post",
+    "event": "U6 Underemployment Rate",
+    "impact": "medium",
+    "time_label": "Fri 4 Dec · 20:30 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "Dollar good",
+    "headline": "U6 7.5% vs 7.9% previous — underemployment fell",
+    "body": [
+      "Actual 7.5% vs previous 7.9% — underemployment fell as part-time work for economic reasons dropped.",
+      "Fewer underemployed workers is a firmer labor sign, helping the dollar a touch, though the NFP miss dominates.",
+      "Gold near $3,710, up from about $3,650 before the print; watch $3,706 above, $3,639 below."
+    ],
+    "khmer": [
+      "U6 7.5% ធៀបនឹងមុន 7.9% — អ្នកធ្វើការក្រៅម៉ោងដោយសារហេតុផលសេដ្ឋកិច្ចថយចុះ។",
+      "លទ្ធផលនេះជួយដុល្លារបន្តិច ប៉ុន្តែ NFP ខ្សោយនៅតែជាអ្វីដែលសំខាន់។",
+      "មាសនៅប្រហែល $3,710 កម្រិតសំខាន់ $3,706 ខាងលើ និង $3,639 ខាងក្រោម។"
+    ]
   }
 ]

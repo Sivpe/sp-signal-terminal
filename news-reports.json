@@ -990,5 +990,47 @@
       "លទ្ធផលនេះជួយដុល្លារបន្តិច ប៉ុន្តែ NFP ខ្សោយនៅតែជាអ្វីដែលសំខាន់។",
       "មាសនៅប្រហែល $3,710 កម្រិតសំខាន់ $3,706 ខាងលើ និង $3,639 ខាងក្រោម។"
     ]
+  },
+  {
+    "ts": "2026-12-04T21:50:39+07:00",
+    "kind": "pre",
+    "event": "Michigan Consumer Sentiment (Prelim)",
+    "impact": "medium",
+    "time_label": "Fri 4 Dec · 22:00 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "Michigan Sentiment in ~10 min — forecast 53.4 vs previous 51.5",
+    "body": [
+      "Forecast 53.4 vs previous 51.5.",
+      "A stronger reading usually lifts the dollar and pressures gold; a miss does the opposite.",
+      "Gold ~$3,729 after jumping on the weak jobs print; $3,706 is the level just below.",
+      "Only a big beat would flip this toward Dollar good."
+    ],
+    "khmer": [
+      "ព័ត៌មាន Michigan Consumer Sentiment នឹងចេញក្នុង ~10 នាទីទៀត ម៉ោង 22:00។",
+      "ការព្យាករណ៍ 53.4 ធៀបនឹងលើកមុន 51.5។ បើលទ្ធផលខ្ពស់ ដុល្លារឡើង មាសចុះ។ បើទាប មាសឡើង។",
+      "មាសឥឡូវ ~$3,729 កម្រិតសំខាន់ $3,706។ គ្មានអ្នកឈ្នះច្បាស់ [NO TRADE]។"
+    ]
+  },
+  {
+    "ts": "2026-12-04T21:50:39+07:00",
+    "kind": "pre",
+    "event": "Michigan 1-Year Inflation Expectations",
+    "impact": "medium",
+    "time_label": "Fri 4 Dec · 22:00 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "Michigan 1-Yr Inflation Expectations in ~10 min — forecast 3.7% vs previous 3.7%",
+    "body": [
+      "Forecast 3.7% vs previous 3.7%.",
+      "Higher inflation expectations usually support gold as a hedge; a lower print eases that support and can firm the dollar.",
+      "Gold ~$3,729, with $3,706 the level just below.",
+      "A rise above 3.7% would flip this toward Gold good."
+    ],
+    "khmer": [
+      "ព័ត៌មាន Michigan 1-Year Inflation Expectations នឹងចេញក្នុង ~10 នាទីទៀត ម៉ោង 22:00។",
+      "ការព្យាករណ៍ 3.7% ដូចលើកមុន។ បើការរំពឹងអតិផរណាឡើង មាសឡើង។ បើចុះ មាសចុះ។",
+      "មាសឥឡូវ ~$3,729 កម្រិតសំខាន់ $3,706។ គ្មានអ្នកឈ្នះច្បាស់ [NO TRADE]។"
+    ]
   }
 ]

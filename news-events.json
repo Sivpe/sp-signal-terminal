@@ -1,45 +1,5 @@
 [
   {
-    "event": "Non-Farm Employment Change",
-    "time": "2026-12-04T20:30:00+07:00",
-    "impact": "high"
-  },
-  {
-    "event": "Unemployment Rate",
-    "time": "2026-12-04T20:30:00+07:00",
-    "impact": "high"
-  },
-  {
-    "event": "Average Hourly Earnings m/m",
-    "time": "2026-12-04T20:30:00+07:00",
-    "impact": "high"
-  },
-  {
-    "event": "Average Hourly Earnings y/y",
-    "time": "2026-12-04T20:30:00+07:00",
-    "impact": "high"
-  },
-  {
-    "event": "Labor Force Participation Rate",
-    "time": "2026-12-04T20:30:00+07:00",
-    "impact": "medium"
-  },
-  {
-    "event": "U6 Underemployment Rate",
-    "time": "2026-12-04T20:30:00+07:00",
-    "impact": "medium"
-  },
-  {
-    "event": "Michigan Consumer Sentiment (Prelim)",
-    "time": "2026-12-04T22:00:00+07:00",
-    "impact": "medium"
-  },
-  {
-    "event": "Michigan 1-Year Inflation Expectations",
-    "time": "2026-12-04T22:00:00+07:00",
-    "impact": "medium"
-  },
-  {
     "event": "FOMC Rate Decision (Dec 8-9 meeting)",
     "time": "2026-12-10T02:00:00+07:00",
     "impact": "high"

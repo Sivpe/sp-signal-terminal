@@ -1072,5 +1072,25 @@
       "តែអារម្មណ៍អ្នកប្រើប្រាស់ឡើងខ្លាំងក្នុងពេលតែមួយ។",
       "មាសនៅជិត $3,730។ គ្មានអ្នកឈ្នះច្បាស់លាស់ — កុំជួញដូរ។"
     ]
+  },
+  {
+    "ts": "2026-12-10T01:47:34+07:00",
+    "kind": "pre",
+    "event": "FOMC Rate Decision",
+    "impact": "high",
+    "time_label": "Thu 10 Dec · 02:00 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "FOMC hike to 4.00–4.25% is ~95% priced in; 2027 dots and press conference decide gold's direction",
+    "body": [
+      "Forecast 4.00–4.25% vs previous 3.75–4.00% — a 25bp hike is about 95% priced in.",
+      "Gold is near $3,782, under $3,800–$3,822 resistance. Hawkish 2027 dots would lift the dollar and pressure gold; a dovish pause signal would flip it gold-friendly.",
+      "No clear winner — the hike itself is old news, so guidance decides. [Call: NO TRADE]"
+    ],
+    "khmer": [
+      "ការព្យាករណ៍ 4.00–4.25% ធៀបនឹង 3.75–4.00% ពីមុន — ការដំឡើងអត្រា 25bp ត្រូវបានរំពឹងទុករួចហើយប្រហែល 95%។",
+      "មាសនៅជិត $3,782 ក្រោមតំបន់ធន់ $3,800–$3,822។ បើ Fed បង្ហាញថានឹងដំឡើងអត្រាទៀតក្នុងឆ្នាំ 2027 ដុល្លារអាចឡើង ហើយមាសអាចធ្លាក់។ បើ Fed បង្ហាញថានឹងឈប់ដំឡើង មាសអាចឡើងវិញ។",
+      "គ្មានអ្នកឈ្នះច្បាស់លាស់ — [Call: NO TRADE] កុំជួញដូរ។"
+    ]
   }
 ]

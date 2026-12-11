@@ -1,21 +1,5 @@
 [
  {
-  "ts": "2026-11-13T22:08:00+07:00",
-  "kind": "post",
-  "event": "Fed's Logan Speaks",
-  "time_label": "Fri 13 Nov · 21:40 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "Logan's speech was technical — no new rate signal, hawkish backdrop unchanged",
-  "body": [
-   "What she said: at the Dallas Fed's Bank Funding Conference, Logan said the US Treasury market is functioning 'very well' and the Fed should strengthen its support tools, including extending discount-window operations to weekends and holidays.",
-   "No new rate-path signal: her Tuesday stance (at least two more 25bp hikes) stands unchanged. The hawkish backdrop is intact — December hike ~89–91% priced, dollar near a 19-month high, 10-year yield ~5.13%.",
-   "Gold ~$3,890–3,910, recovering modestly from Thursday's 13-month low (~$3,874) but still under the $3,900–3,910 pivot and on track for a >4% weekly loss. No source reports a specific gold move on the speech.",
-   "Levels: resistance $3,925 / $3,937 above; support $3,884 / $3,875 / $3,860 below. A break of $3,937 would change the picture.",
-   "Call: NO TRADE — nothing tradable in a technical speech, and Bowman speaks at 22:50 Phnom Penh with Daly at 00:00. No manual scalps into those prints, per the standing rule."
-  ],
-  "impact": "low"
- },
- {
   "ts": "2026-11-13T22:37:00+07:00",
   "kind": "pre",
   "event": "Fed's Bowman Speaks",
@@ -1139,6 +1123,29 @@
    "លទ្ធផលពិតធៀបនឹងការព្យាករណ៍៖ Core m/m 0.2% ត្រូវនឹង 0.2%, Core y/y 2.9% ត្រូវនឹង 2.9%, CPI m/m -0.1% ត្រូវនឹង -0.1%, CPI y/y 3.7% ត្រូវនឹង 3.7% — ត្រូវតាមការព្យាករណ៍ទាំងអស់។",
    "គ្មានអ្វីភ្ញាក់ផ្អើលទេ។ អតិផរណាប្រចាំខែថយចុះ ប៉ុន្តែអតិផរណាប្រចាំឆ្នាំនៅតែខ្ពស់។ មាសនៅប្រហែល $3,764–$3,780 ដោយមានកម្រិតទ្រទ្រង់ $3,748 និងកម្រិតរារាំង $3,795។",
    "គ្មានអ្នកឈ្នះច្បាស់លាស់ទេ។ [Call: NO TRADE] កុំជួញដូរ។"
+  ]
+ },
+ {
+  "ts": "2026-12-12T01:47:34+07:00",
+  "kind": "pre",
+  "event": "FOMC Member Waller Speaks",
+  "impact": "medium",
+  "time_label": "Sat 12 Dec · 02:00 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Dollar good",
+  "headline": "Hawkish Waller expected after hawkish Fed — dollar favoured, but priced in",
+  "body": [
+   "Speech — no forecast / previous numbers.",
+   "Waller has been one of the Fed's most hawkish voices, so a repeat of that tone supports the dollar and pressures gold; only a softer surprise would flip it. Gold is near $3,700, with $3,700 as the key support — a break below opens $3,600.",
+   "Dollar good. [Call: NO TRADE]",
+   "Caution: the first minutes after he starts speaking are spike territory — no manual scalps into the speech."
+  ],
+  "khmer": [
+   "⏰ 🟠 FOMC Member Waller Speaks ក្នុងរយៈពេលប្រហែល ១០ នាទីទៀត — ម៉ោង 02:00 ភ្នំពេញ",
+   "នេះជាសុន្ទរកថា — គ្មានលេខព្យាករណ៍ទេ។",
+   "លោក Waller ជាសំឡេងមួយដែលចង់ដំឡើងអត្រាការប្រាក់ខ្លាំងបំផុតក្នុង Fed ដូច្នេះបើគាត់និយាយដូចមុន វានឹងជួយដុល្លារ និងដាក់សម្ពាធលើមាស។ មានតែការនិយាយទន់ភ្លន់ជាងការរំពឹងទេ ទើបអាចប្តូរបាន។ មាសនៅប្រហែល $3,700 ហើយ $3,700 ជាកម្រិតទ្រទ្រង់សំខាន់ — បើធ្លាក់ក្រោមនេះ អាចទៅដល់ $3,600។",
+   "ដុល្លារល្អ។ [Call: NO TRADE] កុំជួញដូរ។",
+   "ប្រយ័ត្ន៖ នាទីដំបូងៗក្រោយគាត់ចាប់ផ្តើមនិយាយ តម្លៃអាចលោតខ្លាំង — កុំ scalp ដោយដៃចូលក្នុងសុន្ទរកថានេះ។"
   ]
  }
 ]

@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "event": "PPI m/m",
+    "time": "2026-12-15T20:30:00+07:00",
+    "impact": "high"
+  },
+  {
+    "event": "Core PPI m/m",
+    "time": "2026-12-15T20:30:00+07:00",
+    "impact": "high"
+  }
+]

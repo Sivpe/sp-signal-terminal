@@ -1,22 +1,5 @@
 [
  {
-  "ts": "2026-11-16T23:49:00+07:00",
-  "kind": "pre",
-  "event": "Fed Chair Warsh Opening Remarks (AI forum, San Francisco)",
-  "impact": "high",
-  "time_label": "Mon 16 Nov · 00:00 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "Warsh speaks in ~10 min — themed AI remarks, little direct policy signal expected",
-  "body": [
-   "No forecast — a speech, not data. Fed Chair Kevin Warsh opens the Fed's Productivity and Jobs Task Force conference in San Francisco, on whether AI will lower inflation, raise prices, or displace workers.",
-   "Opening remarks at a themed conference usually carry little direct policy guidance — and Warsh has said he doesn't prejudge meetings and avoids forward guidance.",
-   "Gold ~$3,863, down ~0.6% today, pinned just above $3,850 support after a ~4.5% drop last week to a 13-month low ($3,832 overnight). Resistance $3,925. Two-way risk at the print.",
-   "Backdrop: the market is ~94% priced for a 25bp Dec hike, yields past 5%, and the Fed chorus this week (Schmid, Collins, Jefferson) has been hawkish. Warsh's known line — AI productivity can ease inflation — is the one dovish surprise that could lift gold.",
-   "Flip: if Warsh says AI disinflation is real and a Dec hike isn't a done deal, lean BUY; if he backs further tightening or keeps 50bp talk alive, SELL pressure — watch $3,850 then $3,832.",
-   "Caution: the first minutes after the remarks are spike territory — no manual scalps into the print, per the standing rule."
-  ]
- },
- {
   "ts": "2026-11-17T00:20:00+07:00",
   "kind": "post",
   "event": "Fed Chair Warsh Opening Remarks (AI forum, San Francisco)",
@@ -1155,6 +1138,27 @@
    "ការព្យាករណ៍បង្ហាញថាអតិផរណាថយចុះ ដូច្នេះបើលទ្ធផលត្រូវតាមការព្យាករណ៍ ឬទាបជាង វានឹងជួយមាស។ បើ Core ខ្ពស់ (0.4% ឡើង) ដុល្លារនឹងឡើង ហើយមាសនឹងរងសម្ពាធ។ មាសនៅប្រហែល $3,705 កម្រិតរារាំងជិត $3,724 និងកម្រិតទ្រទ្រង់ជិត $3,689។",
    "មិនទាន់មានអ្នកឈ្នះច្បាស់មុនលេខចេញទេ។ [Call: NO TRADE] កុំជួញដូរ។",
    "ប្រយ័ត្ន៖ នាទីដំបូងបន្ទាប់ពីលេខចេញ តម្លៃអាចលោតខ្លាំង — កុំ scalp ដោយដៃចូលទៅក្នុងលេខនេះ។"
+  ]
+ },
+ {
+  "ts": "2026-12-15T20:38:06+07:00",
+  "kind": "post",
+  "event": "US PPI (PPI m/m & Core PPI m/m)",
+  "impact": "high",
+  "time_label": "Tue 15 Dec · 20:30 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Dollar good",
+  "headline": "Core PPI hot at 0.4% vs 0.2% forecast; headline -0.1% in line — dollar favoured, gold pressured",
+  "body": [
+   "Actual vs forecast vs previous: PPI m/m -0.1% vs -0.1% vs 0.3% (in line); Core PPI m/m 0.4% vs 0.2% vs 0.3% (beat / hot).",
+   "The hot core says underlying producer inflation is still firm, which supports the dollar and pressures gold. Gold is around $3,708, still holding $3,700; resistance near $3,724, support near $3,693 — a break below $3,693 would confirm the pressure.",
+   "Dollar good. [Call: NO TRADE]"
+  ],
+  "khmer": [
+   "📋 🔴 US PPI — លទ្ធផល · ម៉ោង 20:30 ភ្នំពេញ",
+   "លទ្ធផលធៀបនឹងការព្យាករណ៍ និងមុន៖ PPI m/m -0.1% ធៀប -0.1% ធៀប 0.3% (ត្រូវតាមការព្យាករណ៍); Core PPI m/m 0.4% ធៀប 0.2% ធៀប 0.3% (ខ្ពស់ជាងការព្យាករណ៍)។",
+   "Core ខ្ពស់បង្ហាញថាអតិផរណាមូលដ្ឋាននៅតែរឹង ដែលជួយដុល្លារ និងដាក់សម្ពាធលើមាស។ មាសនៅប្រហែល $3,708 នៅតែទប់ $3,700; កម្រិតរារាំងជិត $3,724 កម្រិតទ្រទ្រង់ជិត $3,693 — បើធ្លាក់ក្រោម $3,693 សម្ពាធនឹងច្បាស់ជាងនេះ។",
+   "ដុល្លារល្អ។ [Call: NO TRADE] កុំជួញដូរ។"
   ]
  }
 ]

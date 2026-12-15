@@ -1,22 +1,5 @@
 [
  {
-  "ts": "2026-11-13T22:58:00+07:00",
-  "kind": "post",
-  "event": "Fed's Bowman Speaks",
-  "time_label": "Fri 13 Nov · 22:50 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "Bowman's speech was on supervision and regulation — no new rate signal, hawkish backdrop unchanged",
-  "body": [
-   "What she said: tonight's speech was on supervision and regulation (per the Fed schedule), not the economy or rates — in line with her role as Vice Chair for Supervision. No new rate-path remarks have been reported in the wires.",
-   "Her stance is unchanged from Tuesday (10 Nov): inflation 'has persisted longer than hoped', 'still work to do' to reach 2%, core PCE ~3.3% — a hawkish lean, but she stopped short of endorsing a December hike.",
-   "What it means for gold: nothing changes. The hawkish backdrop is intact — a December 25bp hike is ~88% priced, the 10-year yield is ~5.13%, and the dollar is near a 19-month high. No source reports a gold move on the speech.",
-   "Gold ~$3,878, drifting just under $3,900 after today's small PPI bounce, still down ~4% on the week after Thursday's slide to a 13-month low near $3,853.",
-   "Levels: resistance $3,900 / $3,937 above; support $3,870 / $3,853 below. Next up: Fed's Daly speaks at 00:00 Phnom Penh — no manual scalps into that print, per the standing rule.",
-   "Call: NO TRADE — a supervision speech with no policy content is not tradable for gold."
-  ],
-  "impact": "low"
- },
- {
   "ts": "2026-11-16T23:49:00+07:00",
   "kind": "pre",
   "event": "Fed Chair Warsh Opening Remarks (AI forum, San Francisco)",
@@ -1150,6 +1133,28 @@
    "នេះជាសុន្ទរកថា — គ្មានលេខទេ ហើយគាត់និយាយរឹងដូចការរំពឹង។",
    "លោក Waller និយាយថា ការព្យាករណ៍របស់ Fed បានផ្ញើសញ្ញារឹងដូចគាត់ចង់ឃើញ អតិផរណាត្រូវបន្តធ្លាក់មុននឹងកាត់អត្រាការប្រាក់ ហើយគាត់មិនប្រាប់ថាឆ្នាំ 2027 ត្រូវដំឡើង 2 ឬ 3 ដងទេ។ មាសនៅប្រហែល $3,720 ហើយ $3,700 ជាកម្រិតទ្រទ្រង់សំខាន់ត្រូវមើល។",
    "ដុល្លារល្អ។ [Call: NO TRADE] កុំជួញដូរ។"
+  ]
+ },
+ {
+  "ts": "2026-12-15T20:18:07+07:00",
+  "kind": "pre",
+  "event": "US PPI (PPI m/m & Core PPI m/m)",
+  "impact": "high",
+  "time_label": "Tue 15 Dec · 20:30 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "No clear winner",
+  "headline": "US PPI due 20:30; headline forecast -0.1% m/m, core 0.2% — hot print pressures gold, soft print helps it",
+  "body": [
+   "Forecast vs previous: PPI m/m -0.1% vs 0.3%, Core PPI m/m 0.2% vs 0.3%.",
+   "The forecast is cooler, so an in-line or softer print helps gold, while a hot core (0.4%+) would lift the dollar and pressure gold. Gold is around $3,705, with resistance near $3,724 and support near $3,689.",
+   "No clear winner before the number. [Call: NO TRADE]",
+   "Caution: the first minutes after the release are spike territory — no manual scalps into the print."
+  ],
+  "khmer": [
+   "ការព្យាករណ៍ធៀបនឹងមុន៖ PPI m/m -0.1% ធៀប 0.3%, Core PPI m/m 0.2% ធៀប 0.3%។",
+   "ការព្យាករណ៍បង្ហាញថាអតិផរណាថយចុះ ដូច្នេះបើលទ្ធផលត្រូវតាមការព្យាករណ៍ ឬទាបជាង វានឹងជួយមាស។ បើ Core ខ្ពស់ (0.4% ឡើង) ដុល្លារនឹងឡើង ហើយមាសនឹងរងសម្ពាធ។ មាសនៅប្រហែល $3,705 កម្រិតរារាំងជិត $3,724 និងកម្រិតទ្រទ្រង់ជិត $3,689។",
+   "មិនទាន់មានអ្នកឈ្នះច្បាស់មុនលេខចេញទេ។ [Call: NO TRADE] កុំជួញដូរ។",
+   "ប្រយ័ត្ន៖ នាទីដំបូងបន្ទាប់ពីលេខចេញ តម្លៃអាចលោតខ្លាំង — កុំ scalp ដោយដៃចូលទៅក្នុងលេខនេះ។"
   ]
  }
 ]

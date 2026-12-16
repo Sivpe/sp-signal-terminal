@@ -1,22 +1,5 @@
 [
  {
-  "ts": "2026-11-17T20:10:00+07:00",
-  "kind": "pre",
-  "event": "ADP Employment Change (4-week average)",
-  "impact": "medium",
-  "time_label": "Tue 17 Nov · 20:15 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "ADP weekly pulse in ~10 min — lagged average, no consensus, no trade into it",
-  "body": [
-   "No forecast published — no consensus exists for this weekly pulse. Previous: 19.75K (4-week average, week ending 24 Oct).",
-   "This is a lagged 4-week moving average (data ~2 weeks old), not a fresh payroll count — it rarely moves gold on its own.",
-   "Gold ~$3,865, hovering near a 14-month low; day range $3,843–$3,887. Support $3,840–$3,845, resistance $3,880. A firm dollar and Fed-tightening bets keep it pinned.",
-   "The real mover tonight is US Retail Sales at 20:30 Phnom Penh (high impact) — just 15 minutes later. ADP is the warm-up, not the trade.",
-   "Flip: a jump in the average above ~25K would back the dollar and push gold toward $3,845 support; a drop below ~15K would ease dollar pressure and open $3,880.",
-   "Caution: the first minutes after a release are spike territory — no manual scalps into the print, per the standing rule."
-  ]
- },
- {
   "ts": "2026-11-17T20:20:00+07:00",
   "kind": "pre",
   "event": "US Retail Sales (MoM, Oct)",
@@ -1165,6 +1148,27 @@
    "បើលទ្ធផលខ្លាំង ដុល្លារនឹងឡើង ហើយមាសនឹងរងសម្ពាធ។ បើលទ្ធផលខ្សោយ ការភ័យខ្លាច Fed ដំឡើងអត្រាការប្រាក់នឹងថយ ហើយមាសនឹងបានជំនួយ។ មាសនៅប្រហែល $3,656 កម្រិតទ្រទ្រង់ជិត $3,653 និងកម្រិតរារាំងជិត $3,694។",
    "មិនទាន់មានអ្នកឈ្នះច្បាស់មុនលេខចេញទេ។ [Call: NO TRADE] កុំជួញដូរ។",
    "ប្រយ័ត្ន៖ នាទីដំបូងបន្ទាប់ពីលេខចេញ តម្លៃអាចលោតខ្លាំង — កុំ scalp ដោយដៃមុនលេខចេញ។"
+  ]
+ },
+ {
+  "ts": "2026-12-16T20:37:34+07:00",
+  "kind": "post",
+  "event": "US Retail Sales (Retail Sales m/m & Core Retail Sales m/m)",
+  "impact": "high",
+  "time_label": "Wed 16 Dec · 20:30 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Dollar good",
+  "headline": "Retail Sales flat 0.0% in line, Core 0.0% beat -0.1% forecast; ex gas/autos strong at 0.7% — dollar favoured, gold pressured",
+  "body": [
+   "Actual vs forecast vs previous: Retail Sales m/m 0.0% vs 0.0% vs 0.2% (in line); Core Retail Sales m/m 0.0% vs -0.1% vs 0.6% (small beat). Sales ex gas/autos rose 0.7% vs 0.2% forecast.",
+   "Underlying spending is stronger than the flat headline, which supports the dollar and pressures gold. Gold is around $3,656-$3,662, near support $3,648-$3,653, with resistance near $3,694 — do not chase a sell into support.",
+   "Dollar good. [Call: NO TRADE]"
+  ],
+  "khmer": [
+   "📋 🔴 US Retail Sales — លទ្ធផល · ម៉ោង 20:30 ភ្នំពេញ",
+   "លទ្ធផលធៀបនឹងការព្យាករណ៍ និងមុន៖ Retail Sales m/m 0.0% ធៀប 0.0% ធៀប 0.2% (ត្រូវតាមការព្យាករណ៍); Core Retail Sales m/m 0.0% ធៀប -0.1% ធៀប 0.6% (ខ្ពស់ជាងបន្តិច)។ ការលក់មិនរាប់សាំង និងរថយន្ត កើន 0.7% ធៀបការព្យាករណ៍ 0.2%។",
+   "ការចំណាយពិតខ្លាំងជាងលេខសរុបដែលនៅនឹងថ្កល់ ដែលជួយដុល្លារ និងដាក់សម្ពាធលើមាស។ មាសនៅប្រហែល $3,656-$3,662 ជិតកម្រិតទ្រទ្រង់ $3,648-$3,653 កម្រិតរារាំងជិត $3,694 — កុំដេញលក់ចូលកម្រិតទ្រទ្រង់។",
+   "ដុល្លារល្អ។ [Call: NO TRADE] កុំជួញដូរ។"
   ]
  }
 ]

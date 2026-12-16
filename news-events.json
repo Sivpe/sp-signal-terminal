@@ -1,12 +1,12 @@
 [
   {
-    "event": "PPI m/m",
-    "time": "2026-12-15T20:30:00+07:00",
+    "event": "Core Retail Sales m/m",
+    "time": "2026-12-16T20:30:00+07:00",
     "impact": "high"
   },
   {
-    "event": "Core PPI m/m",
-    "time": "2026-12-15T20:30:00+07:00",
+    "event": "Retail Sales m/m",
+    "time": "2026-12-16T20:30:00+07:00",
     "impact": "high"
   }
 ]

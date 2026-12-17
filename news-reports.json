@@ -2,23 +2,6 @@
  {
   "ts": "2026-11-17T20:40:00+07:00",
   "kind": "post",
-  "event": "ADP Employment Change (4-week average)",
-  "impact": "medium",
-  "time_label": "Tue 17 Nov · 20:15 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "ADP jobs pulse beat the last print (24K vs 20K) — small, lagged, no trade",
-  "body": [
-   "Actual: 24K average weekly gain vs previous 20K (last print 19.75K for the window ending 24 Oct). No forecast was published for this weekly pulse.",
-   "Verdict: a modest beat vs the previous window — private hiring picked up slightly, but this is a lagged 4-week moving average, not a fresh payroll count.",
-   "What it means for gold: slightly stronger jobs is a small dollar-positive, gold-negative nudge — but too small and too stale to move the market on its own.",
-   "Gold's reaction: no specific move reported on this print — gold was holding ~$3,855-3,865 around the release, just above the key $3,850 support (Monday's low $3,832.70).",
-   "Levels: support $3,850, then $3,832; resistance $3,880, then $3,895-3,900. The real test came 15 minutes later: US Retail Sales at 20:30 Phnom Penh.",
-   "Call: NO TRADE — a lagged average with no consensus is not a trading signal."
-  ]
- },
- {
-  "ts": "2026-11-17T20:40:00+07:00",
-  "kind": "post",
   "event": "US Retail Sales (MoM, Oct)",
   "impact": "high",
   "time_label": "Tue 17 Nov · 20:30 Phnom Penh",
@@ -1173,6 +1156,29 @@
    "បើលទ្ធផលខ្លាំងជាងការព្យាករណ៍ ដុល្លារនឹងឡើង ហើយមាសនឹងរងសម្ពាធ។ បើលទ្ធផលខ្សោយ ការភ័យខ្លាច Fed ដំឡើងអត្រាការប្រាក់នឹងថយ ហើយមាសនឹងបានជំនួយ។ មាសនៅប្រហែល $3,685-$3,695 ក្រោមកម្រិតរារាំងជិត $3,700-$3,706 និងមានកម្រិត pivot ប្រចាំថ្ងៃជិត $3,659 នៅខាងក្រោម។",
    "មិនទាន់មានអ្នកឈ្នះច្បាស់មុនលេខចេញទេ — ស្ទង់មតិនេះប្រែប្រួលខ្លាំងពីមួយខែទៅមួយខែ។ [Call: NO TRADE] កុំជួញដូរ។",
    "ប្រយ័ត្ន៖ នាទីដំបូងបន្ទាប់ពីលេខចេញ តម្លៃអាចលោតខ្លាំង — កុំ scalp ដោយដៃមុនលេខចេញ។"
+  ]
+ },
+ {
+  "ts": "2026-12-17T20:47:34+07:00",
+  "kind": "post",
+  "event": "Philly Fed Manufacturing Index",
+  "impact": "medium",
+  "time_label": "Thu 17 Dec · 20:30 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "📋 🟠 Philly Fed Manufacturing Index — result · 20:30 Phnom Penh",
+  "body": [
+   "Actual 2.3 vs forecast 12.3 vs previous 6.3 — big miss.",
+   "Weaker US factory activity is softer for the dollar and helps gold, with gold near $3,680.",
+   "Key level: $3,700 resistance above; a break there opens more upside, rejection keeps the range.",
+   "**Gold good** [Call: NO TRADE] — regional survey alone is not enough to chase."
+  ],
+  "khmer": [
+   "📋 🟠 សន្ទស្សន៍ផលិតកម្ម Philly Fed — លទ្ធផល · 20:30 ភ្នំពេញ",
+   "លទ្ធផលពិត 2.3 ធៀបនឹងការរំពឹង 12.3 និងមុន 6.3 — ខ្សោយជាងច្រើន។",
+   "សកម្មភាពរោងចក្រអាមេរិកខ្សោយ ធ្វើឱ្យដុល្លារខ្សោយ និងជួយមាស ដែលនៅជិត $3,680។",
+   "កម្រិតសំខាន់៖ $3,700 ជាឧបសគ្គខាងលើ។",
+   "**មាសល្អ** [Call: NO TRADE] — ទិន្នន័យតំបន់មួយនេះមិនគ្រប់គ្រាន់ដើម្បីដេញតាមទេ។"
   ]
  }
 ]

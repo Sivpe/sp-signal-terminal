@@ -60,6 +60,11 @@ button{font-family:inherit;cursor:pointer}
 .limpanel .sep{font-size:0;line-height:0;height:0;border-top:1px dashed #57451d;margin:11px 0;overflow:hidden}
 .limbar{height:5px;background:#2a2113;border-radius:3px;overflow:hidden;vertical-align:middle;display:inline-block;width:170px;margin-left:8px}
 .limbar i{display:block;height:100%;background:linear-gradient(90deg,#caa437,#f0cd6e)}
+.limset-group{margin-top:16px;font-weight:700;color:var(--gold2);font-size:12.5px;letter-spacing:.6px;text-transform:uppercase}
+.limset-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid rgba(201,164,78,.12);font-size:14px}
+.limset-row label{flex:1}
+.limset-row input[type=number],.limset-row select{background:#0d0a06;border:1px solid #3d2f16;border-radius:9px;color:var(--txt);padding:8px 10px;font-size:14px;width:140px;text-align:right}
+.limset-row input[type=checkbox]{width:22px;height:22px;accent-color:#caa437;flex:none}
 .jday{background:linear-gradient(180deg,#17130c,#100d08);border:1px solid #3d2f16;border-radius:16px;padding:14px;margin-top:12px;box-shadow:0 8px 22px rgba(0,0,0,.45)}
 .jtop{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
 .jdate{font-family:Georgia,"Times New Roman",serif;font-size:16px;color:#f6d47c}
@@ -638,11 +643,22 @@ input,select,textarea{background:#0d0b07!important;border-color:#3d2f16!importan
     <section class="section" id="sec-limit">
       <div class="card mb">
         <h3>⚡ SP Limit Quick Scalp — live mirror</h3>
-        <p class="note">A read-only mirror of your Quick Scalp EA panel (v2) on the VPS, updated every 15 seconds over your private Tailscale link — the same numbers as the panel on your MT5 chart. It only loads on <b>your</b> devices with <b>Tailscale ON</b>. The website can look, never touch: it sends nothing back to the EA.</p>
+        <p class="note">A live mirror of your Quick Scalp EA panel (v2) on the VPS, updated every 15 seconds over your private Tailscale link — the same numbers as the panel on your MT5 chart. It only loads on <b>your</b> devices with <b>Tailscale ON</b>. Below it, the <b>⚙️ Click Scalping Settings</b> card changes the EA's settings over the same private link — no MT5 visit needed.</p>
         <div class="pillrow mt">
           <span class="pill" id="limPill" style="display:none"></span><span class="small" id="limMsg"></span>
         </div>
         <div id="limOut" class="mt"><p class="note">Connecting to your VPS…</p></div>
+      </div>
+      <div class="card">
+        <div class="infohead"><span style="font-size:15.5px"><b>⚙️ Click Scalping Settings</b> <span class="small">· change the EA from here — no MT5 visit</span></span><button class="infotoggle" aria-expanded="false">Show more ▾</button></div>
+        <div class="infobody">
+          <p class="note" style="margin:0 0 4px">Every EA setting, same as the MT5 inputs. Change what you want, tap <b>Save settings</b>, and the EA picks it up in about a second. The values below are the EA's live values, and saved settings are remembered on the VPS — they stay even if the EA restarts. Only the three magic numbers stay in MT5.</p>
+          <div id="limSetOut"><p class="note">Waiting for the EA…</p></div>
+          <div class="pillrow mt">
+            <button class="ghostbtn" id="limSetSave" type="button" style="display:none">💾 Save settings</button>
+            <span class="small" id="limSetMsg"></span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1556,9 +1572,10 @@ try{ var savedUrl=localStorage.getItem("sp_scalp_url"); if(savedUrl) $("mt5UrlIn
 startLiveMt5();
 
 /* ================= SP Limit Quick Scalp live mirror =================
-   Read-only: the EA (v2) writes SP_Limit_Scalp.json on the VPS; a tiny
-   endpoint serves it at the private Tailscale path /limit.json. Display
-   rules (Steven, 2026-11-21): the web panel is titled "SP Limit Quick
+   The EA (v2) writes SP_Limit_Scalp.json on the VPS; a tiny endpoint
+   serves it at the private Tailscale path /limit.json, and accepts
+   settings POSTs on the same path (v2.11, see below). Display rules
+   (Steven, 2026-11-21): the web panel is titled "SP Limit Quick
    Scalp", shows version "v2", and carries no BTech Cambodia word and no
    license line — those stay on the MT5 chart panel only. */
 var LIM_URL="https://win-54huck5cs86.tail0db2c5.ts.net/limit.json";
@@ -1604,6 +1621,7 @@ function fetchLimit(){
     limLive.fails=0; limLive.data=j;
     try{ localStorage.setItem(LIMKEY, JSON.stringify(j)); }catch(e){}
     renderLimit(j);
+    maybeBuildLimSettings(j);
     var age=limAgeSec(j);
     if(age>180){ setLimPill("warn","🟡 LIVE LINK OK · data "+Math.round(age/60)+" min old"); $("limMsg").textContent="The link works, but the EA file is not fresh — is MT5 running on the VPS with the v2 EA attached?"; }
     else { setLimPill("ok","🟢 LIVE · updates every 15s"); $("limMsg").textContent="EA time "+new Date(j.ts*1000).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",second:"2-digit"})+" (GMT) · received just now · private link — only your own devices can open it"; }
@@ -1620,6 +1638,86 @@ function fetchLimit(){
 }
 fetchLimit();
 setInterval(fetchLimit, 15000);
+
+/* ================= Click Scalping settings (v2.11) =================
+   The EA echoes its live settings in the mirror JSON ("params"); this
+   form shows them grouped like the MT5 inputs and POSTs changes back to
+   the same private /limit.json path. The endpoint stores them on the VPS
+   and the EA applies the new revision within ~1 s. */
+var LIM_SCHEMA=[
+ ["Limit grid",[
+  ["autoGridOnManual","Auto-place grid on my click trade","bool"],
+  ["numLimitOrders","Limit orders per click","int",1,50],
+  ["limitStepPips","Layer spacing (pips)","num",1,100000,1],
+  ["baseLot","Base lot size","num",0.01,500,2],
+  ["lotMultiplierK","Lot multiplier K (each layer)","num",1,10,2],
+  ["maxLotCap","Max lot cap","num",0.01,1000,2]]],
+ ["Basket take profit",[
+  ["enableBasketTP","Enable basket TP","bool"],
+  ["tpMode","TP mode","sel",[[0,"Money $"],[1,"Pips"],[2,"ATR ×"],[3,"% of balance"]]],
+  ["tpValue","TP value","num",0,100000,2],
+  ["autoCloseTP","Auto-close at TP (off = alert only)","bool"]]],
+ ["Basket stop loss",[
+  ["enableBasketSL","Enable basket SL","bool"],
+  ["slMode","SL mode","sel",[[0,"Money $"],[1,"Pips"],[2,"ATR ×"],[3,"% of balance"]]],
+  ["slValue","SL value","num",0,100000,2],
+  ["autoCloseSL","Auto-close at SL (off = alert only)","bool"]]],
+ ["Trend (display)",[
+  ["trendFastEMA","Fast EMA period","int",1,200],
+  ["trendSlowEMA","Slow EMA period","int",1,300],
+  ["trendTimeframe","Trend timeframe","sel",[[0,"Chart timeframe"],[1,"M1"],[5,"M5"],[15,"M15"],[30,"M30"],[16385,"H1"],[16388,"H4"],[16408,"D1"]]]]],
+ ["Panel & alerts",[
+  ["showInfoPanel","Show panel on chart","bool"],
+  ["panelX","Panel X position","int",0,3000],
+  ["panelY","Panel Y position","int",0,3000],
+  ["showChartLines","Show TP / SL / BE lines","bool"],
+  ["popupAlerts","Popup alerts","bool"],
+  ["pushNotifications","Push notifications (mobile)","bool"]]],
+ ["General",[
+  ["manageManualTrades","Also manage my manual trades","bool"],
+  ["atrPeriod","ATR period","int",1,100],
+  ["commissionPerLot","Commission per lot ($)","num",0,1000,2],
+  ["pipSizeOverride","Pip size override (0 = auto)","num",0,10,5],
+  ["slippagePoints","Max closing deviation (points)","int",0,10000]]]
+];
+var limSetBuilt=false;
+function maybeBuildLimSettings(j){
+  if(limSetBuilt) return;
+  var out=$("limSetOut"); if(!out) return;
+  if(!j.params){ out.innerHTML='<p class="note">Your EA is still the old version — attach <b>v2.11</b> in MT5 once, and the settings appear here.</p>'; return; }
+  var html="";
+  LIM_SCHEMA.forEach(function(g){
+    html+='<div class="limset-group">'+esc(g[0])+'</div>';
+    g[1].forEach(function(f){
+      var key=f[0], val=j.params[key];
+      html+='<div class="limset-row"><label for="limset-'+key+'">'+esc(f[1])+'</label>';
+      if(f[2]==="bool") html+='<input type="checkbox" id="limset-'+key+'"'+(val?' checked':'')+'>';
+      else if(f[2]==="sel") html+='<select id="limset-'+key+'">'+f[3].map(function(o){ return '<option value="'+o[0]+'"'+(+val===o[0]?' selected':'')+'>'+esc(o[1])+'</option>'; }).join("")+'</select>';
+      else html+='<input type="number" id="limset-'+key+'" value="'+esc(String(val))+'" min="'+f[3]+'" max="'+f[4]+'" step="'+(f[2]==="int"?"1":Math.pow(10,-(f[5]||2)))+'">';
+      html+='</div>';
+    });
+  });
+  out.innerHTML=html;
+  $("limSetSave").style.display="";
+  limSetBuilt=true;
+}
+function saveLimSettings(){
+  var params={}, bad=null;
+  LIM_SCHEMA.forEach(function(g){ g[1].forEach(function(f){
+    var el=$("limset-"+f[0]); if(!el) return;
+    if(f[2]==="bool") params[f[0]]=el.checked;
+    else if(f[2]==="sel") params[f[0]]=+el.value;
+    else { var v=parseFloat(el.value); if(!isFinite(v)) bad=f[1]; else params[f[0]]= f[2]==="int"? Math.round(v) : v; }
+  });});
+  var msg=$("limSetMsg");
+  if(bad){ msg.textContent="⚠️ Check the number for: "+bad; return; }
+  msg.textContent="Sending…";
+  fetch(LIM_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({params:params})})
+  .then(function(r){ if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+  .then(function(j){ msg.textContent="✅ Saved — the EA applies it in about a second (rev "+(j.paramRev||"?")+"). The mirror above updates with the new values."; })
+  .catch(function(){ msg.textContent="⚠️ Could not reach the VPS — is Tailscale ON and the limit endpoint running? Nothing was changed."; });
+}
+document.addEventListener("click",function(e){ if(e.target && e.target.id==="limSetSave") saveLimSettings(); });
 
 /* ================= Desk + MT5 agreement check =================
    One final verdict from four inputs: the last web-desk scan (this visit),

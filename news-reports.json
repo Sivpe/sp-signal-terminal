@@ -1,39 +1,5 @@
 [
  {
-  "ts": "2026-11-18T14:20:00+07:00",
-  "kind": "pre",
-  "event": "BoE Governor Bailey Speaks",
-  "impact": "medium",
-  "time_label": "Wed 18 Nov · 14:30 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "Bailey speaks in ~10 min — gold below $3,800 at a one-year low, Fed story dominates",
-  "body": [
-   "No forecast or previous — a speech, not a number.",
-   "Gold is sliding hard — about $3,790, down ~1.7% today, below $3,800 for the first time since September 2025 (a one-year low). The dollar is near 19-month highs and the US 10-year is around 5.1%. Support ~$3,760, resistance ~$3,880.",
-   "Gold's driver today is the Fed, not the BoE — markets price a ~96% chance of a December Fed hike, with the FOMC minutes due tonight (02:00 Phnom Penh). A BoE speech rarely moves gold directly.",
-   "Bailey just hiked to 4% on 5 Nov and warned another hike is likely unless the Middle East conflict is resolved. Hawkish tone firms sterling and eases the dollar a touch — mild gold support at best; cautious tone does the opposite. Either way it is second-order next to the Fed story.",
-   "Flip: a clear surprise from Bailey plus gold reclaiming $3,800 turns it a short-term BUY lean; a dovish turn pushing the dollar higher with gold breaking $3,760 support turns it SELL. Either setup forms after the print, not into it.",
-   "Caution: the first minutes after a release are spike territory — no manual scalps into the print, per the standing rule."
-  ]
- },
- {
-  "ts": "2026-11-18T14:40:09+07:00",
-  "kind": "post",
-  "event": "BoE Governor Bailey Speaks",
-  "impact": "medium",
-  "time_label": "Wed 18 Nov · 14:30 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "Bailey's morning slot was a pre-recorded fireside chat in Seoul — no new rate signal; gold still sliding under $3,800 on the Fed/dollar story",
-  "body": [
-   "Result: no new signal. Bailey's 14:30 appearance was a pre-recorded fireside chat at the accountants' congress in Seoul, not a policy speech — no new rate guidance in the wires, and the pound was steady near $1.32.",
-   "Gold's slide is the Fed/dollar story, not Bailey: spot around $3,770–$3,790, below $3,800 for the first time since September 2025 and down about 2% today.",
-   "The dollar is near 19-month highs (~103.6) and the 10-year is above 5%, with a December Fed hike about 95% priced.",
-   "Call: NO TRADE — no new information to trade on, and gold is sliding into tonight's FOMC minutes (Thu 02:00 Phnom Penh), the real event. Don't chase shorts at one-year lows into that print.",
-   "Levels to watch: support $3,760, then the $3,700s; resistance $3,800 (now overhead) and $3,880.",
-   "Next up: Bailey speaks again at 22:00 Phnom Penh (high impact) — his first chance to react to today's UK inflation numbers — and Lagarde at 21:25."
-  ]
- },
- {
   "ts": "2026-11-18T20:17:34+07:00",
   "kind": "pre",
   "event": "US Housing Starts & Building Permits (Oct)",
@@ -1191,6 +1157,52 @@
    "បើឡើងលើស 3.5% នឹងធ្វើឱ្យបារម្ភថា Fed រឹតបន្តឹង ដុល្លាររឹងមាំ និងដាក់សម្ពាធលើមាស។ បើធ្លាក់ក្រោម 3.5% នឹងជួយមាស។ មាសនៅជិត $3,641 ទ្រទ្រង់ $3,640–$3,650 ឧបសគ្គ $3,690–$3,700។",
    "**គ្មានអ្នកឈ្នះច្បាស់** [Call: NO TRADE] — រង់ចាំលេខពិត មានតែការផ្លាស់ប្តូរច្បាស់ពី 3.5% ទើបប្តូរការសម្រេចចិត្ត។",
    "ប្រយ័ត្ន៖ នាទីដំបូងបន្ទាប់ពីលេខចេញ តម្លៃអាចលោតខ្លាំង — កុំ scalp ដោយដៃមុនលេខចេញ។"
+  ]
+ },
+ {
+  "ts": "2026-12-18T22:18:30+07:00",
+  "kind": "post",
+  "event": "Revised UoM Consumer Sentiment",
+  "impact": "medium",
+  "time_label": "Fri 18 Dec · 22:00 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Dollar good",
+  "headline": "📋 🟠 Revised UoM Consumer Sentiment — result · 22:00 Phnom Penh",
+  "body": [
+   "Actual 56.4 vs forecast 55.8 vs previous 55.7 — beat.",
+   "Stronger US consumer mood is slightly good for the dollar and pressures gold, but the surprise is small and reaction was little. Gold is near $3,640.",
+   "Key level: $3,650 — gold needs to reclaim it to ease the pressure.",
+   "**Dollar good** [Call: NO TRADE] — small beat, not enough to chase."
+  ],
+  "khmer": [
+   "📋 🟠 ទំនុកចិត្តអ្នកប្រើប្រាស់ UoM កែសម្រួល — លទ្ធផល · 22:00 ភ្នំពេញ",
+   "លទ្ធផលពិត 56.4 ធៀបនឹងការរំពឹង 55.8 និងមុន 55.7 — ល្អជាងការរំពឹង។",
+   "ទំនុកចិត្តអ្នកប្រើប្រាស់អាមេរិករឹងមាំជាងបន្តិច ជួយដុល្លារ និងដាក់សម្ពាធលើមាស ប៉ុន្តែការភ្ញាក់ផ្អើលតូច ហើយទីផ្សារមិនប្រែប្រួលច្រើន។ មាសនៅជិត $3,640។",
+   "កម្រិតសំខាន់៖ $3,650 — មាសត្រូវឡើងវិញលើសកម្រិតនេះ ទើបសម្ពាធថយ។",
+   "**ដុល្លារល្អ** [Call: NO TRADE] — ល្អជាងបន្តិច មិនគ្រប់គ្រាន់ដើម្បីដេញតាមទេ។"
+  ]
+ },
+ {
+  "ts": "2026-12-18T22:18:30+07:00",
+  "kind": "post",
+  "event": "Revised UoM Inflation Expectations",
+  "impact": "medium",
+  "time_label": "Fri 18 Dec · 22:00 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "No clear winner",
+  "headline": "📋 🟠 Revised UoM Inflation Expectations — result · 22:00 Phnom Penh",
+  "body": [
+   "Actual 3.5% vs forecast n/a vs previous 3.5% — in line, unchanged.",
+   "Steady inflation expectations give the Fed no new push either way, so gold near $3,640 gets no clear direction from this print.",
+   "Key level: $3,650 — reclaiming it would ease pressure; staying below keeps sellers in control.",
+   "**No clear winner** [Call: NO TRADE] — unchanged number, no trade edge."
+  ],
+  "khmer": [
+   "📋 🟠 ការរំពឹងអតិផរណា UoM កែសម្រួល — លទ្ធផល · 22:00 ភ្នំពេញ",
+   "លទ្ធផលពិត 3.5% ធៀបនឹងការរំពឹង n/a និងមុន 3.5% — ដូចមុន គ្មានការផ្លាស់ប្តូរ។",
+   "ការរំពឹងអតិផរណានៅដដែល មិនផ្តល់សញ្ញាថ្មីដល់ Fed ដូច្នេះមាសនៅជិត $3,640 គ្មានទិសដៅច្បាស់ពីលេខនេះ។",
+   "កម្រិតសំខាន់៖ $3,650 — បើឡើងវិញលើស សម្ពាធនឹងថយ បើនៅក្រោម អ្នកលក់នៅតែគ្រប់គ្រង។",
+   "**គ្មានអ្នកឈ្នះច្បាស់** [Call: NO TRADE] — លេខមិនផ្លាស់ប្តូរ គ្មានឱកាសច្បាស់។"
   ]
  }
 ]

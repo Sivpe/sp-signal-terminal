@@ -1,39 +1,5 @@
 [
  {
-  "ts": "2026-11-17T20:40:00+07:00",
-  "kind": "post",
-  "event": "US Retail Sales (MoM, Oct)",
-  "impact": "high",
-  "time_label": "Tue 17 Nov · 20:30 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "Retail Sales in line on the headline, but the core beat — consumer still spending, no relief for gold",
-  "body": [
-   "Actual: headline +0.2% MoM vs +0.2% forecast, previous +0.8%. Ex-autos +0.6% vs +0.4% forecast (beat). Control group +0.60% vs +0.10% previous — a strong beat. YoY +6.8% vs +6.3%.",
-   "Verdict: headline in line, core and control group beat — the US consumer is still spending, and spending is what feeds the December hike case.",
-   "What it means for gold: no relief — a resilient consumer keeps the December 25bp hike ~95-96% priced, the dollar near a 19-month high and the 10-year yield above 5%.",
-   "Gold's reaction: no specific post-print move reported yet in the wires — gold was ~$3,855-3,865 around the release, hugging the key $3,850 support after Monday's low of $3,832.70.",
-   "Levels: support $3,850, then $3,832, then $3,800. Resistance $3,880, then $3,895-3,900, then $3,920. A break below $3,832 opens $3,800; a reclaim of $3,900 would ease the pressure.",
-   "Call: NO TRADE — the headline was exactly in line, so there is no new edge to chase at a 14-month low. Caution: the first minutes after the print are spike territory — no manual scalps, per the standing rule."
-  ]
- },
- {
-  "ts": "2026-11-18T01:49:00+07:00",
-  "kind": "pre",
-  "event": "FOMC Meeting Minutes (Oct 27–28 meeting)",
-  "impact": "high",
-  "time_label": "Thu 19 Nov · 02:00 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "FOMC minutes in ~10 min — December hike ~96% priced, no trade into a 3-week-old text",
-  "body": [
-   "No forecast — minutes, not data. The Oct 27–28 meeting held rates at 3.75–4.00% (10–2 vote; Cook and Hammack dissented, wanting a hike). Markets read the minutes for how many officials backed a December hike.",
-   "A December 25bp hike is already ~96% priced (CME FedWatch), with ~70% odds of another in January — the hawkish lean is largely in the price, so a hawkish text has limited downside room.",
-   "Minutes are a 3-week-old text record, not a number to beat or miss. Moves come from headline wording ('many' vs 'a few' on December) and are usually smaller and choppier than a data print.",
-   "Gold ~$3,865, pinned near 13-month lows (Monday's low $3,832), below all major moving averages with RSI ~38; the dollar is at 19-month highs above 103.5 and the 10-year yield is ~5.13%. Trend is down, but price is sitting on support — chasing either way into the print is poor risk.",
-   "Flip: minutes showing 'many' officials opposed a December hike, or worried about the labour market, turn it BUY toward $3,900; broad support for a December hike plus openness to more hikes in early 2027 turns it SELL — watch $3,850, then $3,832 and $3,820.",
-   "Caution: the first minutes after the release are spike territory — no manual scalps into the print, per the standing rule."
-  ]
- },
- {
   "ts": "2026-11-18T14:20:00+07:00",
   "kind": "pre",
   "event": "BoE Governor Bailey Speaks",
@@ -1179,6 +1145,52 @@
    "សកម្មភាពរោងចក្រអាមេរិកខ្សោយ ធ្វើឱ្យដុល្លារខ្សោយ និងជួយមាស ដែលនៅជិត $3,680។",
    "កម្រិតសំខាន់៖ $3,700 ជាឧបសគ្គខាងលើ។",
    "**មាសល្អ** [Call: NO TRADE] — ទិន្នន័យតំបន់មួយនេះមិនគ្រប់គ្រាន់ដើម្បីដេញតាមទេ។"
+  ]
+ },
+ {
+  "ts": "2026-12-18T21:48:19+07:00",
+  "kind": "pre",
+  "event": "Revised UoM Consumer Sentiment",
+  "impact": "medium",
+  "time_label": "Fri 18 Dec · 22:00 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "No clear winner",
+  "headline": "⏰ 🟠 Revised UoM Consumer Sentiment in ~10 min — 22:00 Phnom Penh",
+  "body": [
+   "Forecast 55.8 vs previous 55.7 — almost no change expected.",
+   "A clear beat would help the dollar and pressure gold; a clear miss would do the opposite. Gold is near $3,641, with support at $3,640–$3,650 and resistance at $3,690–$3,700.",
+   "**No clear winner** [Call: NO TRADE] — this is a revised reading, so only a big surprise flips the call.",
+   "Caution: the first minutes after the release are spike territory; no manual scalps into the print."
+  ],
+  "khmer": [
+   "⏰ 🟠 ទំនុកចិត្តអ្នកប្រើប្រាស់ UoM កែសម្រួល ក្នុងរយៈពេល ~10 នាទី — 22:00 ភ្នំពេញ",
+   "ការរំពឹង 55.8 ធៀបនឹងមុន 55.7 — ស្ទើរតែគ្មានការផ្លាស់ប្តូរ។",
+   "បើលទ្ធផលល្អជាងច្រើន ដុល្លារនឹងរឹងមាំ និងដាក់សម្ពាធលើមាស។ បើខ្សោយជាងច្រើន នឹងផ្ទុយគ្នា។ មាសនៅជិត $3,641 ទ្រទ្រង់ $3,640–$3,650 ឧបសគ្គ $3,690–$3,700។",
+   "**គ្មានអ្នកឈ្នះច្បាស់** [Call: NO TRADE] — នេះជាលេខកែសម្រួល មានតែការភ្ញាក់ផ្អើលធំទើបប្តូរការសម្រេចចិត្ត។",
+   "ប្រយ័ត្ន៖ នាទីដំបូងបន្ទាប់ពីលេខចេញ តម្លៃអាចលោតខ្លាំង — កុំ scalp ដោយដៃមុនលេខចេញ។"
+  ]
+ },
+ {
+  "ts": "2026-12-18T21:48:19+07:00",
+  "kind": "pre",
+  "event": "Revised UoM Inflation Expectations",
+  "impact": "medium",
+  "time_label": "Fri 18 Dec · 22:00 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "No clear winner",
+  "headline": "⏰ 🟠 Revised UoM Inflation Expectations in ~10 min — 22:00 Phnom Penh",
+  "body": [
+   "Forecast n/a vs previous 3.5%.",
+   "A rise above 3.5% would feed hawkish Fed worries, help the dollar and pressure gold; a fall below 3.5% would help gold. Gold is near $3,641, with support at $3,640–$3,650 and resistance at $3,690–$3,700.",
+   "**No clear winner** [Call: NO TRADE] — wait for the actual number; only a clear move from 3.5% flips the call.",
+   "Caution: the first minutes after the release are spike territory; no manual scalps into the print."
+  ],
+  "khmer": [
+   "⏰ 🟠 ការរំពឹងអតិផរណា UoM កែសម្រួល ក្នុងរយៈពេល ~10 នាទី — 22:00 ភ្នំពេញ",
+   "ការរំពឹង n/a ធៀបនឹងមុន 3.5%។",
+   "បើឡើងលើស 3.5% នឹងធ្វើឱ្យបារម្ភថា Fed រឹតបន្តឹង ដុល្លាររឹងមាំ និងដាក់សម្ពាធលើមាស។ បើធ្លាក់ក្រោម 3.5% នឹងជួយមាស។ មាសនៅជិត $3,641 ទ្រទ្រង់ $3,640–$3,650 ឧបសគ្គ $3,690–$3,700។",
+   "**គ្មានអ្នកឈ្នះច្បាស់** [Call: NO TRADE] — រង់ចាំលេខពិត មានតែការផ្លាស់ប្តូរច្បាស់ពី 3.5% ទើបប្តូរការសម្រេចចិត្ត។",
+   "ប្រយ័ត្ន៖ នាទីដំបូងបន្ទាប់ពីលេខចេញ តម្លៃអាចលោតខ្លាំង — កុំ scalp ដោយដៃមុនលេខចេញ។"
   ]
  }
 ]

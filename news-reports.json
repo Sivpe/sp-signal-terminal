@@ -1,23 +1,5 @@
 [
  {
-  "ts": "2026-11-18T20:17:34+07:00",
-  "kind": "pre",
-  "event": "US Housing Starts & Building Permits (Oct)",
-  "impact": "medium",
-  "time_label": "Wed 18 Nov · 20:30 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "Housing data due in ~13 min — forecasts point to a small starts rebound (1.25M) and softer permits (1.38M); gold already down ~2.6% to near one-year lows on the Fed/dollar story",
-  "body": [
-   "Forecast vs previous: Housing Starts 1.25M expected (WSJ median, +2.4% MoM) vs 1.221M in September; Building Permits 1.38M expected (-1.4%) vs 1.40M.",
-   "Gold is around $3,750, down about 2.6% today and near its session low ($3,746) — its lowest in over a year — with support near $3,717 and resistance at $3,810–$3,835.",
-   "The driver is the Fed/dollar story, not housing: the dollar is at 19-month highs (~103.6), the 10-year is near 5.1%, and a December 25bp Fed hike is about 96% priced.",
-   "Housing starts and permits are medium-impact, second-tier data that rarely moves gold — and the real event tonight is the FOMC minutes at 02:00 Phnom Penh.",
-   "Call: NO TRADE — a beat would firm the dollar and yields slightly (bearish gold), a miss would soften them slightly (bullish), but the effect is small and symmetric, with no edge into the print.",
-   "What would flip it: a big surprise — starts well above 1.30M or below 1.15M — plus a clear dollar move. Otherwise wait for the FOMC minutes.",
-   "Caution: the first minutes after a release are spike territory — no manual scalps into the print."
-  ]
- },
- {
   "ts": "2026-11-18T20:47:34+07:00",
   "kind": "post",
   "event": "Housing Starts & Building Permits (Oct)",
@@ -1203,6 +1185,31 @@
    "ការរំពឹងអតិផរណានៅដដែល មិនផ្តល់សញ្ញាថ្មីដល់ Fed ដូច្នេះមាសនៅជិត $3,640 គ្មានទិសដៅច្បាស់ពីលេខនេះ។",
    "កម្រិតសំខាន់៖ $3,650 — បើឡើងវិញលើស សម្ពាធនឹងថយ បើនៅក្រោម អ្នកលក់នៅតែគ្រប់គ្រង។",
    "**គ្មានអ្នកឈ្នះច្បាស់** [Call: NO TRADE] — លេខមិនផ្លាស់ប្តូរ គ្មានឱកាសច្បាស់។"
+  ]
+ },
+ {
+  "ts": "2026-12-22T21:47:34+07:00",
+  "kind": "pre",
+  "event": "CB Consumer Confidence",
+  "impact": "medium",
+  "time_label": "Tue 22 Dec · 22:00 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "No clear winner",
+  "headline": "⏰ 🟠 CB Consumer Confidence in ~10 min — 22:00 Phnom Penh",
+  "body": [
+   "Forecast 101.6 vs previous 103.3.",
+   "A stronger print usually helps the dollar and pressures gold; a weaker print can give gold relief. Gold is near $3,585, weak below $3,600, with $3,590 the key level to reclaim.",
+   "Only a big surprise would flip this — a very weak number would turn it gold-good, a very strong one dollar-good.",
+   "**No clear winner** [Call: NO TRADE] — medium event, no clear edge before the print.",
+   "Caution: the first minutes after the release are spike territory; no manual scalps into the print."
+  ],
+  "khmer": [
+   "⏰ 🟠 ទំនុកចិត្តអ្នកប្រើប្រាស់ CB ក្នុង ~10 នាទី — 22:00 ភ្នំពេញ",
+   "ការរំពឹង 101.6 ធៀបនឹងមុន 103.3។",
+   "លេខខ្លាំងជាធម្មតាជួយដុល្លារ និងដាក់សម្ពាធលើមាស; លេខខ្សោយអាចជួយមាស។ មាសនៅជិត $3,585 ខ្សោយក្រោម $3,600 ហើយ $3,590 ជាកម្រិតសំខាន់ត្រូវឡើងវិញ។",
+   "មានតែលេខភ្ញាក់ផ្អើលធំទេ ទើបប្តូរការវាយតម្លៃ — ខ្សោយខ្លាំងជួយមាស ខ្លាំងខ្លាំងជួយដុល្លារ។",
+   "**គ្មានអ្នកឈ្នះច្បាស់** [Call: NO TRADE] — ព្រឹត្តិការណ៍មធ្យម គ្មានឱកាសច្បាស់មុនលេខចេញ។",
+   "ប្រយ័ត្ន៖ នាទីដំបូងក្រោយលេខចេញ តម្លៃអាចលោតខ្លាំង; កុំ scalp ដោយដៃចូលមុនលេខចេញ។"
   ]
  }
 ]

@@ -1,22 +1,5 @@
 [
  {
-  "ts": "2026-11-18T20:47:34+07:00",
-  "kind": "post",
-  "event": "Housing Starts & Building Permits (Oct)",
-  "impact": "medium",
-  "time_label": "Wed 18 Nov · 20:30 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "Mixed print: starts beat big (+9.9%), permits missed big (−7.4%) — no edge for gold.",
-  "body": [
-   "Housing Starts: +9.9% MoM (1.31M annual rate) vs +2.4% forecast (1.25M); previous revised to −7.0% — a clear beat.",
-   "Building Permits: −7.4% MoM (1.29M) vs −1.7% forecast (1.38M); single-family permits −8.7%, weakest since COVID — a clear miss.",
-   "Verdict: mixed — the two halves cancel each other out, and permits (the forward-looking one) still show a weak pipeline.",
-   "Gold was ~$3,763 into the print near its 13-month low; no source tied a move to this release. The driver stays the Fed: Dec 25bp hike ~96% priced, DXY at 19-month highs, 10Y ~5.10%.",
-   "Call: NO TRADE — mixed data gives the dollar no clear direction, and a housing print won't turn gold's rate-driven slide below $3,800.",
-   "Levels to watch: support $3,757 (today's low), then $3,750; resistance $3,800, then $3,835–$3,860. Next event: FOMC minutes Thu 02:00 Phnom Penh."
-  ]
- },
- {
   "ts": "2026-11-18T21:49:00+07:00",
   "kind": "pre",
   "event": "Pending Home Sales MoM (Oct)",
@@ -1210,6 +1193,29 @@
    "មានតែលេខភ្ញាក់ផ្អើលធំទេ ទើបប្តូរការវាយតម្លៃ — ខ្សោយខ្លាំងជួយមាស ខ្លាំងខ្លាំងជួយដុល្លារ។",
    "**គ្មានអ្នកឈ្នះច្បាស់** [Call: NO TRADE] — ព្រឹត្តិការណ៍មធ្យម គ្មានឱកាសច្បាស់មុនលេខចេញ។",
    "ប្រយ័ត្ន៖ នាទីដំបូងក្រោយលេខចេញ តម្លៃអាចលោតខ្លាំង; កុំ scalp ដោយដៃចូលមុនលេខចេញ។"
+  ]
+ },
+ {
+  "ts": "2026-12-22T22:07:34+07:00",
+  "kind": "post",
+  "event": "CB Consumer Confidence",
+  "impact": "medium",
+  "time_label": "Tue 22 Dec · 22:00 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "📋 🟠 CB Consumer Confidence — result · 22:00 Phnom Penh",
+  "body": [
+   "Actual 92.2 vs forecast 101.6 vs previous 103.3 — big miss.",
+   "Weak confidence hurts the dollar case and can give gold relief, but gold near $3,590 is still in a downtrend with US yields above 5% and PCE due Wednesday.",
+   "Key level: $3,590 support — holding it helps buyers; $3,630–$3,640 is the resistance to reclaim.",
+   "**Gold good** [Call: NO TRADE] — news favours gold, but trend and tomorrow's PCE keep it no-trade."
+  ],
+  "khmer": [
+   "📋 🟠 ទំនុកចិត្តអ្នកប្រើប្រាស់ CB — លទ្ធផល · 22:00 ភ្នំពេញ",
+   "លទ្ធផលពិត 92.2 ធៀបនឹងការរំពឹង 101.6 និងមុន 103.3 — ខ្សោយជាងការរំពឹងច្រើន។",
+   "ទំនុកចិត្តខ្សោយធ្វើឱ្យដុល្លារខ្សោយ និងអាចជួយមាស ប៉ុន្តែមាសនៅជិត $3,590 នៅតែក្នុងទិសដៅចុះ ហើយទិន្នផលអាមេរិកលើស 5% និង PCE នៅថ្ងៃពុធ។",
+   "កម្រិតសំខាន់៖ $3,590 ជាកម្រិតទ្រ — បើរក្សាបានជួយអ្នកទិញ; $3,630–$3,640 ជាកម្រិតរារាំងត្រូវឡើងវិញ។",
+   "**មាសល្អ** [Call: NO TRADE] — ព័ត៌មានជួយមាស ប៉ុន្តែទិសដៅ និង PCE ថ្ងៃស្អែកធ្វើឱ្យមិនគួរជួញដូរ។"
   ]
  }
 ]

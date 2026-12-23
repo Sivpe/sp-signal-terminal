@@ -1,22 +1,5 @@
 [
   {
-    "ts": "2026-11-19T20:39:00+07:00",
-    "kind": "post",
-    "event": "Initial Jobless Claims & Philly Fed Manufacturing Index (Nov)",
-    "impact": "medium",
-    "time_label": "Thu 19 Nov · 20:30 Phnom Penh",
-    "call": "NO TRADE",
-    "headline": "Both prints soft — Claims 203K vs 198K f'cst, Philly Fed 6.3 vs 20.6 f'cst — gold ~$3,730 near 14-month low, NO TRADE",
-    "body": [
-      "Initial Jobless Claims: actual 203K vs forecast 198K (previous 200K, revised to 202K) — a small miss.",
-      "Philly Fed Manufacturing Index: actual 6.3 vs forecast 20.6 (previous 20.9) — a big miss, factory activity slowed sharply.",
-      "Verdict: both prints soft. Textbook gold-positive, but one volatile regional survey plus a small claims miss does not reverse the hawkish Fed picture (December hike ~90% priced, dollar near a 19-month high ~103.9).",
-      "Gold was ~$3,730–3,743 into the print, near its 14-month low of $3,693. No post-print price reaction was stated by a source yet.",
-      "Call: NO TRADE — soft data argues against fresh shorts, but not enough to chase a long into the downtrend. A hold above $3,750 opens a relief bounce toward $3,768–3,800; a break below $3,693 opens $3,650.",
-      "Key levels: support $3,700, then $3,693 (14-month low); resistance $3,755, then $3,800."
-    ]
-  },
-  {
     "ts": "2026-11-20T21:50:00+07:00",
     "kind": "pre",
     "event": "Revised UoM Consumer Sentiment & Inflation Expectations (Nov, final)",
@@ -1242,6 +1225,27 @@
       "លទ្ធផលពិត 4.3% ធៀបនឹងការរំពឹង 4.3% និងមុន 4.3% — ត្រឹមការរំពឹង។",
       "កំណើនចុងក្រោយមិនផ្លាស់ប្តូរ ដូច្នេះមិនបន្ថែមកម្លាំងថ្មីឱ្យដុល្លារប្រឆាំងមាសទេ។ មាសនៅជិត $3,603 កម្រិតត្រូវរក្សាគឺ $3,600 ហើយឧបសគ្គគឺ $3,630។",
       "**គ្មានអ្នកឈ្នះច្បាស់** [Call: NO TRADE] — លេខចុងក្រោយមិនផ្លាស់ប្តូរ គ្មានអត្ថប្រយោជន៍ច្បាស់ទេ។"
+    ]
+  },
+  {
+    "ts": "2026-12-23T20:58:14+07:00",
+    "kind": "post",
+    "event": "Final GDP Price Index q/q",
+    "impact": "medium",
+    "time_label": "Wed 23 Dec · 20:30 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "Dollar good",
+    "headline": "📋 🟠 Final GDP Price Index q/q — result · 20:30 Phnom Penh",
+    "body": [
+      "Actual 2.0% vs forecast 1.9% vs previous 1.9% — small beat.",
+      "Prices in the final GDP reading were revised a little hotter, which slightly helps the dollar case and pressures gold. Gold is near $3,616; $3,600 is the support to hold and $3,630 is resistance.",
+      "**Dollar good** [Call: NO TRADE] — only a small revision in a medium-impact final reading, not enough for a trade by itself."
+    ],
+    "khmer": [
+      "📋 🟠 សន្ទស្សន៍តម្លៃ GDP ចុងក្រោយ q/q — លទ្ធផល · 20:30 ភ្នំពេញ",
+      "លទ្ធផលពិត 2.0% ធៀបនឹងការរំពឹង 1.9% និងមុន 1.9% — ខ្ពស់ជាងបន្តិច។",
+      "តម្លៃក្នុងលេខ GDP ចុងក្រោយត្រូវបានកែឱ្យក្តៅជាងបន្តិច ដែលជួយដុល្លារបន្តិច និងដាក់សម្ពាធលើមាស។ មាសនៅជិត $3,616 កម្រិតទ្រ $3,600 និងឧបសគ្គ $3,630។",
+      "**ដុល្លារល្អ** [Call: NO TRADE] — គ្រាន់តែជាការកែបន្តិចក្នុងលេខចុងក្រោយកម្រិតមធ្យម មិនគ្រប់គ្រាន់សម្រាប់ជួញដូរដោយខ្លួនឯងទេ។"
     ]
   }
 ]

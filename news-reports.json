@@ -1,39 +1,5 @@
 [
   {
-    "ts": "2026-11-19T02:08:00+07:00",
-    "kind": "post",
-    "event": "FOMC Meeting Minutes (Oct 27–28 meeting)",
-    "impact": "high",
-    "time_label": "Thu 19 Nov · 02:00 Phnom Penh",
-    "call": "NO TRADE",
-    "headline": "FOMC minutes hawkish as expected — almost all saw further hikes likely, 50bp December move on the table; gold ~$3,735, flat after the print",
-    "body": [
-      "Minutes are text, not a number: no beat/miss. Verdict HAWKISH, in line with expectations, read from the Fed’s own minutes.",
-      "Almost all participants judged further hikes would likely be appropriate; a couple said a >25bp hike could warrant consideration in December if inflation data were unfavourable.",
-      "Some participants already wanted a 25bp hike in October and a few called the hold a close call. PCE inflation 3.6% in September (core 3.1%), unemployment 4.2%.",
-      "Vote was 10–2 to hold at 3.75–4.00%; Cook and Hammack dissented, wanting a hike now. December 25bp hike stays ~96% priced.",
-      "Gold quoted ~$3,735 just after the release (Orbex, 02:03 Phnom Penh), essentially flat vs ~$3,742 before the print — no sharp reaction in the first minutes.",
-      "Support $3,717 / $3,700 then $3,670; resistance $3,800, then $3,810–3,835 and $3,865."
-    ]
-  },
-  {
-    "ts": "2026-11-19T20:17:00+07:00",
-    "kind": "pre",
-    "event": "Initial Jobless Claims & Philly Fed Manufacturing Index (Nov)",
-    "impact": "medium",
-    "time_label": "Thu 19 Nov · 20:30 Phnom Penh",
-    "call": "NO TRADE",
-    "headline": "Claims (f'cst 198K, prev 200K) and Philly Fed (f'cst 20.6, prev 20.9) due in ~10 min — gold ~$3,730 at a 14-month low, NO TRADE into the print",
-    "body": [
-      "Forecast vs previous: Initial Jobless Claims 198K (prev 200K); Philly Fed Manufacturing Index 20.6 (prev 20.9).",
-      "Gold is in a strong downtrend after Wednesday's hawkish FOMC minutes — below all major moving averages, RSI ~30 oversold, at a 14-month low ($3,693 today, now ~$3,730).",
-      "A strong print (claims under 198K / Philly above 20.6) would firm the dollar — DXY near a 19-month high ~103.9, December hike ~90-95% priced — and push gold back toward $3,700 / $3,692 support.",
-      "A weak print (claims over 200K / Philly under 20) could spark a relief bounce toward $3,750-3,768, but dip-buying already faded once today and resistance is heavy.",
-      "This is a medium-impact, routine weekly/monthly print — it rarely reverses a macro move this big on its own. Flip: claims well above ~210K AND Philly clearly below ~15 → buy the bounce only above $3,750; claims well below ~190K with Philly above ~25 → SELL on a break of $3,692 toward $3,650.",
-      "Caution: the first minutes after a release are spike territory — no manual scalps into the print."
-    ]
-  },
-  {
     "ts": "2026-11-19T20:39:00+07:00",
     "kind": "post",
     "event": "Initial Jobless Claims & Philly Fed Manufacturing Index (Nov)",
@@ -1234,6 +1200,48 @@
       "បើលេខតម្លៃក្តៅជាង អាចជួយដុល្លារ និងដាក់សម្ពាធលើមាស បើទាបជាងអាចជួយមាស ប៉ុន្តែ Core PCE នៅពេលតែមួយសំខាន់ជាង។ មាសនៅជិត $3,609 នៅក្រោមឧបសគ្គ $3,630។",
       "**គ្មានអ្នកឈ្នះច្បាស់** [Call: NO TRADE] — រំពឹងថាមិនផ្លាស់ប្តូរ មានតែការផ្លាស់ប្តូរច្បាស់ពី 1.9% ទើបប្តូរការសម្រេចចិត្ត។",
       "ប្រយ័ត្ន៖ នាទីដំបូងបន្ទាប់ពីលេខចេញ តម្លៃអាចលោតខ្លាំង — កុំ scalp ដោយដៃមុនលេខចេញ។"
+    ]
+  },
+  {
+    "ts": "2026-12-23T20:37:34+07:00",
+    "kind": "post",
+    "event": "Core PCE Price Index m/m",
+    "impact": "high",
+    "time_label": "Wed 23 Dec · 20:30 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "📋 🔴 Core PCE Price Index m/m — result · 20:30 Phnom Penh",
+    "body": [
+      "Actual 0.2% vs forecast 0.2% vs previous 0.3% — in line.",
+      "Inflation slowed as expected, so no new shock for the Fed or the dollar. Gold is near $3,603; holding $3,600 matters, with $3,630 resistance above.",
+      "**No clear winner** [Call: NO TRADE] — in-line print gives gold no clear push."
+    ],
+    "khmer": [
+      "📋 🔴 សន្ទស្សន៍តម្លៃ Core PCE m/m — លទ្ធផល · 20:30 ភ្នំពេញ",
+      "លទ្ធផលពិត 0.2% ធៀបនឹងការរំពឹង 0.2% និងមុន 0.3% — ត្រឹមការរំពឹង។",
+      "អតិផរណាថយចុះតាមការរំពឹង ដូច្នេះគ្មានការភ្ញាក់ផ្អើលថ្មីសម្រាប់ Fed ឬដុល្លារទេ។ មាសនៅជិត $3,603 ការរក្សា $3,600 សំខាន់ ហើយឧបសគ្គ $3,630 នៅខាងលើ។",
+      "**គ្មានអ្នកឈ្នះច្បាស់** [Call: NO TRADE] — លេខត្រឹមការរំពឹងមិនផ្តល់កម្លាំងច្បាស់ដល់មាសទេ។"
+    ]
+  },
+  {
+    "ts": "2026-12-23T20:37:34+07:00",
+    "kind": "post",
+    "event": "Final GDP q/q",
+    "impact": "high",
+    "time_label": "Wed 23 Dec · 20:30 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "📋 🔴 Final GDP q/q — result · 20:30 Phnom Penh",
+    "body": [
+      "Actual 4.3% vs forecast 4.3% vs previous 4.3% — in line.",
+      "Final growth was unchanged, so it adds no new dollar push against gold. Gold is near $3,603; $3,600 is the level to hold and $3,630 is resistance.",
+      "**No clear winner** [Call: NO TRADE] — unchanged final reading, no clear edge."
+    ],
+    "khmer": [
+      "📋 🔴 GDP ចុងក្រោយ q/q — លទ្ធផល · 20:30 ភ្នំពេញ",
+      "លទ្ធផលពិត 4.3% ធៀបនឹងការរំពឹង 4.3% និងមុន 4.3% — ត្រឹមការរំពឹង។",
+      "កំណើនចុងក្រោយមិនផ្លាស់ប្តូរ ដូច្នេះមិនបន្ថែមកម្លាំងថ្មីឱ្យដុល្លារប្រឆាំងមាសទេ។ មាសនៅជិត $3,603 កម្រិតត្រូវរក្សាគឺ $3,600 ហើយឧបសគ្គគឺ $3,630។",
+      "**គ្មានអ្នកឈ្នះច្បាស់** [Call: NO TRADE] — លេខចុងក្រោយមិនផ្លាស់ប្តូរ គ្មានអត្ថប្រយោជន៍ច្បាស់ទេ។"
     ]
   }
 ]

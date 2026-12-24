@@ -1,17 +1,1 @@
-[
-  {
-    "event": "Core PCE Price Index m/m",
-    "time": "2026-12-23T20:30:00+07:00",
-    "impact": "high"
-  },
-  {
-    "event": "Final GDP q/q",
-    "time": "2026-12-23T20:30:00+07:00",
-    "impact": "high"
-  },
-  {
-    "event": "Final GDP Price Index q/q",
-    "time": "2026-12-23T20:30:00+07:00",
-    "impact": "medium"
-  }
-]
+[]

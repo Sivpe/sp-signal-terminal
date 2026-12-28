@@ -1,21 +1,5 @@
 [
   {
-    "ts": "2026-11-20T21:50:00+07:00",
-    "kind": "pre",
-    "event": "Revised UoM Consumer Sentiment & Inflation Expectations (Nov, final)",
-    "impact": "medium",
-    "time_label": "Fri 20 Nov · 22:00 Phnom Penh",
-    "call": "NO TRADE",
-    "headline": "UoM Sentiment final (f'cst 51.5, prev 51.0) due in ~10 min — gold ~$3,572 at a 14-month low in its worst week since March, NO TRADE into the print",
-    "body": [
-      "Forecast vs previous: Consumer Sentiment 51.5 (prev 51.0); 1-yr Inflation Expectations 4.3% (prev 4.3%); 5-yr Inflation Expectations 3.4% (prev 3.4%); Consumer Expectations 50.9 (prev 50.9).",
-      "Gold is in a heavy downtrend — ~$3,572, down ~1.5% today and ~9% this week (worst week since March), after breaking below $3,600 on hawkish Fed minutes. A December hike is ~90-97% priced; support $3,515 (today's low), next $3,449; resistance $3,590, then $3,638.",
-      "A strong print (sentiment well above 51.5, or 1-yr inflation expectations above 4.3%) would firm the dollar and push gold back toward $3,515 support. A weak print could spark a relief bounce toward $3,590, but Fed hike pricing caps any recovery.",
-      "This is a medium-impact sentiment survey — it rarely reverses a macro move this big on its own, and the inflation-expectations figures are forecast flat. Flip: 1-yr expectations above 4.5% -> SELL on a break of $3,515; below 4.0% -> buy the bounce only above $3,590.",
-      "Caution: the first minutes after a release are spike territory — no manual scalps into the print."
-    ]
-  },
-  {
     "ts": "2026-11-20T22:28:00+07:00",
     "kind": "post",
     "event": "Revised UoM Consumer Sentiment & Inflation Expectations (Nov, final)",
@@ -1246,6 +1230,25 @@
       "លទ្ធផលពិត 2.0% ធៀបនឹងការរំពឹង 1.9% និងមុន 1.9% — ខ្ពស់ជាងបន្តិច។",
       "តម្លៃក្នុងលេខ GDP ចុងក្រោយត្រូវបានកែឱ្យក្តៅជាងបន្តិច ដែលជួយដុល្លារបន្តិច និងដាក់សម្ពាធលើមាស។ មាសនៅជិត $3,616 កម្រិតទ្រ $3,600 និងឧបសគ្គ $3,630។",
       "**ដុល្លារល្អ** [Call: NO TRADE] — គ្រាន់តែជាការកែបន្តិចក្នុងលេខចុងក្រោយកម្រិតមធ្យម មិនគ្រប់គ្រាន់សម្រាប់ជួញដូរដោយខ្លួនឯងទេ។"
+    ]
+  },
+  {
+    "ts": "2026-12-28T17:09:51+07:00",
+    "kind": "breaking",
+    "event": "US strikes Cuba — Trump announces precision strike on Havana",
+    "time_label": "Mon 28 Dec · 17:09 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "⚡ US strike on Cuba announced earlier today; gold still down about 1% near $3,600–$3,610 — no safe-haven rally yet.",
+    "body": [
+      "⚡ Trump said the US military struck a military facility and naval shipyard in Havana to eliminate Cuba's offensive drone and missile program. US officials say no additional strikes are planned unless Cuba retaliates.",
+      "Gold has not rallied on it: today's reports put spot around $3,600–$3,610, down about 1%, as a strong dollar and high US yields outweigh safe-haven demand. Key support is the $3,580 area.",
+      "**No clear winner** [Call: NO TRADE] — wait for retaliation or escalation, or a break below support. Announced earlier today and caught on this check, not a live wire."
+    ],
+    "khmer": [
+      "⚡ លោក Trump និយាយថា យោធាអាមេរិកបានវាយប្រហារមូលដ្ឋានយោធា និងកន្លែងជួសជុលនាវានៅ Havana ដើម្បីកម្ចាត់កម្មវិធីដ្រូន និងមីស៊ីលរបស់គុយបា។ មន្ត្រីអាមេរិកនិយាយថា មិនមានផែនការវាយប្រហារបន្ថែមទេ លុះត្រាតែគុយបាសងសឹក។",
+      "មាសមិនបានឡើងដោយសារព័ត៌មាននេះទេ៖ របាយការណ៍ថ្ងៃនេះដាក់តម្លៃមាសប្រហែល $3,600–$3,610 ធ្លាក់ប្រហែល 1% ព្រោះដុល្លារខ្លាំង និងទិន្នផលអាមេរិកខ្ពស់មានឥទ្ធិពលខ្លាំងជាងតម្រូវការសុវត្ថិភាព។ កម្រិតទ្រទ្រង់សំខាន់នៅប្រហែល $3,580។",
+      "**គ្មានអ្នកឈ្នះច្បាស់លាស់** [Call: NO TRADE] — រង់ចាំមើលការសងសឹក ឬការកើនឡើងនៃជម្លោះ ឬតម្លៃធ្លាក់ក្រោមកម្រិតទ្រទ្រង់។ ព័ត៌មាននេះត្រូវបានប្រកាសនៅរសៀលនេះ ហើយត្រូវបានរកឃើញក្នុងការត្រួតពិនិត្យនេះ មិនមែនជាព័ត៌មានផ្ទាល់ភ្លាមៗទេ។"
     ]
   }
 ]

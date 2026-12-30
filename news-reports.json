@@ -1,21 +1,5 @@
 [
   {
-    "ts": "2026-11-20T22:28:00+07:00",
-    "kind": "post",
-    "event": "Revised UoM Consumer Sentiment & Inflation Expectations (Nov, final)",
-    "impact": "medium",
-    "time_label": "Fri 20 Nov · 22:00 Phnom Penh",
-    "call": "NO TRADE",
-    "headline": "UoM final: sentiment 51.5 in line, but 1-yr inflation expectations fell sharply to 3.7% — gold ~$3,571, NO TRADE",
-    "body": [
-      "Actual vs forecast vs previous: Consumer Sentiment 51.5 (forecast 51.5-51.7, prelim 51.0) — in line. 1-yr Inflation Expectations 3.7% (forecast 4.3%, Oct 4.7%) — a big drop. 5-yr Inflation Expectations 3.3% (forecast 3.4%). Consumer Expectations 52.9 (forecast 50.9) — a beat.",
-      "Verdict: headline in line; the dovish surprise is the 1-yr inflation-expectations fall, which slightly softens the Fed hike case.",
-      "What it means for gold: mildly supportive — households expect much less inflation — but one survey does not change the hawkish regime: a December hike is ~99% priced and the 10-year is near 5%.",
-      "Gold around $3,570-$3,576 at release time, after bouncing off today’s low near $3,515. Still below $3,600 and down ~7-8% this week, its worst week since March.",
-      "Call: NO TRADE — the print is too small and mixed to fight the downtrend. A break and hold above $3,590, then $3,625, would change the picture; a drop back under $3,515 opens $3,449 next."
-    ]
-  },
-  {
     "ts": "2026-11-23T21:39:14+07:00",
     "kind": "pre",
     "event": "US Flash Manufacturing & Services PMI",
@@ -1249,6 +1233,29 @@
       "⚡ លោក Trump និយាយថា យោធាអាមេរិកបានវាយប្រហារមូលដ្ឋានយោធា និងកន្លែងជួសជុលនាវានៅ Havana ដើម្បីកម្ចាត់កម្មវិធីដ្រូន និងមីស៊ីលរបស់គុយបា។ មន្ត្រីអាមេរិកនិយាយថា មិនមានផែនការវាយប្រហារបន្ថែមទេ លុះត្រាតែគុយបាសងសឹក។",
       "មាសមិនបានឡើងដោយសារព័ត៌មាននេះទេ៖ របាយការណ៍ថ្ងៃនេះដាក់តម្លៃមាសប្រហែល $3,600–$3,610 ធ្លាក់ប្រហែល 1% ព្រោះដុល្លារខ្លាំង និងទិន្នផលអាមេរិកខ្ពស់មានឥទ្ធិពលខ្លាំងជាងតម្រូវការសុវត្ថិភាព។ កម្រិតទ្រទ្រង់សំខាន់នៅប្រហែល $3,580។",
       "**គ្មានអ្នកឈ្នះច្បាស់លាស់** [Call: NO TRADE] — រង់ចាំមើលការសងសឹក ឬការកើនឡើងនៃជម្លោះ ឬតម្លៃធ្លាក់ក្រោមកម្រិតទ្រទ្រង់។ ព័ត៌មាននេះត្រូវបានប្រកាសនៅរសៀលនេះ ហើយត្រូវបានរកឃើញក្នុងការត្រួតពិនិត្យនេះ មិនមែនជាព័ត៌មានផ្ទាល់ភ្លាមៗទេ។"
+    ]
+  },
+  {
+    "ts": "2026-12-31T01:48:31+07:00",
+    "kind": "pre",
+    "event": "FOMC Meeting Minutes",
+    "impact": "high",
+    "time_label": "Thu 31 Dec · 02:00 Phnom Penh",
+    "call": "NO TRADE",
+    "verdict": "No clear winner",
+    "headline": "⏰ 🔴 FOMC Meeting Minutes in ~10 min — 02:00 Phnom Penh",
+    "body": [
+      "Forecast vs previous: n/a — minutes have no number; the tone on more rate hikes is what matters.",
+      "Gold near $3,530–$3,550 at key $3,530–$3,540 support, with $3,569–$3,579 resistance above. Hawkish minutes would lift the dollar and yields and pressure gold; dovish division would flip it and help gold.",
+      "**No clear winner** [Call: NO TRADE] — wait for the tone, do not chase price at support.",
+      "Caution: the first minutes are spike territory; no manual scalps into the print."
+    ],
+    "khmer": [
+      "⏰ 🔴 កំណត់ហេតុប្រជុំ FOMC ក្នុងរយៈពេលប្រហែល ១០ នាទីទៀត — ម៉ោង 02:00 ភ្នំពេញ",
+      "ការព្យាករណ៍ និងលើកមុន៖ គ្មានលេខទេ ព្រោះជាកំណត់ហេតុប្រជុំ។ អ្វីដែលសំខាន់គឺសម្លេងអំពីការដំឡើងអត្រាការប្រាក់បន្ថែម។",
+      "មាសនៅជិត $3,530–$3,550 នៅតំបន់ទ្រទ្រង់សំខាន់ $3,530–$3,540 ហើយមានតំបន់រារាំង $3,569–$3,579 នៅខាងលើ។ បើសម្លេងរឹងមាំ ដុល្លារនឹងឡើង ហើយមាសអាចធ្លាក់។ បើសម្លេងទន់ មាសអាចឡើងវិញ។",
+      "**គ្មានអ្នកឈ្នះច្បាស់** [Call: NO TRADE] — រង់ចាំមើលសម្លេង កុំដេញតាមតម្លៃនៅតំបន់ទ្រទ្រង់។",
+      "ប្រយ័ត្ន៖ នាទីដំបូងតម្លៃអាចលោតខ្លាំង។ កុំ scalp ដោយដៃមុនពេលចេញព័ត៌មាន។"
     ]
   }
 ]

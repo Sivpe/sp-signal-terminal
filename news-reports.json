@@ -2,26 +2,6 @@
  {
   "ts": "2026-12-04T13:54:22+07:00",
   "kind": "post",
-  "event": "Unemployment Rate",
-  "impact": "high",
-  "time_label": "Fri 4 Dec · 20:30 Phnom Penh",
-  "call": "NO TRADE",
-  "verdict": "Dollar good",
-  "headline": "Unemployment 4.0% vs 4.1% forecast — a small dip",
-  "body": [
-   "Actual 4.0% vs forecast 4.1% vs previous 4.1% — a small dip; BLS says it changed little.",
-   "Slightly fewer unemployed helps the dollar a touch, but it is a small move and the jobs miss pulls the other way.",
-   "Gold near $3,710, up from about $3,650 before the print; watch $3,706 above, $3,639 below."
-  ],
-  "khmer": [
-   "អត្រាគ្មានការងារ 4.0% ធៀបនឹងការរំពឹង 4.1% (មុន 4.1%) — ធ្លាក់ចុះបន្តិច ប៉ុន្តែ BLS ថាមិនសូវផ្លាស់ប្តូរ។",
-   "លទ្ធផលនេះជួយដុល្លារបន្តិច ប៉ុន្តែជាការផ្លាស់ប្តូរតូច ហើយលទ្ធផលការងារ NFP ខ្សោយទាញផ្ទុយគ្នា។",
-   "មាសនៅប្រហែល $3,710 កម្រិតសំខាន់ $3,706 ខាងលើ និង $3,639 ខាងក្រោម។"
-  ]
- },
- {
-  "ts": "2026-12-04T13:54:22+07:00",
-  "kind": "post",
   "event": "Average Hourly Earnings m/m",
   "impact": "high",
   "time_label": "Fri 4 Dec · 20:30 Phnom Penh",
@@ -1251,6 +1231,27 @@
    "🇰🇭 ⚡ IRGC របស់អ៊ីរ៉ង់និយាយថា កងកម្លាំងអាកាសរបស់ខ្លួនបានវាយប្រហាររោងចក្រគីមី Al Jubail និងរោងចក្រចម្រាញ់ប្រេង Ras Tanura នៅអារ៉ាប៊ីសាអូឌីត និងរោងចក្រចម្រាញ់ប្រេង Ruwais នៅអេមីរ៉ាតអារ៉ាប់រួម — Sat 2 Jan · 21:17 ភ្នំពេញ។",
    "ទីក្រុង Tehran ហៅវាថាការឆ្លើយតបដំបូងចំពោះការវាយប្រហារអាមេរិក-អ៊ីស្រាអែលលើរោងចក្រគីមី Shazand របស់អ៊ីរ៉ង់ អាជ្ញាធរអារ៉ាប៊ីសាអូឌីត និងអេមីរ៉ាតមិនទាន់បញ្ជាក់កម្រិតខូចខាតដែលបានអះអាងទេ។",
    "ការអះអាងវាយប្រហារទីតាំងថាមពលសំខាន់នៅឈូងសមុទ្រ បង្កើនហានិភ័យការផ្គត់ផ្គង់ប្រេង និងល្អសម្រាប់មាសជាទ្រព្យសុវត្ថិភាព។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
+   "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T21:48:18+07:00",
+  "kind": "breaking",
+  "event": "Trump says Iran strikes dwarfed opening attacks; Iran death toll rises to 161",
+  "time_label": "Sat 2 Jan · 21:48 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ Trump says Iran strikes dwarfed opening attacks, death toll 161 — gold good, no trade into the weekend reopen",
+  "body": [
+   "⚡ President Trump told a Mar-a-Lago press conference the latest strikes on Iran \"dwarfed our opening strikes\" in Operation Epic Fury and were aimed at dismantling the regime's threat — Sat 2 Jan · 21:48 Phnom Penh.",
+   "Iranian state media now puts the death toll in Iran at 161, up from the health ministry's earlier 97 killed and 389 injured.",
+   "A bigger-than-opening campaign with a rising toll points to a longer war, keeping haven and oil-supply risk high and favouring gold. Gold last closed near $3,579, with $3,515 support to watch when futures reopen Sunday evening New York time.",
+   "**Gold good** [Call: NO TRADE] — markets are shut for the weekend and the reopen can spike; do not chase the first move."
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ ប្រធានាធិបតី Trump និយាយក្នុងសន្និសីទសារព័ត៌មាននៅ Mar-a-Lago ថា ការវាយប្រហារចុងក្រោយលើអ៊ីរ៉ង់ \"ធំជាងការវាយប្រហារបើកឆាក\" ក្នុង Operation Epic Fury និងមានគោលដៅកម្ទេចការគំរាមរបស់របបនេះ — Sat 2 Jan · 21:48 ភ្នំពេញ។",
+   "ប្រព័ន្ធផ្សព្វផ្សាយរដ្ឋអ៊ីរ៉ង់ឥឡូវនេះនិយាយថា អ្នកស្លាប់នៅអ៊ីរ៉ង់ឡើងដល់ 161 នាក់ កើនពី 97 នាក់ស្លាប់ និង 389 នាក់របួសដែលក្រសួងសុខាភិបាលបានប្រកាសមុន។",
+   "យុទ្ធនាការធំជាងការបើកឆាក ជាមួយចំនួនអ្នកស្លាប់កើនឡើង បង្ហាញថាសង្គ្រាមនឹងអូសបន្លាយ រក្សាហានិភ័យទ្រព្យសុវត្ថិភាព និងការផ្គត់ផ្គង់ប្រេងឱ្យខ្ពស់ ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
    "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
   ]
  }

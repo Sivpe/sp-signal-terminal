@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-12-03T22:13:00+07:00",
-  "kind": "post",
-  "event": "ISM Services PMI",
-  "impact": "medium",
-  "time_label": "Thu 3 Dec · 22:00 Phnom Penh",
-  "call": "NO TRADE",
-  "verdict": "Dollar good",
-  "headline": "ISM Services PMI beat — 55.8 vs 54.6 forecast; dollar good, no trade into the spike",
-  "body": [
-   "Actual 55.8 vs forecast 54.6 vs previous 54.5 — a clear beat; US services grew faster than expected.",
-   "A stronger services sector supports the dollar and pressures gold, and keeps the December Fed hike case intact.",
-   "Gold is near $3,735 after a strong day (up about 2% on soft jobs data). The level to watch is $3,754 above, $3,679 below."
-  ],
-  "khmer": [
-   "ISM Services PMI 55.8 ខ្ពស់ជាងការរំពឹង 54.6 (មុន 54.5) — វិស័យសេវាកម្មអាមេរិករីកចម្រើនលឿនជាងការគិត។",
-   "លទ្ធផលនេះជួយដុល្លារ និងដាក់សម្ពាធលើមាស។ មាសនៅប្រហែល $3,735 កម្រិតសំខាន់ $3,754 ខាងលើ និង $3,679 ខាងក្រោម។",
-   "ដុល្លារល្អ [មិនទិញ មិនលក់]។"
-  ]
- },
- {
   "ts": "2026-12-04T13:54:22+07:00",
   "kind": "post",
   "event": "Non-Farm Employment Change",
@@ -1249,6 +1229,27 @@
    "🇰🇭 ⚡ ទូរទស្សន៍រដ្ឋអ៊ីរ៉ង់និយាយថា ឧត្តមសេនីយ៍ IRGC Majid Ebnelreza អតីតរដ្ឋមន្ត្រីការពារជាតិស្តីទី ត្រូវបានសម្លាប់ជាមួយប្រពន្ធរបស់គាត់ក្នុងការវាយប្រហារអាមេរិក-អ៊ីស្រាអែល — Sat 2 Jan · 20:48 ភ្នំពេញ។",
    "ក្រសួងការពារជាតិគុយវ៉ែតក៏និយាយថា កម្ទេចពីមីស៊ីល និងដ្រូនអ៊ីរ៉ង់ដែលត្រូវស្ទាក់ បានសម្លាប់ជនជាតិអេហ្ស៊ីបបីនាក់ និងរបួសបីនាក់ទៀត ដោយទីតាំងសំខាន់ និងស៊ីវិលត្រូវរងគោលដៅ។",
    "ការស្លាប់របស់មន្ត្រីជាន់ខ្ពស់បន្ថែម និងអ្នកស្លាប់នៅឈូងសមុទ្រ ធ្វើឱ្យសង្គ្រាមកាន់តែរីកធំ និងហានិភ័យទ្រព្យសុវត្ថិភាព និងប្រេងនៅខ្ពស់ ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
+   "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T21:07:34+07:00",
+  "kind": "breaking",
+  "event": "US embassies in UAE and Jerusalem tell staff to shelter; Trump cites aerosolised fentanyl claim; Cyprus village evacuated",
+  "time_label": "Sat 2 Jan · 21:07 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ US embassies in UAE and Jerusalem tell staff to shelter as war widens — gold good, no trade into the weekend reopen",
+  "body": [
+   "⚡ The US embassies in the UAE and Jerusalem told all staff to stay home and shelter due to escalating hostilities — Sat 2 Jan · 21:07 Phnom Penh.",
+   "President Trump also cited an alleged Iranian plan to weaponise aerosolised fentanyl as justification for the strikes, without providing evidence; a village near RAF Akrotiri in Cyprus was evacuated after three ballistic missiles were detected there, with no damage or injuries reported.",
+   "Embassy shelter orders and a Cyprus evacuation show the war still widening, keeping haven and oil-supply risk high and favouring gold. Gold last closed near $3,579, with $3,515 support to watch when futures reopen Sunday evening New York time.",
+   "**Gold good** [Call: NO TRADE] — markets are shut for the weekend and the reopen can spike; do not chase the first move."
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ ស្ថានទូតអាមេរិកនៅអេមីរ៉ាតអារ៉ាប់រួម និងក្រុងយេរូសាឡឹម ប្រាប់បុគ្គលិកទាំងអស់ឱ្យនៅផ្ទះ និងរកទីជ្រក ដោយសារសង្គ្រាមកាន់តែខ្លាំង — Sat 2 Jan · 21:07 ភ្នំពេញ។",
+   "ប្រធានាធិបតី Trump ក៏លើកឡើងពីការចោទប្រកាន់ថា អ៊ីរ៉ង់មានផែនការប្រើ fentanyl ជាអាវុធ ដោយមិនបង្ហាញភស្តុតាង ភូមិមួយនៅជិតមូលដ្ឋាន RAF Akrotiri នៅ Cyprus ត្រូវបានជម្លៀស បន្ទាប់ពីរកឃើញមីស៊ីលបាលីស្ទិកបីគ្រាប់ ដោយគ្មានការខូចខាត ឬរបួស។",
+   "បញ្ជាឱ្យបុគ្គលិកស្ថានទូតរកទីជ្រក និងការជម្លៀសនៅ Cyprus បង្ហាញថាសង្គ្រាមនៅតែរីកធំ រក្សាហានិភ័យទ្រព្យសុវត្ថិភាព និងការផ្គត់ផ្គង់ប្រេងឱ្យខ្ពស់ ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
    "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
   ]
  }

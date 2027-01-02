@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-11-25T20:41:00+07:00",
-  "kind": "post",
-  "event": "Unemployment Claims",
-  "impact": "medium",
-  "time_label": "Wed 25 Nov · 20:30 Phnom Penh",
-  "call": "SELL",
-  "verdict": "Dollar good",
-  "headline": "Claims beat — 189K vs 201K expected, jobs market still strong",
-  "body": [
-   "Actual 189K vs forecast 201K vs previous 203K — a clear beat.",
-   "Fewer claims means the jobs market is still strong, which supports the dollar and adds pressure on gold.",
-   "Gold slipped to about $3,497 in the first minutes after the print, just under the $3,500 level — that level is the one to watch now."
-  ],
-  "khmer": [
-   "អ្នកសុំអត្ថប្រយោជន៍ 189K តិចជាងការរំពឹង 201K។",
-   "ទីផ្សារការងារនៅតែខ្លាំង ប្រាក់ដុល្លារឹងមាំ មាសធ្លាក់មកប្រហែល $3,497 ក្រោម $3,500។",
-   "ដុល្លារល្អ [លក់]។"
-  ]
- },
- {
   "ts": "2026-11-30T21:44:10+07:00",
   "kind": "pre",
   "event": "Chicago PMI",
@@ -1254,6 +1234,25 @@
   "khmer": [
    "🇰🇭 ⚡ យោធាអាមេរិកបានផ្អាកការការពារសុវត្ថិភាពសម្រាប់នាវាឆ្លងកាត់ច្រក Hormuz ហើយណែនាំមិនឱ្យឆ្លងកាត់ ដោយនិយាយថាមិនអាចធានាសុវត្ថិភាពនាវា ឬនាវិកបាន ហើយមិនទាន់មានថ្ងៃបន្តឡើងវិញ — ម៉ោង 15:47 ភ្នំពេញ។",
    "ដ្រូនក៏បានវាយស្ថានទូតអាមេរិកនៅ Riyadh ចំនួនបីដង ដោយមានភ្លើងឆេះ។ ហានិភ័យដឹកជញ្ជូនប្រេង និងសង្គ្រាមកាន់តែធំ ល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,577 កម្រិតធន់ជិតពេលបើកវិញគឺ $3,594 ខណៈ $3,509 ជាកម្រិតខាងក្រោម។",
+   "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ហានិភ័យលោតតម្លៃពេលបើកវិញខ្ពស់ កុំដេញតាមការកើនឡើងដំបូង។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T16:57:34+07:00",
+  "kind": "breaking",
+  "event": "US-Israeli strikes hit Iran's Shazand petrochemical plant; 8 casualties reported",
+  "time_label": "Sat 2 Jan · 16:57 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ Energy target hit in Iran — Shazand petrochemical plant struck with 8 casualties reported, favouring gold, but the market is closed for the weekend.",
+  "body": [
+   "⚡ Iran's state media say renewed US-Israeli strikes hit the Shazand petrochemical plant in Markazi province, with eight casualties — deaths and injuries — reported by IRNA, citing a provincial official — 16:57 Phnom Penh.",
+   "Strikes reaching energy and industrial sites raise the risk of retaliation on Gulf energy and oil supply, which favours gold. Gold last closed near $3,577, with $3,594 as near resistance on reopen and $3,509 below.",
+   "**Gold good** [Call: NO TRADE] — market closed for the weekend and reopen gap risk is high, so do not chase the first spike."
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ ប្រព័ន្ធផ្សព្វផ្សាយរដ្ឋអ៊ីរ៉ង់និយាយថា ការវាយប្រហារថ្មីរបស់អាមេរិក-អ៊ីស្រាអែលបានវាយរោងចក្រគីមីប្រេង Shazand ក្នុងខេត្ត Markazi ដោយ IRNA រាយការណ៍ថាមានអ្នកស្លាប់ និងរបួសសរុប 8 នាក់ តាមមន្ត្រីខេត្ត — ម៉ោង 16:57 ភ្នំពេញ។",
+   "ការវាយប្រហារទៅដល់ទីតាំងថាមពល និងឧស្សាហកម្ម បង្កើនហានិភ័យនៃការសងសឹកលើថាមពល និងប្រេងនៅឈូងសមុទ្រ ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,577 កម្រិតធន់ជិតពេលបើកវិញគឺ $3,594 ខណៈ $3,509 ជាកម្រិតខាងក្រោម។",
    "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ហានិភ័យលោតតម្លៃពេលបើកវិញខ្ពស់ កុំដេញតាមការកើនឡើងដំបូង។"
   ]
  }

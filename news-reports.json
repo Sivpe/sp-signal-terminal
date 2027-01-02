@@ -2,26 +2,6 @@
  {
   "ts": "2026-12-04T13:54:22+07:00",
   "kind": "post",
-  "event": "Average Hourly Earnings m/m",
-  "impact": "high",
-  "time_label": "Fri 4 Dec · 20:30 Phnom Penh",
-  "call": "NO TRADE",
-  "verdict": "Gold good",
-  "headline": "Wages +0.2% m/m vs 0.3% forecast — cooler than expected",
-  "body": [
-   "Actual +0.2% vs forecast +0.3% vs previous +0.4% — wages cooled more than expected.",
-   "Softer wage growth eases inflation pressure and the case for more hikes, which supports gold.",
-   "Gold near $3,710, up from about $3,650 before the print; watch $3,706 above, $3,639 below."
-  ],
-  "khmer": [
-   "ប្រាក់ឈ្នួល +0.2% ធៀបនឹងការរំពឹង +0.3% (មុន +0.4%) — កើនយឺតជាងការគិត។",
-   "ប្រាក់ឈ្នួលយឺតជួយមាស ព្រោះសម្ពាធអតិផរណាថយចុះ។",
-   "មាសនៅប្រហែល $3,710 កម្រិតសំខាន់ $3,706 ខាងលើ និង $3,639 ខាងក្រោម។"
-  ]
- },
- {
-  "ts": "2026-12-04T13:54:22+07:00",
-  "kind": "post",
   "event": "Average Hourly Earnings y/y",
   "impact": "high",
   "time_label": "Fri 4 Dec · 20:30 Phnom Penh",
@@ -1252,6 +1232,27 @@
    "🇰🇭 ⚡ ប្រធានាធិបតី Trump និយាយក្នុងសន្និសីទសារព័ត៌មាននៅ Mar-a-Lago ថា ការវាយប្រហារចុងក្រោយលើអ៊ីរ៉ង់ \"ធំជាងការវាយប្រហារបើកឆាក\" ក្នុង Operation Epic Fury និងមានគោលដៅកម្ទេចការគំរាមរបស់របបនេះ — Sat 2 Jan · 21:48 ភ្នំពេញ។",
    "ប្រព័ន្ធផ្សព្វផ្សាយរដ្ឋអ៊ីរ៉ង់ឥឡូវនេះនិយាយថា អ្នកស្លាប់នៅអ៊ីរ៉ង់ឡើងដល់ 161 នាក់ កើនពី 97 នាក់ស្លាប់ និង 389 នាក់របួសដែលក្រសួងសុខាភិបាលបានប្រកាសមុន។",
    "យុទ្ធនាការធំជាងការបើកឆាក ជាមួយចំនួនអ្នកស្លាប់កើនឡើង បង្ហាញថាសង្គ្រាមនឹងអូសបន្លាយ រក្សាហានិភ័យទ្រព្យសុវត្ថិភាព និងការផ្គត់ផ្គង់ប្រេងឱ្យខ្ពស់ ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
+   "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T21:57:34+07:00",
+  "kind": "breaking",
+  "event": "UAE fresh missile threat then all-clear; Trump vows not to drop Iran war",
+  "time_label": "Sat 2 Jan · 21:57 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ UAE fresh missile threat then all-clear as Trump vows not to drop the war — gold good, no trade into the weekend reopen",
+  "body": [
+   "⚡ The UAE said its air defences detected a fresh missile threat, then told residents the situation was safe and normal activities could resume — Sat 2 Jan · 21:57 Phnom Penh.",
+   "President Trump also vowed the US would not back down, saying \"We're not dropping any war,\" and called Iran's retaliation on five countries somewhat modest.",
+   "A fresh Gulf missile alert plus no US step-back keeps haven and oil-supply risk high and favours gold, even with the UAE all-clear. Gold last closed near $3,579, with $3,515 support to watch when futures reopen Sunday evening New York time.",
+   "**Gold good** [Call: NO TRADE] — markets are shut for the weekend and the reopen can spike; do not chase the first move."
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ អេមីរ៉ាតអារ៉ាប់រួមនិយាយថា ប្រព័ន្ធការពារដែនអាកាសរបស់ខ្លួនរកឃើញការគំរាមមីស៊ីលថ្មី បន្ទាប់មកប្រាប់ប្រជាជនថា ស្ថានភាពមានសុវត្ថិភាព និងអាចបន្តសកម្មភាពធម្មតាវិញ — Sat 2 Jan · 21:57 ភ្នំពេញ។",
+   "ប្រធានាធិបតី Trump ក៏សន្យាថា អាមេរិកនឹងមិនថយក្រោយ ដោយនិយាយថា \"យើងនឹងមិនបោះបង់សង្គ្រាមណាមួយទេ\" និងហៅការឆ្លើយតបរបស់អ៊ីរ៉ង់លើប្រទេសប្រាំថា មានកម្រិតមធ្យម។",
+   "ការព្រមានមីស៊ីលថ្មីនៅឈូងសមុទ្រ ជាមួយអាមេរិកមិនថយក្រោយ រក្សាហានិភ័យទ្រព្យសុវត្ថិភាព និងការផ្គត់ផ្គង់ប្រេងឱ្យខ្ពស់ ដែលល្អសម្រាប់មាស ទោះអេមីរ៉ាតប្រកាសសុវត្ថិភាពក៏ដោយ។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
    "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
   ]
  }

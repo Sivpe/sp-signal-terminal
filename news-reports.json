@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-12-01T21:48:51+07:00",
-  "kind": "pre",
-  "event": "JOLTS Job Openings",
-  "impact": "medium",
-  "time_label": "Tue 1 Dec · 22:00 Phnom Penh",
-  "call": "NO TRADE",
-  "verdict": "No clear winner",
-  "headline": "JOLTS Job Openings due 22:00 — forecast 7.46M vs 7.52M previous; gold near $3,660",
-  "body": [
-   "Forecast 7.46M vs previous 7.52M.",
-   "More openings than 7.46M would point to a still-tight jobs market and support the dollar; fewer openings would favour gold. Gold is near $3,660, with the market already pricing a 92% chance of a Fed hike next week.",
-   "Only a big surprise moves gold much — watch $3,636 support and $3,685 resistance.",
-   "First minutes after the release are spike territory — no manual scalps into the print."
-  ],
-  "khmer": [
-   "ព្យាករណ៍ 7.46M ទល់នឹង 7.52M លើកមុន។",
-   "បើការបើកការងារច្រើនជាង 7.46M បង្ហាញថាទីផ្សារការងារនៅតឹង ហើយជួយដុល្លារ។ បើទាបជាង វាជួយមាស។ មាសឥឡូវនៅប្រហែល $3,660។",
-   "កម្រិតសំខាន់៖ ទ្រទ្រង់ $3,636 និងតស៊ូ $3,685។",
-   "នាទីដំបូងបន្ទាប់ពីព័ត៌មានចេញ តម្លៃឡើងចុះខ្លាំង — កុំ scalps ដោយដៃចូលទៅក្នុងពេលនោះ។"
-  ]
- },
- {
   "ts": "2026-12-01T22:10:07+07:00",
   "kind": "post",
   "event": "ISM Manufacturing PMI",
@@ -1251,6 +1229,27 @@
    "🇰🇭 ⚡ កងឆ្មាំបដិវត្តន៍អ៊ីរ៉ង់ (IRGC) និយាយថា ខ្លួននឹងចាប់ផ្តើមវាយប្រហារហេដ្ឋារចនាសម្ព័ន្ធថាមពលក្នុងតំបន់ — Sat 2 Jan · 19:27 ភ្នំពេញ។",
    "ប្រព័ន្ធផ្សព្វផ្សាយរដ្ឋរាយការណ៍ថា កងឆ្មាំនឹងវាយហេដ្ឋារចនាសម្ព័ន្ធប្រេង និងគីមីប្រេង ជាការឆ្លើយតបនឹងការវាយប្រហារអាមេរិក-អ៊ីស្រាអែលលើទីតាំងថាមពលអ៊ីរ៉ង់។ អ៊ីរ៉ង់ក៏បានបាញ់មីស៊ីលរលកថ្មីទៀតទៅអ៊ីស្រាអែល ហើយស្ថានទូតអាមេរិកនៅបាដាដត្រូវបានវាយដោយដ្រូនពីរគ្រឿងទៀត។",
    "ការគំរាមដោយផ្ទាល់ដល់ការផ្គត់ផ្គង់ប្រេងឈូងសមុទ្រ បង្កើនហានិភ័យថាមពល និងតម្រូវការទ្រព្យសុវត្ថិភាព ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតធន់ $3,594 និងកម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
+   "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T19:37:34+07:00",
+  "kind": "breaking",
+  "event": "Iran suggests Supreme Leader Mojtaba Khamenei is alive",
+  "time_label": "Sat 2 Jan · 19:37 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ Iran suggests Supreme Leader Mojtaba Khamenei is alive and still commanding attacks — gold good, no trade into the weekend reopen",
+  "body": [
+   "⚡ Iran has issued a statement that appears to confirm Supreme Leader Mojtaba Khamenei is still alive — Sat 2 Jan · 19:37 Phnom Penh.",
+   "Iran's armed-forces chief of staff says attacks on US and Israeli targets continue under Khamenei's \"prudent guidance and command\", after earlier reports suggested he may have been killed. More Iranian oil facilities were also reported hit, at Abadan and Mahshahr.",
+   "A living supreme leader still directing the war lowers the chance of a quick end and keeps haven and oil-supply risk high, which favours gold. Gold last closed near $3,579, with $3,594 resistance and $3,515 support to watch when futures reopen Sunday evening New York time.",
+   "**Gold good** [Call: NO TRADE] — markets are shut for the weekend and the reopen can spike; do not chase the first move."
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ អ៊ីរ៉ង់បានចេញសេចក្តីថ្លែងការណ៍ដែលហាក់បញ្ជាក់ថា មេដឹកនាំកំពូល Mojtaba Khamenei នៅមានជីវិត — Sat 2 Jan · 19:37 ភ្នំពេញ។",
+   "ប្រធានសេនាធិការកងទ័ពអ៊ីរ៉ង់និយាយថា ការវាយប្រហារលើគោលដៅអាមេរិក និងអ៊ីស្រាអែលនៅបន្តក្រោម «ការណែនាំ និងបញ្ជាដោយប្រុងប្រយ័ត្ន» របស់ Khamenei បន្ទាប់ពីរបាយការណ៍មុនថា គាត់អាចត្រូវបានសម្លាប់។ កន្លែងប្រេងអ៊ីរ៉ង់បន្ថែមទៀតក៏ត្រូវបានរាយការណ៍ថារងការវាយប្រហារ នៅ Abadan និង Mahshahr។",
+   "មេដឹកនាំកំពូលនៅរស់ ហើយនៅដឹកនាំសង្គ្រាម ធ្វើឱ្យឱកាសបញ្ចប់សង្គ្រាមឆាប់ថយចុះ និងរក្សាហានិភ័យទ្រព្យសុវត្ថិភាព និងការផ្គត់ផ្គង់ប្រេងឱ្យខ្ពស់ ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតធន់ $3,594 និងកម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
    "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
   ]
  }

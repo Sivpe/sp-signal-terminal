@@ -2,26 +2,6 @@
  {
   "ts": "2026-11-25T20:18:00+07:00",
   "kind": "pre",
-  "event": "Core PCE Price Index m/m",
-  "impact": "high",
-  "time_label": "Wed 25 Nov · 20:30 Phnom Penh",
-  "call": "NO TRADE",
-  "verdict": "No clear winner",
-  "headline": "Core PCE due at 20:30 — forecast 0.3%, in line with previous; gold near $3,525 above $3,500 support.",
-  "body": [
-   "Forecast 0.3% vs previous 0.3%.",
-   "A cooler print would weaken the dollar and lift gold; a hotter print would put the $3,500 support at risk.",
-   "Gold is at about $3,525, just above the key $3,500–3,515 support after falling over 2% yesterday."
-  ],
-  "khmer": [
-   "ព្យាករណ៍ 0.3% ទល់នឹងមុន 0.3%។",
-   "បើលទ្ធផលទាបជាង 0.3% ប្រាក់ដុល្លារនឹងខ្សោយ ហើយមាសនឹងឡើង។ បើខ្ពស់ជាង មាសអាចធ្លាក់ក្រោម $3,500។",
-   "មាសនៅប្រហែល $3,525 ជិតកម្រិតគាំទ្រ $3,500–3,515។"
-  ]
- },
- {
-  "ts": "2026-11-25T20:18:00+07:00",
-  "kind": "pre",
   "event": "Prelim GDP q/q",
   "impact": "high",
   "time_label": "Wed 25 Nov · 20:30 Phnom Penh",
@@ -1262,6 +1242,25 @@
    "យោធាអ៊ីស្រាអែលក៏បានឃើញមីស៊ីលថ្មីរបស់អ៊ីរ៉ង់ឆ្ពោះទៅកណ្តាលប្រទេសអ៊ីស្រាអែលផងដែរ។ ការវាយប្រហារលើទីតាំងនុយក្លេអ៊ែរ និងការសងសឹកបន្ត បង្កើនហានិភ័យ និងតម្រូវការសុវត្ថិភាព ដែលល្អសម្រាប់មាស។",
    "មាសបិទនៅចុងសប្តាហ៍ជិត $3,578។ កម្រិតសំខាន់ពេលបើកវិញគឺ $3,601 និង $3,663 ខាងលើ និង $3,509 ខាងក្រោម។ ហានិភ័យលោតតម្លៃចុងសប្តាហ៍ខ្ពស់ ដូច្នេះកុំដេញតាមតម្លៃពេលបើកផ្សារ។",
    "**មាសល្អ** [Call: NO TRADE]"
+  ]
+ },
+ {
+  "ts": "2027-01-02T11:07:34+07:00",
+  "kind": "breaking",
+  "event": "Iran confirms Jalili killed, Bagheri Kani reportedly killed; Ghalibaf vows revenge",
+  "time_label": "Sat 2 Jan · 11:07 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ Iran leadership losses mount and Tehran vows revenge — escalation supports gold, but the market is closed for the weekend.",
+  "body": [
+   "⚡ Iran confirms top hardliner Saeed Jalili was killed, Ali Bagheri Kani is reportedly killed, and parliament speaker Ghalibaf vows to “bury its enemies” — 11:07 Phnom Penh.",
+   "This points to a longer, wider war, which favours safe-haven gold and oil. Gold was parked near $3,576–$3,589 into the weekend; $3,600–$3,610 is the first resistance to watch at Monday's reopen.",
+   "Verdict: Gold good [Call: NO TRADE] — market closed for the weekend, so Monday gap risk is high; do not chase the first spike."
+  ],
+  "khmer": [
+   "⚡ អ៊ីរ៉ង់បញ្ជាក់ថា លោក Saeed Jalili ត្រូវបានសម្លាប់ លោក Ali Bagheri Kani ក៏ត្រូវបានរាយការណ៍ថាស្លាប់ ហើយប្រធានសភា Ghalibaf សន្យាសងសឹក — ម៉ោង 11:07 ភ្នំពេញ។",
+   "នេះបង្ហាញថាសង្គ្រាមអាចយូរ និងធំជាងមុន ដែលល្អសម្រាប់មាស និងប្រេង។ មាសបិទនៅជិត $3,576–$3,589; កម្រិត $3,600–$3,610 ជាកម្រិតធន់ដំបូងនៅថ្ងៃចន្ទ។",
+   "សេចក្តីសន្និដ្ឋាន៖ មាសល្អ [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ហានិភ័យបើកថ្ងៃចន្ទខ្ពស់ កុំដេញតាមការកើនឡើងដំបូង។"
   ]
  }
 ]

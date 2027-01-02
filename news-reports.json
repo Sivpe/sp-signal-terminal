@@ -1,28 +1,5 @@
 [
  {
-  "ts": "2026-11-24T21:50:05+07:00",
-  "kind": "pre",
-  "event": "CB Consumer Confidence",
-  "impact": "medium",
-  "time_label": "Tue 24 Nov · 22:00 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "CB Consumer Confidence in ~10 min — forecast 92.4 vs previous 91.7; a sentiment survey, unlikely to move gold far",
-  "body": [
-   "Forecast 92.4 vs previous 91.7 (consensus ~92.1–92.4).",
-   "A beat usually firms the dollar and pressures gold; a miss softens the dollar and supports gold — but this is a medium-impact sentiment survey and rarely moves gold more than a few dollars.",
-   "Gold is ~$3,615–3,632, mid-range after bouncing off the 14-month low near $3,515. Support $3,600–$3,580, resistance $3,642–$3,695. The broader structure is still bearish and today's recovery is fading.",
-   "The big ones are still ahead — October PCE tomorrow and the Dec 9 Fed meeting (~95% priced for a 25bp hike) — so traders are likely to treat tonight's print as a ripple, not a wave.",
-   "What would flip the call: a big surprise, above ~95 or below ~89. A strong beat would be a short-term SELL lean toward $3,600; a big miss, a BUY lean toward $3,642.",
-   "Caution: the first minutes after a release are spike territory — no manual scalps into the print, per the standing rule."
-  ],
-  "verdict": "No clear winner",
-  "khmer": [
-   "ទំនុកចិត្តអ្នកប្រើប្រាស់ CB នឹងចេញក្នុង ~10 នាទី — ម៉ោង 22:00 ភ្នំពេញ។ ព្យាករណ៍ 92.4 ធៀបនឹងលើកមុន 91.7។",
-   "នេះជាព័ត៌មានតូច កម្រធ្វើឱ្យមាសរើខ្លាំង។ មាសនៅប្រហែល $3,615–3,632 នៅកណ្តាលជួរ បន្ទាប់ពីធ្លាក់កាលពីសប្តាហ៍មុន; ព័ត៌មានធំ PCE នឹងចេញនៅថ្ងៃស្អែក។",
-   "មិនច្បាស់ថាមួយណាល្អជាង [មិនទិញ មិនលក់]។ ⚠️ នាទីដំបូងៗតម្លៃអាចលោតខ្លាំង — កុំ scalp ដោយដៃ។"
-  ]
- },
- {
   "ts": "2026-11-24T22:08:00+07:00",
   "kind": "post",
   "event": "CB Consumer Confidence",
@@ -1263,6 +1240,27 @@
    "⚡ ព័ត៌មានបន្ទាន់ថ្មី — ព្រឹកថ្ងៃសៅរ៍ ទី២ ខែមករា ម៉ោងភ្នំពេញ៖ អារ៉ាប់រួមនិយាយថា ប្រព័ន្ធការពារអាកាសរបស់ខ្លួនកំពុងដោះស្រាយការគំរាមកំហែងដោយមីស៊ីល ហើយមានសំឡេងផ្ទុះនៅឌូបៃ ខណៈអ៊ីរ៉ាក់និយាយថា ទីតាំងបួន រួមទាំងទីស្នាក់ការកណ្តាល PMF នៅបាកដាដ ត្រូវបានវាយប្រហារ។ លោក Trump ព្រមានថា ហេដ្ឋារចនាសម្ព័ន្ធថាមពលរបស់អ៊ីរ៉ង់នឹងត្រូវបំផ្លាញ ប្រសិនបើអ៊ីរ៉ង់វាយប្រហារថាមពលក្នុងតំបន់ ហើយគាត់នឹងធ្វើសន្និសីទសារព័ត៌មាននៅម៉ោង 21:00 ភ្នំពេញយប់នេះ។",
    "មាសបិទនៅចុងសប្តាហ៍ តម្លៃចុងក្រោយប្រហែល $3,578 ហើយប្រេង Brent នៅ $90.33 រួចហើយ។ សង្គ្រាមកាន់តែធំនៅឈូងសមុទ្រធ្វើឱ្យតម្រូវការសុវត្ថិភាព និងតម្លៃប្រេងកើនឡើង ដែលជួយមាសមុនគេ ប៉ុន្តែប្រេងថ្លៃក៏ធ្វើឱ្យអតិផរណា និងការភ័យខ្លាចអំពីការដំឡើងអត្រាការប្រាក់កើនឡើងផងដែរ។ កម្រិតសំខាន់៖ ភាពធន់ $3,601 និងកម្រិតទ្រទ្រង់ $3,509។",
    "**មាសល្អ** [Call: NO TRADE] — តម្រូវការសុវត្ថិភាពល្អសម្រាប់មាស ប៉ុន្តែកុំជួញដូរតាមគម្លាតតម្លៃថ្ងៃចន្ទដោយមិនដឹងទិសដៅ។ រង់ចាំការបើកផ្សារ និងសន្និសីទរបស់លោក Trump យប់នេះ។ ព័ត៌មាននេះត្រូវបានរកឃើញក្នុងការត្រួតពិនិត្យរៀងរាល់ ១០ នាទី មិនមែនជាព័ត៌មានផ្ទាល់ភ្លាមៗទេ។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T10:17:34+07:00",
+  "kind": "breaking",
+  "event": "Trump: 50-50, maybe 70-30 chance Iran supreme leader Khamenei and IRGC chief killed; no negotiations, wants victory",
+  "time_label": "Sat 2 Jan · 10:17 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ Trump says Iran's leader may be dead and talks are off — longer war risk supports gold, but market is closed for the weekend.",
+  "body": [
+   "⚡ Trump told the NYT there is a “50-50, maybe 70-30” chance Supreme Leader Mojtaba Khamenei and IRGC chief Ahmad Vahidi were killed in a strike on their meeting; confirmation may take 24–48 hours and neither death is confirmed.",
+   "Trump also said he does not want more negotiations and wants “victory”, which raises the risk of a longer campaign and more Hormuz/oil disruption — that favours gold's safe-haven bid.",
+   "Gold is closed for the weekend near $3,578; first levels on reopen are $3,601 then $3,663 above, $3,509 below. Weekend gap risk is high, so no chasing.",
+   "**Gold good** [Call: NO TRADE]"
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ លោក Trump បានប្រាប់ NYT ថាមានឱកាស “50-50 ប្រហែល 70-30” ដែលមេដឹកនាំកំពូលអ៊ីរ៉ង់ Mojtaba Khamenei និងប្រមុខ IRGC Ahmad Vahidi ត្រូវបានសម្លាប់ក្នុងការវាយប្រហារលើកិច្ចប្រជុំរបស់ពួកគេ។ ការអះអាងអាចត្រូវការ 24–48 ម៉ោង ហើយមិនទាន់មានការបញ្ជាក់នៅឡើយ។",
+   "លោក Trump ក៏បាននិយាយថាលោកមិនចង់ចរចាទៀតទេ ហើយចង់បាន “ជ័យជម្នះ” ដែលបង្កើនហានិភ័យសង្គ្រាមយូរ និងការរំខានប្រេងនៅ Hormuz — នេះល្អសម្រាប់មាស។",
+   "មាសបិទនៅចុងសប្តាហ៍ជិត $3,578។ កម្រិតសំខាន់ពេលបើកវិញគឺ $3,601 និង $3,663 ខាងលើ និង $3,509 ខាងក្រោម។ ហានិភ័យលោតតម្លៃចុងសប្តាហ៍ខ្ពស់ ដូច្នេះកុំដេញតាមតម្លៃ។",
+   "**មាសល្អ** [Call: NO TRADE]"
   ]
  }
 ]

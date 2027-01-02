@@ -2,26 +2,6 @@
  {
   "ts": "2026-11-25T20:41:00+07:00",
   "kind": "post",
-  "event": "Prelim GDP q/q",
-  "impact": "high",
-  "time_label": "Wed 25 Nov · 20:30 Phnom Penh",
-  "call": "SELL",
-  "verdict": "Dollar good",
-  "headline": "Prelim GDP smashed forecasts — 4.3% vs 3.4% expected",
-  "body": [
-   "Actual 4.3% vs forecast 3.4% vs previous 3.4% — a big beat, revised up almost a full point from the advance estimate.",
-   "Stronger growth than expected gives the Fed even less reason to cut rates, so the dollar is favoured and gold is under pressure.",
-   "Gold slipped to about $3,497 in the first minutes after the print, just under the $3,500 level — that level is the one to watch now."
-  ],
-  "khmer": [
-   "GDP 4.3% ខ្ពស់ជាងការរំពឹង 3.4% ច្រើន។",
-   "សេដ្ឋកិច្ចអាមេរិកខ្លាំងជាងការគិត Fed មិនចាំបាច់កាត់បន្ថយអត្រាការប្រាក់ទេ ដុល្លារឹងមាំ មាសធ្លាក់។",
-   "មាសនៅប្រហែល $3,497 ក្រោម $3,500។ ដុល្លារល្អ [លក់]។"
-  ]
- },
- {
-  "ts": "2026-11-25T20:41:00+07:00",
-  "kind": "post",
   "event": "Prelim GDP Price Index q/q",
   "impact": "medium",
   "time_label": "Wed 25 Nov · 20:30 Phnom Penh",
@@ -1256,6 +1236,25 @@
   "khmer": [
    "🇰🇭 ⚡ អាជ្ញាធរការពារស៊ីវិលអារ៉ាប៊ីសាអូឌីតបានចេញការព្រមានគ្រោះថ្នាក់សម្រាប់តំបន់ Buqayq នៅខេត្តភាគខាងកើត ហើយ Abu Dhabi និយាយថា ជនជាតិនេប៉ាល់ម្នាក់របួសដោយបំណែកធ្លាក់ក្រោយការស្ទាក់ចាប់របស់ប្រព័ន្ធការពារអាកាស — ម៉ោង 13:57 ភ្នំពេញ។",
    "ការគំរាមកំហែងជិតតំបន់ថាមពលរបស់អារ៉ាប៊ីសាអូឌីត និងការស្ទាក់ចាប់បន្ថែមនៅឈូងសមុទ្រ បង្កើនហានិភ័យប្រេង និងតម្រូវការសុវត្ថិភាព ដែលល្អសម្រាប់មាស។ មាសបិទនៅជិត $3,578 កម្រិតធន់ពេលបើកវិញគឺ $3,601 និង $3,663 ខណៈ $3,509 ជាកម្រិតខាងក្រោម។",
+   "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ហានិភ័យលោតតម្លៃពេលបើកវិញខ្ពស់ កុំដេញតាមការកើនឡើងដំបូង។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T14:27:34+07:00",
+  "kind": "breaking",
+  "event": "Drone strike damages facility in Qatar; Iran claims strikes on US Fifth Fleet in Bahrain and Oman radar sites; Iraq closes airspace",
+  "time_label": "Sat 2 Jan · 14:27 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ War widens to Qatar and Bahrain — drone damage in Qatar and Iran's claim on the US Fifth Fleet favour gold, but the market is closed for the weekend.",
+  "body": [
+   "⚡ Qatar says a drone strike damaged a facility in the Wadi Aba Al Saleel Logistics Area with no casualties, and Iran claims a new wave hit US Fifth Fleet communications in Bahrain and radar sites in Oman, with no independent evidence of damage yet — 14:27 Phnom Penh.",
+   "Iraq has also closed its airspace for 24 hours. More Gulf states being hit raises oil and safe-haven risk, which favours gold. Gold last closed near $3,579, with $3,594 as near resistance on reopen and $3,509 below.",
+   "**Gold good** [Call: NO TRADE] — market closed for the weekend and reopen gap risk is high, so do not chase the first spike."
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ ប្រទេសកាតានិយាយថា ការវាយប្រហារដោយដ្រូនបានបំផ្លាញទីតាំងមួយក្នុងតំបន់ Wadi Aba Al Saleel ដោយគ្មានអ្នករបួស ហើយអ៊ីរ៉ង់អះអាងថា រលកថ្មីបានវាយប្រព័ន្ធទំនាក់ទំនងកងនាវាទី៥របស់អាមេរិកនៅ Bahrain និងទីតាំងរ៉ាដានៅ Oman ដោយមិនទាន់មានភស្តុតាងឯករាជ្យអំពីការខូចខាត — ម៉ោង 14:27 ភ្នំពេញ។",
+   "ប្រទេសអ៊ីរ៉ាក់ក៏បានបិទដែនអាកាសរយៈពេល 24 ម៉ោងដែរ។ ប្រទេសឈូងសមុទ្រកាន់តែច្រើនត្រូវបានវាយ បង្កើនហានិភ័យប្រេង និងតម្រូវការសុវត្ថិភាព ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតធន់ជិតពេលបើកវិញគឺ $3,594 ខណៈ $3,509 ជាកម្រិតខាងក្រោម។",
    "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ហានិភ័យលោតតម្លៃពេលបើកវិញខ្ពស់ កុំដេញតាមការកើនឡើងដំបូង។"
   ]
  }

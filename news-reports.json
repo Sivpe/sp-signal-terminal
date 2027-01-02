@@ -1,26 +1,5 @@
 [
  {
-  "ts": "2026-12-01T22:10:07+07:00",
-  "kind": "post",
-  "event": "JOLTS Job Openings",
-  "impact": "medium",
-  "time_label": "Tue 1 Dec · 22:00 Phnom Penh",
-  "call": "NO TRADE",
-  "verdict": "Dollar good",
-  "headline": "JOLTS Job Openings 7.74M vs 7.46M forecast — a clear beat, dollar-friendly",
-  "body": [
-   "Actual 7.74M vs forecast 7.46M vs previous 7.52M — a clear beat.",
-   "More job openings than expected means the labour market is still strong, which supports the dollar and leans against gold.",
-   "Gold is near $3,650, holding between $3,600 support and $3,700 resistance."
-  ],
-  "khmer": [
-   "ជាក់ស្តែង 7.74លាន ទល់នឹងព្យាករណ៍ 7.46លាន និង 7.52លាន លើកមុន — ខ្ពស់ជាងព្យាករណ៍ច្បាស់។",
-   "ការបើកការងារច្រើនជាងការរំពឹង មានន័យថាទីផ្សារការងារនៅតែខ្លាំង ដែលជួយដុល្លារ និងសង្កត់មាស។",
-   "មាសនៅប្រហែល $3,650 នៅចន្លោះគាំទ្រ $3,600 និងតស៊ូ $3,700។",
-   "ដុល្លារល្អ — NO TRADE"
-  ]
- },
- {
   "ts": "2026-12-03T21:54:19+07:00",
   "kind": "pre",
   "event": "ISM Services PMI",
@@ -1250,6 +1229,27 @@
    "🇰🇭 ⚡ ប្រធានកងឆ្មាំបដិវត្តន៍អ៊ីរ៉ង់ (IRGC) Ahmad Vahidi បាននិយាយតាមទូរស័ព្ទលើទូរទស្សន៍រដ្ឋអ៊ីរ៉ង់ បដិសេធរបាយការណ៍ថា គាត់ និងមេដឹកនាំកំពូល Mojtaba Khamenei ត្រូវបានសម្លាប់ — Sat 2 Jan · 20:07 ភ្នំពេញ។",
    "Vahidi ហៅរបាយការណ៍មរណភាពនោះថា ជាល្បិចសត្រូវដើម្បីបង្កភាពចលាចល និងព្រមានពីការសងសឹកចំពោះការវាយលើរោងចក្រចម្រាញ់ប្រេង និងហេដ្ឋារចនាសម្ព័ន្ធអ៊ីរ៉ង់ ខណៈវាសនារបស់ Khamenei នៅមិនទាន់ត្រូវបានបញ្ជាក់ដោយឯករាជ្យ។ កងកម្លាំងអាមេរិកក៏ត្រូវបានរាយការណ៍ថា បានស្ទាក់មីស៊ីលបាលីស្ទិកអ៊ីរ៉ង់មួយគ្រាប់ដែលសង្ស័យថាឆ្ពោះទៅកោះស៊ីបកាលពីយប់មិញ ប្រហែលសំដៅមូលដ្ឋាន RAF Akrotiri របស់អង់គ្លេស ដោយគ្មានការវាយត្រូវកត់ត្រាទេ។",
    "ថ្នាក់ដឹកនាំកំពូលអ៊ីរ៉ង់នៅនិយាយបាន និងគំរាមសងសឹកលើថាមពល ធ្វើឱ្យហានិភ័យសង្គ្រាម និងការផ្គត់ផ្គង់ប្រេងនៅខ្ពស់ ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតធន់ $3,594 និងកម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
+   "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T20:37:34+07:00",
+  "kind": "breaking",
+  "event": "Five US embassies hit across Middle East; Riyadh embassy struck three times",
+  "time_label": "Sat 2 Jan · 20:37 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ Five US embassies hit across the Middle East, Riyadh struck three times — gold good, no trade into the weekend reopen",
+  "body": [
+   "⚡ Five US embassies across the Middle East were hit on Saturday, diplomatic sources and officials said — Sat 2 Jan · 20:37 Phnom Penh.",
+   "Missions in Saudi Arabia, Qatar, Kuwait, Bahrain and Iraq were targeted, including a US consulate in eastern Saudi Arabia; the Riyadh embassy was struck three times by drones, with a limited fire reported and no casualties there.",
+   "Attacks on US missions in five countries widen the war and keep haven and oil-supply risk high, which favours gold. Gold last closed near $3,579, with $3,515 support to watch when futures reopen Sunday evening New York time.",
+   "**Gold good** [Call: NO TRADE] — markets are shut for the weekend and the reopen can spike; do not chase the first move."
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ ស្ថានទូតអាមេរិកចំនួនប្រាំនៅមជ្ឈិមបូព៌ាត្រូវរងការវាយប្រហារកាលពីថ្ងៃសៅរ៍ តាមប្រភពការទូត និងមន្ត្រី — Sat 2 Jan · 20:37 ភ្នំពេញ។",
+   "បេសកកម្មនៅអារ៉ាប៊ីសាអូឌីត កាតា គុយវ៉ែត បារ៉ែន និងអ៊ីរ៉ាក់ត្រូវរងគោលដៅ រួមទាំងស្ថានកុងស៊ុលអាមេរិកនៅភាគខាងកើតអារ៉ាប៊ីសាអូឌីត ស្ថានទូតនៅ Riyadh ត្រូវដ្រូនវាយបីដង មានភ្លើងឆេះតិចតួច និងគ្មានអ្នកស្លាប់នៅទីនោះ។",
+   "ការវាយប្រហារលើបេសកកម្មអាមេរិកនៅប្រទេសប្រាំ ពង្រីកសង្គ្រាម និងរក្សាហានិភ័យទ្រព្យសុវត្ថិភាព និងការផ្គត់ផ្គង់ប្រេងឱ្យខ្ពស់ ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
    "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
   ]
  }

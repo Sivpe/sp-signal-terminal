@@ -2,26 +2,6 @@
  {
   "ts": "2026-11-25T20:18:00+07:00",
   "kind": "pre",
-  "event": "Prelim GDP q/q",
-  "impact": "high",
-  "time_label": "Wed 25 Nov · 20:30 Phnom Penh",
-  "call": "NO TRADE",
-  "verdict": "No clear winner",
-  "headline": "Prelim GDP due at 20:30 — forecast 3.4%, in line with previous; gold near $3,525 above $3,500 support.",
-  "body": [
-   "Forecast 3.4% vs previous 3.4%.",
-   "Stronger growth than 3.4% would support the dollar and pressure gold; a weaker print would help gold.",
-   "Gold is at about $3,525, with the key level $3,500–3,515 support below."
-  ],
-  "khmer": [
-   "ព្យាករណ៍ 3.4% ទល់នឹងមុន 3.4%។",
-   "បើកំណើនខ្លាំងជាង 3.4% ប្រាក់ដុល្លារនឹងឡើង ហើយមាសនឹងធ្លាក់។ បើខ្សោយជាង មាសនឹងឡើង។",
-   "មាសនៅប្រហែល $3,525 កម្រិតគាំទ្រសំខាន់ $3,500–3,515។"
-  ]
- },
- {
-  "ts": "2026-11-25T20:18:00+07:00",
-  "kind": "pre",
   "event": "Prelim GDP Price Index q/q",
   "impact": "medium",
   "time_label": "Wed 25 Nov · 20:30 Phnom Penh",
@@ -1261,6 +1241,25 @@
    "⚡ អ៊ីរ៉ង់បញ្ជាក់ថា លោក Saeed Jalili ត្រូវបានសម្លាប់ លោក Ali Bagheri Kani ក៏ត្រូវបានរាយការណ៍ថាស្លាប់ ហើយប្រធានសភា Ghalibaf សន្យាសងសឹក — ម៉ោង 11:07 ភ្នំពេញ។",
    "នេះបង្ហាញថាសង្គ្រាមអាចយូរ និងធំជាងមុន ដែលល្អសម្រាប់មាស និងប្រេង។ មាសបិទនៅជិត $3,576–$3,589; កម្រិត $3,600–$3,610 ជាកម្រិតធន់ដំបូងនៅថ្ងៃចន្ទ។",
    "សេចក្តីសន្និដ្ឋាន៖ មាសល្អ [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ហានិភ័យបើកថ្ងៃចន្ទខ្ពស់ កុំដេញតាមការកើនឡើងដំបូង។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T12:37:34+07:00",
+  "kind": "breaking",
+  "event": "IRGC bans oil tankers from Gulf and Gulf of Oman terminals from 20:30 Phnom Penh; defying terminals are legitimate targets",
+  "time_label": "Sat 2 Jan · 12:37 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ Iran bans oil tankers from Gulf terminals and threatens defying ports — oil-shock risk favours gold, but the market is closed for the weekend.",
+  "body": [
+   "⚡ Iran's Revolutionary Guards say oil tankers are banned from docking at Gulf and Gulf of Oman terminals from 17:00 Tehran time (20:30 Phnom Penh) today, and any terminal defying the order will be a legitimate target — 12:37 Phnom Penh.",
+   "This is a direct threat to Gulf oil exports, so safe-haven demand favours gold; US crude was already reported up nearly 8% in weekend trading. Gold closed near $3,578–$3,589, with $3,600–$3,610 first resistance on reopen.",
+   "**Gold good** [Call: NO TRADE] — market closed for the weekend and Monday gap risk is high, so do not chase the first spike."
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ ឆ្មាំបដិវត្តន៍អ៊ីរ៉ង់និយាយថា នាវាដឹកប្រេងត្រូវបានហាមមិនឱ្យចូលចតនៅកំពង់ផែឈូងសមុទ្រ Persian និងឈូងសមុទ្រ Oman ចាប់ពីម៉ោង 17:00 ម៉ោង Tehran (20:30 ភ្នំពេញ) ថ្ងៃនេះ ហើយកំពង់ផែណាដែលមិនគោរព នឹងក្លាយជាគោលដៅវាយប្រហារ — ម៉ោង 12:37 ភ្នំពេញ។",
+   "នេះជាគ្រោះថ្នាក់ផ្ទាល់ដល់ការនាំចេញប្រេង ដែលល្អសម្រាប់មាស។ ប្រេងអាមេរិកត្រូវបានរាយការណ៍ថាកើនឡើងជិត 8% ក្នុងការជួញដូរចុងសប្តាហ៍។ មាសបិទនៅជិត $3,578–$3,589 ហើយកម្រិត $3,600–$3,610 ជាកម្រិតធន់ដំបូងពេលបើកវិញ។",
+   "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ហានិភ័យបើកថ្ងៃចន្ទខ្ពស់ កុំដេញតាមការកើនឡើងដំបូង។"
   ]
  }
 ]

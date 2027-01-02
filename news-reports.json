@@ -2,23 +2,6 @@
  {
   "ts": "2026-11-23T22:00:30+07:00",
   "kind": "post",
-  "event": "US Flash Manufacturing PMI",
-  "impact": "medium",
-  "time_label": "Mon 23 Nov · 21:45 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "Manufacturing PMI 54.5 — exactly in line with forecast, no new impulse for gold",
-  "body": [
-   "Actual 54.5 vs forecast 54.5 vs previous 54.9 — in line. Still firmly above 50 (expansion), just a touch slower than October.",
-   "No surprise means no fresh dollar or yields impulse from this print; markets will look past it to Wednesday's PCE.",
-   "Gold holding around $3,670-$3,690, up ~3% today after last week's ~9% crash to ~$3,503. No clear PMI-driven gold move reported yet.",
-   "Call: NO TRADE — an in-line print gives no edge; the bigger catalyst is Wednesday's PCE (a 25bp December hike is ~94% priced in).",
-   "Levels to watch: resistance $3,685-$3,690 (today's high), then $3,700; support $3,625, then $3,585-$3,568.",
-   "Caution: first minutes after a print are spike territory — no manual scalps into the release."
-  ]
- },
- {
-  "ts": "2026-11-23T22:00:30+07:00",
-  "kind": "post",
   "event": "US Flash Services PMI",
   "impact": "medium",
   "time_label": "Mon 23 Nov · 21:45 Phnom Penh",
@@ -1260,6 +1243,25 @@
    "គ្មានលេខទេ ព្រោះជាកំណត់ហេតុប្រជុំ។ មន្ត្រីស្ទើរតែទាំងអស់ឃើញថា ការដំឡើងអត្រាការប្រាក់បន្ថែមទំនងជាកើតឡើង ហើយភាគច្រើននិយាយថា ការទម្លាក់អតិផរណាបានឈប់រីកចម្រើន។",
    "នេះជាសម្លេងរឹងមាំ ដែលល្អសម្រាប់ដុល្លារជាងមាស ប៉ុន្តែទីផ្សារបានដាក់តម្លៃប្រហែល 85% រួចហើយសម្រាប់ការដំឡើងអត្រានៅខែមករា។ មាសនៅជិត $3,525 មុនពេលចេញព័ត៌មាន ហើយ $3,500 ជាកម្រិតទ្រទ្រង់សំខាន់ដែលត្រូវមើល។",
    "**ដុល្លារល្អ** [Call: NO TRADE] — សម្លេងរឹងមាំ ប៉ុន្តែកុំលក់នៅជិតកម្រិតទ្រទ្រង់ $3,500 ក្នុងការជួញដូរចុងឆ្នាំដែលមានសន្ទនីយភាពទាប។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T07:18:46+07:00",
+  "kind": "breaking",
+  "event": "US and Israel resume major strikes on Iran; Iran fires missiles at Israel",
+  "time_label": "Sat 02 Jan · 07:18 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ US–Israel strikes on Iran resume and Iran fires missiles at Israel — safe-haven bid likely, but gold is closed for the weekend and Monday gap risk is high.",
+  "body": [
+   "⚡ Breaking — Sat 2 Jan, Phnom Penh morning: President Trump announced the US struck Iran with missiles, aircraft and drones, in a joint operation with Israel. Iran has since fired missiles toward Israel, and the IDF says its defences are intercepting them.",
+   "Gold is closed for the weekend, last near $3,578. Safe-haven buying should support gold at Monday's open, but dearer oil would lift inflation and rate-hike expectations the other way. Key levels: $3,601 resistance, $3,509 support.",
+   "**Gold good** [Call: NO TRADE] — haven demand favours gold first, but do not trade the Monday gap blind; wait for the open and the first move to settle. Caught on this 10-minute check, not a live wire."
+  ],
+  "khmer": [
+   "⚡ ព័ត៌មានបន្ទាន់ — ព្រឹកថ្ងៃសៅរ៍ ទី២ ខែមករា ម៉ោងភ្នំពេញ៖ លោកប្រធានាធិបតី Trump ប្រកាសថា អាមេរិកបានវាយប្រហារអ៊ីរ៉ង់ដោយមីស៊ីល យន្តហោះ និងដ្រូន ក្នុងប្រតិបត្តិការរួមជាមួយអ៊ីស្រាអែល។ បន្ទាប់មក អ៊ីរ៉ង់បានបាញ់មីស៊ីលទៅអ៊ីស្រាអែល ហើយកងទ័ពអ៊ីស្រាអែលនិយាយថា ប្រព័ន្ធការពាររបស់ខ្លួនកំពុងស្ទាក់ចាប់មីស៊ីលទាំងនោះ។",
+   "មាសបិទនៅចុងសប្តាហ៍ តម្លៃចុងក្រោយប្រហែល $3,578។ ការទិញដើម្បីសុវត្ថិភាពគួរតែជួយមាសនៅពេលបើកផ្សារថ្ងៃចន្ទ ប៉ុន្តែប្រេងថ្លៃជាងមុនអាចធ្វើឱ្យអតិផរណា និងការរំពឹងទុកអំពីការដំឡើងអត្រាការប្រាក់កើនឡើង ដែលមានឥទ្ធិពលផ្ទុយ។ កម្រិតសំខាន់៖ ភាពធន់ $3,601 និងកម្រិតទ្រទ្រង់ $3,509។",
+   "**មាសល្អ** [Call: NO TRADE] — តម្រូវការសុវត្ថិភាពល្អសម្រាប់មាសមុនគេ ប៉ុន្តែកុំជួញដូរតាមគម្លាតតម្លៃថ្ងៃចន្ទដោយមិនដឹងទិសដៅ។ រង់ចាំការបើកផ្សារ និងចលនាដំបូងឱ្យស្ងប់សិន។ ព័ត៌មាននេះត្រូវបានរកឃើញក្នុងការត្រួតពិនិត្យរៀងរាល់ ១០ នាទី មិនមែនជាព័ត៌មានផ្ទាល់ភ្លាមៗទេ។"
   ]
  }
 ]

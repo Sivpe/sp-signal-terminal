@@ -2,26 +2,6 @@
  {
   "ts": "2026-11-25T20:18:00+07:00",
   "kind": "pre",
-  "event": "Prelim GDP Price Index q/q",
-  "impact": "medium",
-  "time_label": "Wed 25 Nov · 20:30 Phnom Penh",
-  "call": "NO TRADE",
-  "verdict": "No clear winner",
-  "headline": "GDP Price Index due at 20:30 — forecast 2.3%, in line with previous; gold near $3,525 above $3,500 support.",
-  "body": [
-   "Forecast 2.3% vs previous 2.3%.",
-   "Hotter than 2.3% would back the dollar and pressure gold; cooler would help gold.",
-   "Gold is at about $3,525, with the key level $3,500–3,515 support below."
-  ],
-  "khmer": [
-   "ព្យាករណ៍ 2.3% ទល់នឹងមុន 2.3%។",
-   "បើខ្ពស់ជាង 2.3% ប្រាក់ដុល្លារនឹងឡើង ហើយមាសនឹងធ្លាក់។ បើទាបជាង មាសនឹងឡើង។",
-   "មាសនៅប្រហែល $3,525 កម្រិតគាំទ្រសំខាន់ $3,500–3,515។"
-  ]
- },
- {
-  "ts": "2026-11-25T20:18:00+07:00",
-  "kind": "pre",
   "event": "Unemployment Claims",
   "impact": "medium",
   "time_label": "Wed 25 Nov · 20:30 Phnom Penh",
@@ -1260,6 +1240,25 @@
    "🇰🇭 ⚡ ឆ្មាំបដិវត្តន៍អ៊ីរ៉ង់និយាយថា នាវាដឹកប្រេងត្រូវបានហាមមិនឱ្យចូលចតនៅកំពង់ផែឈូងសមុទ្រ Persian និងឈូងសមុទ្រ Oman ចាប់ពីម៉ោង 17:00 ម៉ោង Tehran (20:30 ភ្នំពេញ) ថ្ងៃនេះ ហើយកំពង់ផែណាដែលមិនគោរព នឹងក្លាយជាគោលដៅវាយប្រហារ — ម៉ោង 12:37 ភ្នំពេញ។",
    "នេះជាគ្រោះថ្នាក់ផ្ទាល់ដល់ការនាំចេញប្រេង ដែលល្អសម្រាប់មាស។ ប្រេងអាមេរិកត្រូវបានរាយការណ៍ថាកើនឡើងជិត 8% ក្នុងការជួញដូរចុងសប្តាហ៍។ មាសបិទនៅជិត $3,578–$3,589 ហើយកម្រិត $3,600–$3,610 ជាកម្រិតធន់ដំបូងពេលបើកវិញ។",
    "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ហានិភ័យបើកថ្ងៃចន្ទខ្ពស់ កុំដេញតាមការកើនឡើងដំបូង។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T13:37:34+07:00",
+  "kind": "breaking",
+  "event": "Explosions near Erbil airport; drone engaged near US Embassy in Baghdad Green Zone",
+  "time_label": "Sat 2 Jan · 13:37 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ War reaches US-linked sites in Iraq — explosions near Erbil airport and a drone engaged near the US Embassy in Baghdad favour gold, but the market is closed for the weekend.",
+  "body": [
+   "⚡ AFP correspondents heard two explosions near Erbil airport in Iraqi Kurdistan, with thick smoke rising; separately, Iraqi air defences engaged a drone near the US Embassy in Baghdad, with reports of smoke in the Green Zone — 13:37 Phnom Penh.",
+   "Attacks reaching US-linked sites in Iraq widen the war further and raise safe-haven demand, which favours gold. Gold closed near $3,578, with $3,601 then $3,663 as resistance on reopen and $3,509 below.",
+   "**Gold good** [Call: NO TRADE] — market closed for the weekend and reopen gap risk is high, so do not chase the first spike."
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ អ្នកយកព័ត៌មាន AFP បានឮការផ្ទុះពីរលើកនៅជិតអាកាសយានដ្ឋាន Erbil ក្នុងតំបន់ Kurdistan ប្រទេសអ៊ីរ៉ាក់ ហើយមានផ្សែងក្រាស់កើនឡើង។ ដោយឡែក ប្រព័ន្ធការពារអាកាសអ៊ីរ៉ាក់បានបាញ់ទប់ដ្រូនមួយនៅជិតស្ថានទូតអាមេរិកក្នុងទីក្រុង Baghdad ហើយមានរបាយការណ៍អំពីផ្សែងក្នុងតំបន់ Green Zone — ម៉ោង 13:37 ភ្នំពេញ។",
+   "ការវាយប្រហារដែលឈានដល់ទីតាំងពាក់ព័ន្ធនឹងអាមេរិកក្នុងប្រទេសអ៊ីរ៉ាក់ ធ្វើឱ្យសង្គ្រាមរីកធំជាងមុន និងបង្កើនតម្រូវការសុវត្ថិភាព ដែលល្អសម្រាប់មាស។ មាសបិទនៅជិត $3,578 ហើយកម្រិតធន់ពេលបើកវិញគឺ $3,601 និង $3,663 ខណៈ $3,509 ជាកម្រិតខាងក្រោម។",
+   "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ហានិភ័យលោតតម្លៃពេលបើកវិញខ្ពស់ កុំដេញតាមការកើនឡើងដំបូង។"
   ]
  }
 ]

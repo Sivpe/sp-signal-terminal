@@ -1,27 +1,5 @@
 [
  {
-  "ts": "2026-12-03T21:54:19+07:00",
-  "kind": "pre",
-  "event": "ISM Services PMI",
-  "impact": "medium",
-  "time_label": "Thu 3 Dec · 22:00 Phnom Penh",
-  "call": "NO TRADE",
-  "verdict": "No clear winner",
-  "headline": "ISM Services PMI due 22:00 Phnom Penh — forecast 54.6 vs previous 54.5; in-line print expected to leave gold little changed.",
-  "body": [
-   "Forecast 54.6 vs previous 54.5.",
-   "A beat above 54.6 usually firms the dollar and presses gold; a miss below it supports gold.",
-   "Gold is around $3,750, up strongly today after Wednesday's dip to $3,571. Key level: $3,720 — holding above it keeps the recovery alive.",
-   "An in-line print near 54.6 should leave gold little changed."
-  ],
-  "khmer": [
-   "ការព្យាករណ៍ 54.6 ទល់នឹង 54.5 មុន។",
-   "បើលទ្ធផលខ្ពស់ជាងការព្យាករណ៍ ដុល្លារអាមេរិកជាធម្មតាឡើង ហើយមាសអាចធ្លាក់។ បើទាបជាង មាសអាចឡើង។",
-   "មាសនៅប្រហែល $3,750 ឡើងខ្លាំងថ្ងៃនេះ បន្ទាប់ពីធ្លាក់ដល់ $3,571 កាលពីថ្ងៃពុធ។ កម្រិតសំខាន់៖ $3,720។",
-   "បើលទ្ធផលតាមការព្យាករណ៍ មាសប្រហែលមិនប្រែប្រួលច្រើនទេ។"
-  ]
- },
- {
   "ts": "2026-12-03T22:13:00+07:00",
   "kind": "post",
   "event": "ISM Services PMI",
@@ -1250,6 +1228,27 @@
    "🇰🇭 ⚡ ស្ថានទូតអាមេរិកចំនួនប្រាំនៅមជ្ឈិមបូព៌ាត្រូវរងការវាយប្រហារកាលពីថ្ងៃសៅរ៍ តាមប្រភពការទូត និងមន្ត្រី — Sat 2 Jan · 20:37 ភ្នំពេញ។",
    "បេសកកម្មនៅអារ៉ាប៊ីសាអូឌីត កាតា គុយវ៉ែត បារ៉ែន និងអ៊ីរ៉ាក់ត្រូវរងគោលដៅ រួមទាំងស្ថានកុងស៊ុលអាមេរិកនៅភាគខាងកើតអារ៉ាប៊ីសាអូឌីត ស្ថានទូតនៅ Riyadh ត្រូវដ្រូនវាយបីដង មានភ្លើងឆេះតិចតួច និងគ្មានអ្នកស្លាប់នៅទីនោះ។",
    "ការវាយប្រហារលើបេសកកម្មអាមេរិកនៅប្រទេសប្រាំ ពង្រីកសង្គ្រាម និងរក្សាហានិភ័យទ្រព្យសុវត្ថិភាព និងការផ្គត់ផ្គង់ប្រេងឱ្យខ្ពស់ ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
+   "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T20:48:58+07:00",
+  "kind": "breaking",
+  "event": "Iran confirms IRGC general Majid Ebnelreza killed; Kuwait says 3 killed in Iranian attacks",
+  "time_label": "Sat 2 Jan · 20:48 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ Iran confirms IRGC general Ebnelreza killed; Kuwait says 3 killed — gold good, no trade into the weekend reopen",
+  "body": [
+   "⚡ Iran state TV says Revolutionary Guards general Majid Ebnelreza, a former acting defence minister, was killed with his wife in US-Israeli strikes — Sat 2 Jan · 20:48 Phnom Penh.",
+   "Kuwait's defence ministry also says falling debris from intercepted Iranian missiles and drones killed three Egyptian nationals and injured three others, with vital and civilian facilities targeted.",
+   "More senior deaths and Gulf casualties keep the war widening and haven and oil-supply risk high, which favours gold. Gold last closed near $3,579, with $3,515 support to watch when futures reopen Sunday evening New York time.",
+   "**Gold good** [Call: NO TRADE] — markets are shut for the weekend and the reopen can spike; do not chase the first move."
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ ទូរទស្សន៍រដ្ឋអ៊ីរ៉ង់និយាយថា ឧត្តមសេនីយ៍ IRGC Majid Ebnelreza អតីតរដ្ឋមន្ត្រីការពារជាតិស្តីទី ត្រូវបានសម្លាប់ជាមួយប្រពន្ធរបស់គាត់ក្នុងការវាយប្រហារអាមេរិក-អ៊ីស្រាអែល — Sat 2 Jan · 20:48 ភ្នំពេញ។",
+   "ក្រសួងការពារជាតិគុយវ៉ែតក៏និយាយថា កម្ទេចពីមីស៊ីល និងដ្រូនអ៊ីរ៉ង់ដែលត្រូវស្ទាក់ បានសម្លាប់ជនជាតិអេហ្ស៊ីបបីនាក់ និងរបួសបីនាក់ទៀត ដោយទីតាំងសំខាន់ និងស៊ីវិលត្រូវរងគោលដៅ។",
+   "ការស្លាប់របស់មន្ត្រីជាន់ខ្ពស់បន្ថែម និងអ្នកស្លាប់នៅឈូងសមុទ្រ ធ្វើឱ្យសង្គ្រាមកាន់តែរីកធំ និងហានិភ័យទ្រព្យសុវត្ថិភាព និងប្រេងនៅខ្ពស់ ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
    "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
   ]
  }

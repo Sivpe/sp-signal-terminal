@@ -2,27 +2,6 @@
  {
   "ts": "2026-12-01T22:10:07+07:00",
   "kind": "post",
-  "event": "ISM Manufacturing PMI",
-  "impact": "medium",
-  "time_label": "Tue 1 Dec · 22:00 Phnom Penh",
-  "call": "NO TRADE",
-  "verdict": "No clear winner",
-  "headline": "ISM Manufacturing PMI 55.4 vs 55.0 forecast — slight beat, almost in line",
-  "body": [
-   "Actual 55.4 vs forecast 55.0 vs previous 55.5 — slight beat, almost in line.",
-   "Factories kept growing for the 11th month in a row, and new orders rose to 56.9.",
-   "Gold is near $3,650, with $3,700 resistance above and $3,600 support below."
-  ],
-  "khmer": [
-   "ជាក់ស្តែង 55.4 ទល់នឹងព្យាករណ៍ 55.0 និង 55.5 លើកមុន — ខ្ពស់ជាងព្យាករណ៍បន្តិច ស្ទើរតែដូចគ្នា។",
-   "រោងចក្របន្តរីកចម្រើន 11 ខែជាប់គ្នា ហើយការបញ្ជាទិញថ្មីឡើងដល់ 56.9។",
-   "មាសនៅប្រហែល $3,650 មានតស៊ូ $3,700 ខាងលើ និងគាំទ្រ $3,600 ខាងក្រោម។",
-   "មិនច្បាស់អ្នកឈ្នះ — NO TRADE"
-  ]
- },
- {
-  "ts": "2026-12-01T22:10:07+07:00",
-  "kind": "post",
   "event": "JOLTS Job Openings",
   "impact": "medium",
   "time_label": "Tue 1 Dec · 22:00 Phnom Penh",
@@ -1250,6 +1229,27 @@
    "🇰🇭 ⚡ អ៊ីរ៉ង់បានចេញសេចក្តីថ្លែងការណ៍ដែលហាក់បញ្ជាក់ថា មេដឹកនាំកំពូល Mojtaba Khamenei នៅមានជីវិត — Sat 2 Jan · 19:37 ភ្នំពេញ។",
    "ប្រធានសេនាធិការកងទ័ពអ៊ីរ៉ង់និយាយថា ការវាយប្រហារលើគោលដៅអាមេរិក និងអ៊ីស្រាអែលនៅបន្តក្រោម «ការណែនាំ និងបញ្ជាដោយប្រុងប្រយ័ត្ន» របស់ Khamenei បន្ទាប់ពីរបាយការណ៍មុនថា គាត់អាចត្រូវបានសម្លាប់។ កន្លែងប្រេងអ៊ីរ៉ង់បន្ថែមទៀតក៏ត្រូវបានរាយការណ៍ថារងការវាយប្រហារ នៅ Abadan និង Mahshahr។",
    "មេដឹកនាំកំពូលនៅរស់ ហើយនៅដឹកនាំសង្គ្រាម ធ្វើឱ្យឱកាសបញ្ចប់សង្គ្រាមឆាប់ថយចុះ និងរក្សាហានិភ័យទ្រព្យសុវត្ថិភាព និងការផ្គត់ផ្គង់ប្រេងឱ្យខ្ពស់ ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតធន់ $3,594 និងកម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
+   "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T20:07:34+07:00",
+  "kind": "breaking",
+  "event": "IRGC chief Vahidi speaks on state TV, denies he and Khamenei were killed",
+  "time_label": "Sat 2 Jan · 20:07 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ IRGC chief Ahmad Vahidi speaks on Iranian state TV and denies he and Khamenei were killed — gold good, no trade into the weekend reopen",
+  "body": [
+   "⚡ IRGC chief Ahmad Vahidi has spoken by phone on Iranian state TV, denying reports he and Supreme Leader Mojtaba Khamenei were killed — Sat 2 Jan · 20:07 Phnom Penh.",
+   "Vahidi called the death reports an enemy ploy to stir unrest and warned of retaliation for strikes on Iranian refineries and infrastructure; Khamenei's fate is still not independently confirmed. US forces also reportedly intercepted a suspected Iranian ballistic missile heading toward Cyprus overnight, possibly aimed at Britain's RAF Akrotiri base, with no strike recorded.",
+   "Iran's top command still speaking and threatening energy retaliation keeps war and oil-supply risk high, which favours gold. Gold last closed near $3,579, with $3,594 resistance and $3,515 support to watch when futures reopen Sunday evening New York time.",
+   "**Gold good** [Call: NO TRADE] — markets are shut for the weekend and the reopen can spike; do not chase the first move."
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ ប្រធានកងឆ្មាំបដិវត្តន៍អ៊ីរ៉ង់ (IRGC) Ahmad Vahidi បាននិយាយតាមទូរស័ព្ទលើទូរទស្សន៍រដ្ឋអ៊ីរ៉ង់ បដិសេធរបាយការណ៍ថា គាត់ និងមេដឹកនាំកំពូល Mojtaba Khamenei ត្រូវបានសម្លាប់ — Sat 2 Jan · 20:07 ភ្នំពេញ។",
+   "Vahidi ហៅរបាយការណ៍មរណភាពនោះថា ជាល្បិចសត្រូវដើម្បីបង្កភាពចលាចល និងព្រមានពីការសងសឹកចំពោះការវាយលើរោងចក្រចម្រាញ់ប្រេង និងហេដ្ឋារចនាសម្ព័ន្ធអ៊ីរ៉ង់ ខណៈវាសនារបស់ Khamenei នៅមិនទាន់ត្រូវបានបញ្ជាក់ដោយឯករាជ្យ។ កងកម្លាំងអាមេរិកក៏ត្រូវបានរាយការណ៍ថា បានស្ទាក់មីស៊ីលបាលីស្ទិកអ៊ីរ៉ង់មួយគ្រាប់ដែលសង្ស័យថាឆ្ពោះទៅកោះស៊ីបកាលពីយប់មិញ ប្រហែលសំដៅមូលដ្ឋាន RAF Akrotiri របស់អង់គ្លេស ដោយគ្មានការវាយត្រូវកត់ត្រាទេ។",
+   "ថ្នាក់ដឹកនាំកំពូលអ៊ីរ៉ង់នៅនិយាយបាន និងគំរាមសងសឹកលើថាមពល ធ្វើឱ្យហានិភ័យសង្គ្រាម និងការផ្គត់ផ្គង់ប្រេងនៅខ្ពស់ ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតធន់ $3,594 និងកម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
    "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
   ]
  }

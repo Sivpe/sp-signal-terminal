@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-11-24T22:08:00+07:00",
-  "kind": "post",
-  "event": "CB Consumer Confidence",
-  "impact": "medium",
-  "time_label": "Tue 24 Nov · 22:00 Phnom Penh",
-  "call": "NO TRADE",
-  "headline": "Actual 103.3 vs forecast 92.4 vs previous 91.9 — big beat, dollar good.",
-  "body": [
-   "US consumers are far more confident than expected, which supports the dollar and pressures gold.",
-   "Gold slipped to about $3,612 after trading near $3,631 before the release.",
-   "The level to watch is $3,593 support — if it breaks, $3,502 is next."
-  ],
-  "verdict": "Dollar good",
-  "khmer": [
-   "ជាក់ស្តែង 103.3 ធៀបនឹងព្យាករ 92.4 និងមុន 91.9 — ខ្ពស់ជាងការរំពឹងទុកច្រើន។",
-   "អ្នកប្រើប្រាស់អាមេរិកមានទំនុកចិត្តខ្លាំង ដែលជួយដុល្លារ និងដាក់សម្ពាធលើមាស។ មាសធ្លាក់មកប្រហែល $3,612 បន្ទាប់ពីនៅជិត $3,631 មុនចេញលទ្ធផល។ កម្រិតសំខាន់គឺ $3,593 — បើបែក នឹងទៅ $3,502។",
-   "ល្អសម្រាប់ដុល្លារ [មិនទិញ មិនលក់]។"
-  ]
- },
- {
   "ts": "2026-11-25T20:18:00+07:00",
   "kind": "pre",
   "event": "Core PCE Price Index m/m",
@@ -1260,6 +1240,27 @@
    "🇰🇭 ⚡ លោក Trump បានប្រាប់ NYT ថាមានឱកាស “50-50 ប្រហែល 70-30” ដែលមេដឹកនាំកំពូលអ៊ីរ៉ង់ Mojtaba Khamenei និងប្រមុខ IRGC Ahmad Vahidi ត្រូវបានសម្លាប់ក្នុងការវាយប្រហារលើកិច្ចប្រជុំរបស់ពួកគេ។ ការអះអាងអាចត្រូវការ 24–48 ម៉ោង ហើយមិនទាន់មានការបញ្ជាក់នៅឡើយ។",
    "លោក Trump ក៏បាននិយាយថាលោកមិនចង់ចរចាទៀតទេ ហើយចង់បាន “ជ័យជម្នះ” ដែលបង្កើនហានិភ័យសង្គ្រាមយូរ និងការរំខានប្រេងនៅ Hormuz — នេះល្អសម្រាប់មាស។",
    "មាសបិទនៅចុងសប្តាហ៍ជិត $3,578។ កម្រិតសំខាន់ពេលបើកវិញគឺ $3,601 និង $3,663 ខាងលើ និង $3,509 ខាងក្រោម។ ហានិភ័យលោតតម្លៃចុងសប្តាហ៍ខ្ពស់ ដូច្នេះកុំដេញតាមតម្លៃ។",
+   "**មាសល្អ** [Call: NO TRADE]"
+  ]
+ },
+ {
+  "ts": "2027-01-02T10:27:34+07:00",
+  "kind": "breaking",
+  "event": "Iran says Fordow nuclear facility attacked by US-Israel; new Iranian missile fire at central Israel",
+  "time_label": "Sat 2 Jan · 10:27 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ Iran says Fordow nuclear site was attacked and new missiles are headed to central Israel — escalation favours gold, but the market is closed for the weekend.",
+  "body": [
+   "⚡ Iran's Atomic Energy Organization says the Fordow nuclear facility was attacked by the US and Israel, with no risk of radiation contamination reported nearby; damage is not yet detailed.",
+   "The IDF also identified further Iranian missile fire at central Israel. Striking a nuclear site and continued retaliation raise safe-haven and oil risk, which favours gold.",
+   "Gold is closed for the weekend near $3,578; key levels on reopen are $3,601 then $3,663 above and $3,509 below. Weekend gap risk is high, so do not chase the open blind.",
+   "**Gold good** [Call: NO TRADE]"
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ អង្គការថាមពលអាតូមិករបស់អ៊ីរ៉ង់និយាយថា រោងចក្រនុយក្លេអ៊ែរ Fordow ត្រូវបានអាមេរិក និងអ៊ីស្រាអែលវាយប្រហារ ហើយមិនមានហានិភ័យនៃការចម្លងវិទ្យុសកម្មនៅក្បែរនោះទេ។ ការខូចខាតមិនទាន់ដឹងច្បាស់នៅឡើយ។",
+   "យោធាអ៊ីស្រាអែលក៏បានឃើញមីស៊ីលថ្មីរបស់អ៊ីរ៉ង់ឆ្ពោះទៅកណ្តាលប្រទេសអ៊ីស្រាអែលផងដែរ។ ការវាយប្រហារលើទីតាំងនុយក្លេអ៊ែរ និងការសងសឹកបន្ត បង្កើនហានិភ័យ និងតម្រូវការសុវត្ថិភាព ដែលល្អសម្រាប់មាស។",
+   "មាសបិទនៅចុងសប្តាហ៍ជិត $3,578។ កម្រិតសំខាន់ពេលបើកវិញគឺ $3,601 និង $3,663 ខាងលើ និង $3,509 ខាងក្រោម។ ហានិភ័យលោតតម្លៃចុងសប្តាហ៍ខ្ពស់ ដូច្នេះកុំដេញតាមតម្លៃពេលបើកផ្សារ។",
    "**មាសល្អ** [Call: NO TRADE]"
   ]
  }

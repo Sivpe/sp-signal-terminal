@@ -1,25 +1,5 @@
 [
  {
-  "ts": "2026-11-30T22:25:02+07:00",
-  "kind": "pre",
-  "event": "Dallas Fed Manufacturing Index",
-  "impact": "medium",
-  "time_label": "Mon 30 Nov · 22:30 Phnom Penh",
-  "call": "NO TRADE",
-  "verdict": "No clear winner",
-  "headline": "Dallas Fed Manufacturing Index in ~10 min — forecast 10.2 vs previous 13.4; gold near $3,610 on $3,610 support",
-  "body": [
-   "Forecast 10.2 vs previous 13.4.",
-   "A beat above 10.2 usually lifts the dollar and pressures gold; a miss, especially a negative print, does the opposite and favours gold. Only a big surprise either way would move gold much — this is a small regional survey.",
-   "Gold is near $3,610, sitting on $3,610 support after dropping from today's $3,697 high. Resistance $3,635–3,642."
-  ],
-  "khmer": [
-   "ព្យាករណ៍ 10.2 ទល់នឹង 13.4 លើកមុន។",
-   "លទ្ធផលខ្ពស់ជាង 10.2 ធ្វើឲ្យដុល្លារឡើង មាសចុះ។ លទ្ធផលទាបជាង ជាពិសេសបើអវិជ្ជមាន មាសឡើង។ នេះជាព្រឹត្តិការណ៍តូច — មានតែការភ្ញាក់ផ្អើលធំទើបមាសរំកិលខ្លាំង។",
-   "មាសនៅប្រហែល $3,610 នៅលើកម្រិតគាំទ្រ $3,610 បន្ទាប់ពីធ្លាក់ពី $3,697។ មិនច្បាស់ថាមួយណាល្អជាង [មិនទិញ មិនលក់]។"
-  ]
- },
- {
   "ts": "2026-11-30T22:38:00+07:00",
   "kind": "post",
   "event": "Dallas Fed Manufacturing Index",
@@ -1250,6 +1230,27 @@
    "⚡ អ៊ីរ៉ង់គំរាមវាយកំពង់ផែ ស្ថានីយប្រេង និងខ្សែកាបក្រោមសមុទ្រ; ដ្រូនធ្វើឱ្យខូចស្ថានទូតអាមេរិកនៅដូហា — Sat 2 Jan · 18:37 ភ្នំពេញ។",
    "មន្ត្រីជាន់ខ្ពស់អ៊ីរ៉ង់ប្រាប់ Reuters ថា ទេអេរ៉ង់អាចពង្រីកការវាយប្រហារទៅកំពង់ផែ ស្ថានីយប្រេង ខ្សែអ៊ីនធឺណិតក្រោមសមុទ្រ និងនាវា បើការវាយប្រហារអាមេរិក-អ៊ីស្រាអែលបន្ត។ កាតាថា ដ្រូនធ្វើឱ្យខូចស្ថានទូតអាមេរិកនៅដូហា តែគ្មានអ្នករបួស; ទូរទស្សន៍រដ្ឋអ៊ីរ៉ង់ក៏ថារោងចក្រចម្រាញ់ប្រេង Abadan ត្រូវបានវាយ តែការខូចខាតមិនទាន់ច្បាស់។",
    "ហានិភ័យថាមពល និងការដឹកជញ្ជូនកំពុងកើន ដែលល្អសម្រាប់មាសជាទ្រព្យសុវត្ថិភាព។ មាសបិទចុងក្រោយជិត $3,579 កម្រិតធន់ $3,594 និងកម្រិតទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
+   "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
+  ]
+ },
+ {
+  "ts": "2027-01-02T18:58:15+07:00",
+  "kind": "breaking",
+  "event": "Iran says 97 killed, 389 injured in US-Israeli strikes; Saudi confirms drones hit US Embassy in Riyadh",
+  "time_label": "Sat 2 Jan · 18:58 Phnom Penh",
+  "call": "NO TRADE",
+  "verdict": "Gold good",
+  "headline": "⚡ Iran death toll reaches 97 with 389 injured; Saudi confirms two drones hit the US Embassy in Riyadh with minor damage — gold good, no trade into the weekend reopen",
+  "body": [
+   "⚡ Iran's health ministry says US-Israeli strikes have killed 97 people and injured 389, a toll not independently verified — Sat 2 Jan · 18:58 Phnom Penh.",
+   "Saudi officials confirm two drones launched from Iran hit the US Embassy in Riyadh, causing a limited fire and minor damage, with no injuries or deaths reported.",
+   "The rising toll and attacks on US embassies keep escalation and oil-supply risk high, which favours gold as a haven. Gold last closed near $3,579, with $3,594 resistance and $3,515 support to watch when futures reopen Sunday evening New York time.",
+   "**Gold good** [Call: NO TRADE] — markets are shut for the weekend and the reopen can spike; do not chase the first move."
+  ],
+  "khmer": [
+   "🇰🇭 ⚡ ក្រសួងសុខាភិបាលអ៊ីរ៉ង់និយាយថា ការវាយប្រហារអាមេរិក-អ៊ីស្រាអែលបានសម្លាប់មនុស្ស 97 នាក់ និងរបួស 389 នាក់ តួលេខនេះមិនទាន់មានការផ្ទៀងផ្ទាត់ឯករាជ្យ — Sat 2 Jan · 18:58 ភ្នំពេញ។",
+   "មន្ត្រីសាអូឌីបញ្ជាក់ថា ដ្រូនពីរគ្រឿងពីអ៊ីរ៉ង់បានវាយស្ថានទូតអាមេរិកនៅរីយ៉ាដ បង្កភ្លើងតូច និងខូចខាតតិចតួច ដោយគ្មានអ្នករបួស ឬស្លាប់។",
+   "ចំនួនអ្នកស្លាប់កើនឡើង និងការវាយស្ថានទូតអាមេរិក រក្សាហានិភ័យនៃការកើនឡើងសង្គ្រាម និងការផ្គត់ផ្គង់ប្រេង ដែលល្អសម្រាប់មាស។ មាសបិទចុងក្រោយនៅជិត $3,579 កម្រិតធន់ $3,594 និងកម្រិតគាំទ្រ $3,515 ពេលទីផ្សារបើកវិញល្ងាចថ្ងៃអាទិត្យម៉ោងញូវយ៉ក។",
    "**មាសល្អ** [Call: NO TRADE] — ទីផ្សារបិទចុងសប្តាហ៍ ពេលបើកវិញតម្លៃអាចលោតខ្លាំង កុំដេញតាមចលនាដំបូង។"
   ]
  }
